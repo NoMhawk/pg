@@ -1,0 +1,35 @@
+target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
+2026-12-21,Ballard Down,0,68,,,0,0,0,13,34,208,wind direction
+2026-12-21,Batcombe,0,23,,,0,0,0,14,34,210,closed 1 Oct to 2 Feb
+2026-12-21,Beer Head,0,56,,,0,0,0,16,40,233,wind direction
+2026-12-21,Bell Hill,0,41,,,0,0,0,12,30,202,wind direction
+2026-12-21,Bucknole,0,55,,,0,0,0,13,31,236,wind direction
+2026-12-21,Bulbarrow,0,43,,,0,0,0,12,31,205,wind direction
+2026-12-21,Corton Denham,0,23,,,0,0,0,12,28,200,weekends only
+2026-12-21,Cowdown,0,24,,,0,0,0,14,34,211,wind direction
+2026-12-21,Crook Peak,0,69,,,0,0,0,13,31,198,wind direction
+2026-12-21,Draycott,0,50,,,0,0,0,14,40,200,wind direction
+2026-12-21,East Hill,0,63,,,0,0,0,13,36,237,wind direction
+2026-12-21,Eype,0,43,,,0,0,0,16,38,219,wind direction
+2026-12-21,Farway,0,62,,,0,0,0,14,35,237,wind direction
+2026-12-21,Hambledon Hill,0,36,,,0,0,0,11,28,194,wind direction
+2026-12-21,Kimmeridge,0,64,,,0,0,0,15,38,210,wind direction
+2026-12-21,Long Knoll,0,36,9,10,1,100,0,9,18,177,too gusty
+2026-12-21,Maes Knoll,0,65,,,0,0,0,14,32,197,wind direction
+2026-12-21,Maiden Castle,0,35,,,0,0,0,15,34,214,wind direction
+2026-12-21,Marleycombe,0,68,,,0,0,0,11,26,190,wind direction
+2026-12-21,Mere Rifle Range,0,45,9,10,1,67,0,8,16,169,too gusty
+2026-12-21,Monks Down,0,51,,,0,0,0,11,28,192,wind direction
+2026-12-21,Ninebarrow Down,0,62,,,0,0,0,13,34,208,wind direction
+2026-12-21,North Hill,0,88,,,0,0,0,15,40,243,wind direction
+2026-12-21,Okeford,0,37,,,0,0,0,12,27,196,wind direction
+2026-12-21,Portland East,0,60,,,0,0,0,16,35,214,wind direction
+2026-12-21,Portland West,0,56,,,0,0,0,16,35,214,wind direction
+2026-12-21,Ringstead,0,50,,,0,0,0,15,39,213,wind direction
+2026-12-21,St Aldhelms,0,67,,,0,0,0,17,43,210,wind direction
+2026-12-21,Swallowcliffe Down,0,57,,,0,0,0,11,28,190,wind direction
+2026-12-21,Ubley,0,51,,,0,0,0,15,44,204,wind direction
+2026-12-21,Westbury White Horse,0,61,,,0,0,0,14,30,190,wind direction
+2026-12-21,White Horse (Osmington),0,42,,,0,0,0,16,34,214,wind direction
+2026-12-21,Whitesheet,0,55,,,0,0,0,12,28,192,wind direction
+2026-12-21,Winklebury,0,60,,,0,0,0,11,26,191,wind direction
