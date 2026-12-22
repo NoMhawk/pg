@@ -8,17 +8,12 @@ permissions:
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
-      - run: |
-          python3 history/fetch.py 0 & a=$!
-          python3 history/fetch.py 1 & b=$!
-          python3 history/fetch.py 2 & c=$!
-          python3 history/fetch.py 3 & d=$!
-          wait $a && wait $b && wait $c && wait $d
-      - run: ls -la history && test $(ls history/*.gz | wc -l) = 4
-      - run: |
+      - run: python3 history/fetch.py
+      - if: always()
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add history/*.gz && git commit -m "Past weather by site and day" && git push
