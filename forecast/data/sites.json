@@ -55,7 +55,8 @@
   "rating": "Pilotplus100",
   "access": "Members",
   "xc": true,
-  "drive_min": 24
+  "drive_min": 24,
+  "warn": "The guide says this is for competent cross-country pilots going cross-country."
  },
  {
   "name": "Maiden Castle",
@@ -89,7 +90,8 @@
   "rating": "Pilot",
   "access": "Members",
   "xc": true,
-  "drive_min": 36
+  "drive_min": 36,
+  "warn": "The guide asks for cross-country experience and recommends 100 hours or more."
  },
  {
   "name": "Long Knoll",
@@ -278,7 +280,8 @@
   "rating": "Pilot",
   "access": "Open",
   "xc": true,
-  "drive_min": 51
+  "drive_min": 51,
+  "warn": "Only fly once a club contact has activated it with Bristol air traffic control."
  },
  {
   "name": "Whitesheet",

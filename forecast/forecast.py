@@ -149,13 +149,14 @@ def main():
 
 def page(now, view, rs, fa, oa):
     e = html.escape; ob = {(o['date'], o['airfield'], o['hour']): o for o in oa}; err = {}; b = ''
+    warn = {s['name']: s['warn'] for s in json.loads((D/'sites.json').read_text()) if s.get('warn')}
     for f in fa:
         o = ob.get((f['target'], f['airfield'], f['hour']))
         if o: err.setdefault(f['lead'], []).append(abs(float(f['wind'])-float(o['wind'])))
     for day, (p, rows) in view.items():
         d = date.fromisoformat(day); b += f'<section><h2>{d:%A} {d.day} {d:%B}</h2>'
         b += (f"<p class=yes>{e(p['site'])}, {p['start']}:00 to {p['end']}:00</p><p>{p['wind']}mph from {compass(p['dir'])}, gusts to {p['gust']}mph. {p['drive']} minute drive. "
-              f"Models agreeing: {p['confidence']}%. XC score: {p['xc']} out of 100.</p>") if p else '<p class=no>Non-flying day</p>'
+              f"Models agreeing: {p['confidence']}%. XC score: {p['xc']} out of 100.</p>"+(f"<p><strong>{e(warn[p['site']])}</strong></p>" if p['site'] in warn else '')) if p else '<p class=no>Non-flying day</p>'
         also = sorted((r for r in rows if r['fly'] and r is not p), key=lambda r: r['drive'])
         if also: b += '<p>Also within limits: '+', '.join(f"{e(r['site'])} ({r['drive']} min)" for r in also)+'</p>'
         b += '<details><summary>Every site</summary><table><tr><th>Site<th>Drive<th>Wind<th>Gusts<th>Result</tr>'

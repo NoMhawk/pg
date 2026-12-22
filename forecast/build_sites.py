@@ -16,7 +16,10 @@ APPROX = {'Bulbarrow': (50.845, -2.325), 'Okeford': (50.888, -2.303), 'Maiden Ca
           'Tan Hill': (51.385, -1.870), 'Maes Knoll': (51.391, -2.577), 'Bossington': (51.232, -3.565), 'Winklebury': (50.975, -2.060),
           'Marleycombe': (51.005, -1.980)}
 NICE = {'Whitesht': 'Whitesheet', 'Swallowcliff': 'Swallowcliffe Down', 'Hambledon': 'Hambledon Hill', 'White Horse': 'White Horse (Osmington)'}
-RULES = {'Corton Denham': {'days': 'weekend', 'note': 'weekends only'},
+RULES = {'Ubley': {'warn': 'Only fly once a club contact has activated it with Bristol air traffic control.'},
+         'Hambledon': {'warn': 'The guide asks for cross-country experience and recommends 100 hours or more.'},
+         'Cowdown': {'warn': 'The guide says this is for competent cross-country pilots going cross-country.'},
+         'Corton Denham': {'days': 'weekend', 'note': 'weekends only'},
          'Batcombe': {'closed': ['10-01', '02-02'], 'note': 'closed 1 Oct to 2 Feb'},
          'Monks Down': {'hold': True, 'note': 'site removed by the owner, kept for its forecast only'}}
 
