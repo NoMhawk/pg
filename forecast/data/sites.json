@@ -1,0 +1,589 @@
+[
+ {
+  "name": "Corton Denham",
+  "club": "Wessex",
+  "lat": 51.00806,
+  "lon": -2.52021,
+  "position": "map link",
+  "wind": [
+   [
+    210.0,
+    280.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": true,
+  "days": "weekend",
+  "note": "weekends only",
+  "drive_min": 23
+ },
+ {
+  "name": "Batcombe",
+  "club": "Condors",
+  "lat": 50.84059,
+  "lon": -2.51007,
+  "position": "map link",
+  "wind": [
+   [
+    292.5,
+    337.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "closed": [
+   "10-01",
+   "02-02"
+  ],
+  "note": "closed 1 Oct to 2 Feb",
+  "drive_min": 23
+ },
+ {
+  "name": "Cowdown",
+  "club": "Wessex",
+  "lat": 50.79313,
+  "lon": -2.52104,
+  "position": "map link",
+  "wind": [
+   [
+    250.0,
+    290.0
+   ]
+  ],
+  "rating": "Pilotplus100",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 24
+ },
+ {
+  "name": "Maiden Castle",
+  "club": "Wessex",
+  "lat": 50.694,
+  "lon": -2.47,
+  "position": "approximate",
+  "wind": [
+   [
+    330.0,
+    30.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 35
+ },
+ {
+  "name": "Hambledon Hill",
+  "club": "Wessex",
+  "lat": 50.91655,
+  "lon": -2.23092,
+  "position": "map link",
+  "wind": [
+   [
+    22.0,
+    68.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 36
+ },
+ {
+  "name": "Long Knoll",
+  "club": "Avon",
+  "lat": 51.13918,
+  "lon": -2.28433,
+  "position": "map link",
+  "wind": [
+   [
+    157.5,
+    202.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 36
+ },
+ {
+  "name": "Okeford",
+  "club": "Wessex",
+  "lat": 50.888,
+  "lon": -2.303,
+  "position": "approximate",
+  "wind": [
+   [
+    5.0,
+    40.0
+   ]
+  ],
+  "rating": "CPplus10",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 37
+ },
+ {
+  "name": "Bell Hill",
+  "club": "Wessex",
+  "lat": 50.87274,
+  "lon": -2.29341,
+  "position": "map link",
+  "wind": [
+   [
+    275.0,
+    340.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 41
+ },
+ {
+  "name": "White Horse (Osmington)",
+  "club": "Wessex",
+  "lat": 50.65353,
+  "lon": -2.41644,
+  "position": "map link",
+  "wind": [
+   [
+    180.0,
+    220.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 42
+ },
+ {
+  "name": "Bulbarrow",
+  "club": "Wessex",
+  "lat": 50.845,
+  "lon": -2.325,
+  "position": "approximate",
+  "wind": [
+   [
+    202.5,
+    247.5
+   ]
+  ],
+  "rating": "CPplus10",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 43
+ },
+ {
+  "name": "Eype",
+  "club": "Condors",
+  "lat": 50.71646,
+  "lon": -2.78391,
+  "position": "map link",
+  "wind": [
+   [
+    202.5,
+    247.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 43
+ },
+ {
+  "name": "Mere Rifle Range",
+  "club": "Avon",
+  "lat": 51.11097,
+  "lon": -2.27168,
+  "position": "map link",
+  "wind": [
+   [
+    112.5,
+    202.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 45
+ },
+ {
+  "name": "Ringstead",
+  "club": "Wessex",
+  "lat": 50.64104,
+  "lon": -2.3425,
+  "position": "map link",
+  "wind": [
+   [
+    210.0,
+    260.0
+   ]
+  ],
+  "rating": "CPplus10",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 50
+ },
+ {
+  "name": "Draycott",
+  "club": "Avon",
+  "lat": 51.262,
+  "lon": -2.74,
+  "position": "approximate",
+  "wind": [
+   [
+    200.0,
+    230.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 50
+ },
+ {
+  "name": "Monks Down",
+  "club": "Wessex",
+  "lat": 50.98594,
+  "lon": -2.08729,
+  "position": "map link",
+  "wind": [
+   [
+    340.0,
+    30.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 51,
+  "hold": true,
+  "note": "site status unknown, check with Wessex"
+ },
+ {
+  "name": "Ubley",
+  "club": "Avon",
+  "lat": 51.30309,
+  "lon": -2.68358,
+  "position": "map link",
+  "wind": [
+   [
+    0.0,
+    45.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 51
+ },
+ {
+  "name": "Whitesheet",
+  "club": "Wessex",
+  "lat": 51.0163,
+  "lon": -2.08521,
+  "position": "map link",
+  "wind": [
+   [
+    260.0,
+    280.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 55
+ },
+ {
+  "name": "Bucknole",
+  "club": "Condors",
+  "lat": 50.76684,
+  "lon": -3.15962,
+  "position": "map link",
+  "wind": [
+   [
+    112.5,
+    157.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 55
+ },
+ {
+  "name": "Portland West",
+  "club": "Wessex",
+  "lat": 50.55,
+  "lon": -2.45,
+  "position": "approximate",
+  "wind": [
+   [
+    270.0,
+    315.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 56
+ },
+ {
+  "name": "Beer Head",
+  "club": "Condors",
+  "lat": 50.69394,
+  "lon": -3.09614,
+  "position": "map link",
+  "wind": [
+   [
+    170.0,
+    202.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 56
+ },
+ {
+  "name": "Swallowcliffe Down",
+  "club": "Wessex",
+  "lat": 51.02767,
+  "lon": -2.04696,
+  "position": "map link",
+  "wind": [
+   [
+    290.0,
+    335.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 57
+ },
+ {
+  "name": "Winklebury",
+  "club": "Wessex",
+  "lat": 50.975,
+  "lon": -2.06,
+  "position": "approximate",
+  "wind": [
+   [
+    275.0,
+    340.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 60
+ },
+ {
+  "name": "Portland East",
+  "club": "Wessex",
+  "lat": 50.545,
+  "lon": -2.42,
+  "position": "approximate",
+  "wind": [
+   [
+    60.0,
+    120.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 60
+ },
+ {
+  "name": "Westbury White Horse",
+  "club": "Avon",
+  "lat": 51.2613,
+  "lon": -2.14576,
+  "position": "map link",
+  "wind": [
+   [
+    275.0,
+    20.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 61
+ },
+ {
+  "name": "Ninebarrow Down",
+  "club": "Wessex",
+  "lat": 50.63,
+  "lon": -2.02,
+  "position": "approximate",
+  "wind": [
+   [
+    0.0,
+    45.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 62
+ },
+ {
+  "name": "Farway",
+  "club": "Condors",
+  "lat": 50.73933,
+  "lon": -3.14526,
+  "position": "map link",
+  "wind": [
+   [
+    0.0,
+    45.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 62
+ },
+ {
+  "name": "East Hill",
+  "club": "Condors",
+  "lat": 50.72438,
+  "lon": -3.25404,
+  "position": "map link",
+  "wind": [
+   [
+    270.0,
+    315.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 63
+ },
+ {
+  "name": "Kimmeridge",
+  "club": "Wessex",
+  "lat": 50.61023,
+  "lon": -2.09864,
+  "position": "map link",
+  "wind": [
+   [
+    210.0,
+    270.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 64
+ },
+ {
+  "name": "Maes Knoll",
+  "club": "Avon",
+  "lat": 51.391,
+  "lon": -2.577,
+  "position": "approximate",
+  "wind": [
+   [
+    90.0,
+    135.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 65
+ },
+ {
+  "name": "St Aldhelms",
+  "club": "Wessex",
+  "lat": 50.579,
+  "lon": -2.057,
+  "position": "approximate",
+  "wind": [
+   [
+    225.0,
+    270.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 67
+ },
+ {
+  "name": "Ballard Down",
+  "club": "Wessex",
+  "lat": 50.63,
+  "lon": -1.955,
+  "position": "approximate",
+  "wind": [
+   [
+    140.0,
+    185.0
+   ]
+  ],
+  "rating": "CPplus10",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 68
+ },
+ {
+  "name": "Marleycombe",
+  "club": "Wessex",
+  "lat": 51.005,
+  "lon": -1.98,
+  "position": "approximate",
+  "wind": [
+   [
+    315.0,
+    0.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 68
+ },
+ {
+  "name": "Crook Peak",
+  "club": "Avon",
+  "lat": 51.29139,
+  "lon": -2.87279,
+  "position": "map link",
+  "wind": [
+   [
+    180.0,
+    247.5
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 69
+ },
+ {
+  "name": "North Hill",
+  "club": "Condors",
+  "lat": 51.21895,
+  "lon": -3.50132,
+  "position": "map link",
+  "wind": [
+   [
+    345.0,
+    45.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 88
+ }
+]
