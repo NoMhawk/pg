@@ -19,7 +19,7 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-23,1,Maiden Castle,0,35,,,0,0,0,13,28,259,wind direction
 2026-12-22pm,2026-12-23,1,Marleycombe,0,68,,,0,0,0,13,31,257,wind direction
 2026-12-22pm,2026-12-23,1,Mere Rifle Range,0,45,,,0,0,0,14,32,259,wind direction
-2026-12-22pm,2026-12-23,1,Monks Down,0,51,,,0,0,0,13,31,258,"site status unknown, check with Wessex"
+2026-12-22pm,2026-12-23,1,Monks Down,0,51,,,0,0,0,13,31,258,"site removed by the owner, kept for its forecast only"
 2026-12-22pm,2026-12-23,1,Ninebarrow Down,0,62,,,0,0,0,12,28,258,wind direction
 2026-12-22pm,2026-12-23,1,North Hill,0,88,,,0,0,0,15,36,255,wind direction
 2026-12-22pm,2026-12-23,1,Okeford,0,37,,,0,0,0,14,28,260,wind direction
@@ -53,7 +53,7 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-24,2,Maiden Castle,0,35,,,0,0,0,17,37,239,wind direction
 2026-12-22pm,2026-12-24,2,Marleycombe,0,68,,,0,0,0,13,30,233,wind direction
 2026-12-22pm,2026-12-24,2,Mere Rifle Range,0,45,,,0,0,0,13,30,231,wind direction
-2026-12-22pm,2026-12-24,2,Monks Down,0,51,,,0,0,0,14,30,236,"site status unknown, check with Wessex"
+2026-12-22pm,2026-12-24,2,Monks Down,0,51,,,0,0,0,14,30,236,"site removed by the owner, kept for its forecast only"
 2026-12-22pm,2026-12-24,2,Ninebarrow Down,0,62,,,0,0,0,16,38,240,wind direction
 2026-12-22pm,2026-12-24,2,North Hill,0,88,,,0,0,0,15,36,239,wind direction
 2026-12-22pm,2026-12-24,2,Okeford,0,37,,,0,0,0,15,34,233,wind direction
