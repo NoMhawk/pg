@@ -259,7 +259,9 @@
   "rating": "CP",
   "access": "Members",
   "xc": true,
-  "drive_min": 51
+  "drive_min": 51,
+  "hold": true,
+  "note": "site status unknown, check with Wessex"
  },
  {
   "name": "Ubley",

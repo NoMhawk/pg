@@ -56,6 +56,7 @@ def judge(v, site):
     return True, round(100*min(r(depth, X['depth_low'], X['depth_good']), r(v['shortwave_radiation'] or 0, X['sun_low'], X['sun_good']), 1-r(w, X['wind_good'], X['wind_high']))), ''
 
 def closed(site, day):
+    if site.get('hold'): return site['note']
     if site.get('days') == 'weekend' and date.fromisoformat(day).weekday() < 5: return site['note']
     if site.get('closed'):
         a, b = site['closed']; md = day[5:]
