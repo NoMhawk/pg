@@ -121,7 +121,7 @@ def main():
     upsert('site_scores.csv', scores, ('issued', 'target', 'site'), ['issued', 'target', 'lead', 'site', 'fly']+cols)
     fa = upsert('airfield_forecast.csv', air, ('issued', 'target', 'airfield', 'hour'), 'issued target lead airfield hour wind gust dir'.split())
     oa = upsert('airfield_actual.csv', airfield_readings(), ('date', 'airfield', 'hour'), 'date airfield hour wind gust dir'.split())
-    # Yesterday, re-scored with the newest model view. This is modelled, not measured, so Rich's own log overrides it.
+    # Yesterday, re-scored with the newest model view. This is modelled, not measured, so site reports override it, and Rich's own log overrides both.
     yday = str(today-timedelta(1)); after = [assess(s, w, yday) | dict(target=yday) for s, w in zip(sites, wx)]
     upsert('site_after.csv', after, ('target', 'site'), ['target', 'site', 'fly']+cols)
     flew = {r['site']: r['fly'] for r in after}; any_ok = pick(after) is not None; mine = {r['date']: r for r in read('my_log.csv')}; res = []
@@ -130,7 +130,9 @@ def main():
             pred = p['pick'] != 'NON-FLYING'
             res.append(dict(target=yday, issued=p['issued'], lead=p['lead'], pick=p['pick'], right=int(flew.get(p['pick']) == 1 if pred else not any_ok), source='model'))
     old = {(r['target'], r['issued']): r for r in read('results.csv')}; old.update({(r['target'], r['issued']): r for r in res})
+    said = {(o['target'], o['pick']): o['right'] for o in read('overrides.csv')}  # settled by pilots' site reports
     for r in old.values():
+        if (r['target'], r['pick']) in said: r.update(right=said[r['target'], r['pick']], source='site reports')
         v = mine.get(r['target'], {}).get('flyable')
         if v in ('yes', 'no'): r.update(right=int((v == 'yes') == (r['pick'] != 'NON-FLYING')), source='Rich')
     rs = upsert('results.csv', list(old.values()), ('target', 'issued'), 'target issued lead pick right source'.split())
