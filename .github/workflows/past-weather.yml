@@ -1,0 +1,24 @@
+name: Past weather
+on:
+  push:
+    branches: [past-weather]
+    paths: ['history/fetch.py', '.github/workflows/past-weather.yml']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python3 history/fetch.py 0 & a=$!
+          python3 history/fetch.py 1 & b=$!
+          python3 history/fetch.py 2 & c=$!
+          python3 history/fetch.py 3 & d=$!
+          wait $a && wait $b && wait $c && wait $d
+      - run: ls -la history && test $(ls history/*.gz | wc -l) = 4
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add history/*.gz && git commit -m "Past weather by site and day" && git push
