@@ -18,7 +18,7 @@ APPROX = {'Bulbarrow': (50.845, -2.325), 'Okeford': (50.888, -2.303), 'Maiden Ca
 NICE = {'Whitesht': 'Whitesheet', 'Swallowcliff': 'Swallowcliffe Down', 'Hambledon': 'Hambledon Hill', 'White Horse': 'White Horse (Osmington)'}
 RULES = {'Corton Denham': {'days': 'weekend', 'note': 'weekends only'},
          'Batcombe': {'closed': ['10-01', '02-02'], 'note': 'closed 1 Oct to 2 Feb'},
-         'Monks Down': {'hold': True, 'note': 'site status unknown, check with Wessex'}}  # not in Wessex's May 2026 guide
+         'Monks Down': {'hold': True, 'note': 'site removed by the owner, kept for its forecast only'}}
 
 def main():
     idx = {}
