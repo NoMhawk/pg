@@ -6,13 +6,13 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-23,1,Bucknole,0,55,,,0,0,0,12,31,267,wind direction
 2026-12-22pm,2026-12-23,1,Bulbarrow,0,43,,,0,0,0,12,27,259,wind direction
 2026-12-22pm,2026-12-23,1,Corton Denham,0,23,10,11,1,67,0,12,23,254,weekends only
-2026-12-22pm,2026-12-23,1,Cowdown,0,24,,,0,0,0,12,26,259,too gusty
-2026-12-22pm,2026-12-23,1,Crook Peak,1,69,13,16,3,67,0,9,25,246,
-2026-12-22pm,2026-12-23,1,Draycott,0,50,,,0,0,0,10,28,248,wind direction
+2026-12-22pm,2026-12-23,1,Cowdown,0,24,,,0,0,0,12,26,259,site asks for a Pilot rating
+2026-12-22pm,2026-12-23,1,Crook Peak,0,69,13,16,3,67,0,9,25,246,site asks for a Pilot rating
+2026-12-22pm,2026-12-23,1,Draycott,0,50,,,0,0,0,10,28,248,site asks for a Pilot rating
 2026-12-22pm,2026-12-23,1,East Hill,1,63,9,11,2,67,0,8,19,265,
 2026-12-22pm,2026-12-23,1,Eype,0,43,15,16,1,67,0,9,25,246,wind direction
 2026-12-22pm,2026-12-23,1,Farway,0,62,,,0,0,0,12,25,267,wind direction
-2026-12-22pm,2026-12-23,1,Hambledon Hill,0,36,,,0,0,0,13,27,262,wind direction
+2026-12-22pm,2026-12-23,1,Hambledon Hill,0,36,,,0,0,0,13,27,262,site asks for a Pilot rating
 2026-12-22pm,2026-12-23,1,Kimmeridge,1,64,9,11,2,83,0,11,24,260,
 2026-12-22pm,2026-12-23,1,Long Knoll,0,36,,,0,0,0,14,32,252,wind direction
 2026-12-22pm,2026-12-23,1,Maes Knoll,0,65,,,0,0,0,16,36,254,wind direction
@@ -23,12 +23,12 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-23,1,Ninebarrow Down,0,62,,,0,0,0,12,28,258,wind direction
 2026-12-22pm,2026-12-23,1,North Hill,0,88,,,0,0,0,15,36,255,wind direction
 2026-12-22pm,2026-12-23,1,Okeford,0,37,,,0,0,0,14,28,260,wind direction
-2026-12-22pm,2026-12-23,1,Portland East,0,60,,,0,0,0,14,30,261,wind direction
-2026-12-22pm,2026-12-23,1,Portland West,0,56,,,0,0,0,14,30,261,wind direction
+2026-12-22pm,2026-12-23,1,Portland East,0,60,,,0,0,0,14,30,261,site asks for a Pilot rating
+2026-12-22pm,2026-12-23,1,Portland West,0,56,,,0,0,0,14,30,261,site asks for a Pilot rating
 2026-12-22pm,2026-12-23,1,Ringstead,0,50,,,0,0,0,13,27,261,wind direction
-2026-12-22pm,2026-12-23,1,St Aldhelms,0,67,,,0,0,0,15,33,261,too gusty
+2026-12-22pm,2026-12-23,1,St Aldhelms,0,67,,,0,0,0,15,33,261,site asks for a Pilot rating
 2026-12-22pm,2026-12-23,1,Swallowcliffe Down,0,57,,,0,0,0,13,30,257,wind direction
-2026-12-22pm,2026-12-23,1,Ubley,0,51,,,0,0,0,14,31,250,wind direction
+2026-12-22pm,2026-12-23,1,Ubley,0,51,,,0,0,0,14,31,250,site asks for a Pilot rating
 2026-12-22pm,2026-12-23,1,Westbury White Horse,0,61,,,0,0,0,14,32,248,wind direction
 2026-12-22pm,2026-12-23,1,White Horse (Osmington),0,42,,,0,0,0,13,29,261,wind direction
 2026-12-22pm,2026-12-23,1,Whitesheet,0,55,11,12,1,67,0,12,28,260,wind direction
@@ -40,14 +40,14 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-24,2,Bucknole,0,55,,,0,0,0,12,28,226,wind direction
 2026-12-22pm,2026-12-24,2,Bulbarrow,0,43,,,0,0,0,15,34,233,too gusty
 2026-12-22pm,2026-12-24,2,Corton Denham,0,23,9,11,2,83,0,10,24,220,weekends only
-2026-12-22pm,2026-12-24,2,Cowdown,0,24,,,0,0,0,16,36,233,wind direction
-2026-12-22pm,2026-12-24,2,Crook Peak,0,69,,,0,0,0,11,24,207,too gusty
-2026-12-22pm,2026-12-24,2,Draycott,0,50,,,0,0,0,11,30,208,wind direction
+2026-12-22pm,2026-12-24,2,Cowdown,0,24,,,0,0,0,16,36,233,site asks for a Pilot rating
+2026-12-22pm,2026-12-24,2,Crook Peak,0,69,,,0,0,0,11,24,207,site asks for a Pilot rating
+2026-12-22pm,2026-12-24,2,Draycott,0,50,,,0,0,0,11,30,208,site asks for a Pilot rating
 2026-12-22pm,2026-12-24,2,East Hill,0,63,,,0,0,0,11,25,224,wind direction
 2026-12-22pm,2026-12-24,2,Eype,0,43,,,0,0,0,15,32,228,too gusty
 2026-12-22pm,2026-12-24,2,Farway,0,62,,,0,0,0,12,29,227,wind direction
-2026-12-22pm,2026-12-24,2,Hambledon Hill,0,36,,,0,0,0,14,31,234,wind direction
-2026-12-22pm,2026-12-24,2,Kimmeridge,0,64,,,0,0,0,17,38,239,too windy
+2026-12-22pm,2026-12-24,2,Hambledon Hill,0,36,,,0,0,0,14,31,234,site asks for a Pilot rating
+2026-12-22pm,2026-12-24,2,Kimmeridge,0,64,,,0,0,0,17,38,239,too gusty
 2026-12-22pm,2026-12-24,2,Long Knoll,0,36,,,0,0,0,14,30,226,wind direction
 2026-12-22pm,2026-12-24,2,Maes Knoll,0,65,,,0,0,0,13,30,221,wind direction
 2026-12-22pm,2026-12-24,2,Maiden Castle,0,35,,,0,0,0,17,37,239,wind direction
@@ -57,12 +57,12 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-24,2,Ninebarrow Down,0,62,,,0,0,0,16,38,240,wind direction
 2026-12-22pm,2026-12-24,2,North Hill,0,88,,,0,0,0,15,36,239,wind direction
 2026-12-22pm,2026-12-24,2,Okeford,0,37,,,0,0,0,15,34,233,wind direction
-2026-12-22pm,2026-12-24,2,Portland East,0,60,,,0,0,0,17,40,240,wind direction
-2026-12-22pm,2026-12-24,2,Portland West,0,56,,,0,0,0,17,40,240,wind direction
-2026-12-22pm,2026-12-24,2,Ringstead,0,50,,,0,0,0,16,36,238,too windy
-2026-12-22pm,2026-12-24,2,St Aldhelms,0,67,,,0,0,0,19,39,242,too windy
+2026-12-22pm,2026-12-24,2,Portland East,0,60,,,0,0,0,17,40,240,site asks for a Pilot rating
+2026-12-22pm,2026-12-24,2,Portland West,0,56,,,0,0,0,17,40,240,site asks for a Pilot rating
+2026-12-22pm,2026-12-24,2,Ringstead,0,50,,,0,0,0,16,36,238,too gusty
+2026-12-22pm,2026-12-24,2,St Aldhelms,0,67,,,0,0,0,19,39,242,site asks for a Pilot rating
 2026-12-22pm,2026-12-24,2,Swallowcliffe Down,0,57,,,0,0,0,13,30,234,wind direction
-2026-12-22pm,2026-12-24,2,Ubley,0,51,,,0,0,0,13,35,216,wind direction
+2026-12-22pm,2026-12-24,2,Ubley,0,51,,,0,0,0,13,35,216,site asks for a Pilot rating
 2026-12-22pm,2026-12-24,2,Westbury White Horse,0,61,,,0,0,0,14,31,224,wind direction
 2026-12-22pm,2026-12-24,2,White Horse (Osmington),0,42,,,0,0,0,17,34,240,wind direction
 2026-12-22pm,2026-12-24,2,Whitesheet,0,55,,,0,0,0,14,31,236,wind direction
