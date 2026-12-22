@@ -4,10 +4,10 @@
  "min_hours": 2,
  "near_drive_min": 45,
  "far_needs_xc": 60,
- "ideal_max_wind": 15,
+ "ideal_wind": [10, 18],
  "skip_ratings": ["Pilot", "Pilotplus50", "Pilotplus100"],
- "limits": {"min_wind": 6, "max_wind": 20, "max_gust": 22, "max_gust_spread": 10, "max_rain_mm": 0.1, "min_cloudbase_m": 150},
- "xc": {"depth_low": 600, "depth_good": 1200, "sun_low": 250, "sun_good": 550, "wind_good": 10, "wind_high": 18},
+ "limits": {"min_wind": 6, "max_wind": 20, "launch_gust": 22, "launch_gust_spread": 10, "air_gust": 26, "air_gust_spread": 14, "max_rain_mm": 0.1, "min_cloudbase_m": 150},
+ "xc": {"depth_low": 600, "depth_good": 1200, "sun_low": 250, "sun_good": 550, "wind_good": 15, "wind_high": 20},
  "airfields": [
   {"id": "EGDY", "name": "Yeovilton", "lat": 51.009, "lon": -2.639},
   {"id": "EGHH", "name": "Bournemouth", "lat": 50.780, "lon": -1.842},

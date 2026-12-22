@@ -46,7 +46,7 @@ def judge(v, site):
     base = None if None in (v['temperature_2m'], v['dew_point_2m']) else 125*(v['temperature_2m']-v['dew_point_2m'])
     if not in_range(v['wind_direction_10m'], site['wind']): return False, 0, 'wind direction'
     if w > L['max_wind']: return False, 0, 'too windy'
-    if g > L['max_gust'] or g-w > L['max_gust_spread']: return False, 0, 'too gusty'
+    if g > L['air_gust'] or g-w > L['air_gust_spread']: return False, 0, 'too gusty'
     if w < L['min_wind']: return False, 0, 'too light'
     if (v['precipitation'] or 0) > L['max_rain_mm']: return False, 0, 'rain'
     if base is not None and base < L['min_cloudbase_m']: return False, 0, 'low cloud'
@@ -54,6 +54,10 @@ def judge(v, site):
     r = lambda x, lo, hi: max(0, min(1, (x-lo)/(hi-lo)))
     depth = min([x for x in (base, v['boundary_layer_height']) if x is not None] or [0])
     return True, round(100*min(r(depth, X['depth_low'], X['depth_good']), r(v['shortwave_radiation'] or 0, X['sun_low'], X['sun_good']), 1-r(w, X['wind_good'], X['wind_high']))), ''
+
+def can_launch(v):
+    L = CFG['limits']; w, g = v['wind_speed_10m'], v['wind_gusts_10m']
+    return g <= L['launch_gust'] and g-w <= L['launch_gust_spread']
 
 def closed(site, day):
     if site.get('hold'): return site['note']
@@ -65,14 +69,17 @@ def closed(site, day):
     return ''
 
 def assess(site, w, day):
-    hs = hours(w, day); good, why, xc, best, cur = {}, {}, 0, [], []
+    hs = hours(w, day); good, why, xc, best, cur, launch = {}, {}, 0, [], [], set()
     for h, ms in hs.items():
         js = [judge(v, site) for v in ms]; share = sum(j[0] for j in js)/len(js)
         for j in js:
             if j[2]: why[j[2]] = why.get(j[2], 0)+1
         if share >= CFG['agreement']: good[h] = share; xc = max(xc, st.mean(j[1] for j in js))
-    for h in sorted(good):
-        cur = cur+[h] if cur and h == cur[-1]+1 else [h]
+        if sum(j[0] and can_launch(v) for j, v in zip(js, ms))/len(js) >= CFG['agreement']: launch.add(h)
+    for h in sorted(good):  # a window starts at an hour calm enough to launch; a few more gusts are allowed once airborne
+        if cur and h == cur[-1]+1: cur = cur+[h]
+        elif h in launch: cur = [h]
+        else: why['too gusty to launch'] = why.get('too gusty to launch', 0)+1; continue
         if len(cur) > len(best): best = cur
     shut = closed(site, day); fly = len(best) >= CFG['min_hours'] and not shut
     vs = [v for h in (best or [h for h in hs if 10 <= h <= 15]) for v in hs[h]]
@@ -85,7 +92,7 @@ def assess(site, w, day):
 def pick(rows):
     """Nearby sites for any flying. Further sites only when the XC score is high."""
     far = CFG['far_needs_xc']; ok = [r for r in rows if r['fly'] and (r['drive'] <= CFG['near_drive_min'] or r['xc'] >= far)]
-    return max(ok, key=lambda r: (r['xc'] >= far, r['xc']//20, r['confidence']+5*min(r['hours'], 5)-r['drive']/3-4*max(0, r['wind']-CFG['ideal_max_wind'])), default=None)
+    return max(ok, key=lambda r: (r['xc'] >= far, r['xc']//20, r['confidence']+5*min(r['hours'], 5)-r['drive']/3-4*max(0, CFG['ideal_wind'][0]-r['wind'], r['wind']-CFG['ideal_wind'][1])), default=None)
 
 def read(f):
     p = D/f
