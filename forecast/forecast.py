@@ -34,7 +34,7 @@ def hours(w, day):
     H, dy = w['hourly'], w['daily']; out = {}; sk = next(k for k in dy if k.startswith('sunrise')); i = dy['time'].index(day)
     rise, sets = dy[sk][i], dy[sk.replace('sunrise', 'sunset')][i]
     for i, t in enumerate(H['time']):
-        if t[:10] != day or not rise <= t <= sets: continue
+        if t[:10] != day or t < rise or f'{t[:11]}{int(t[11:13])+1:02d}:00' > sets: continue  # whole hour must be in daylight
         for m in MODELS:
             v = {k: H[f'{k}_{m}'][i] if f'{k}_{m}' in H else None for k in VARS}
             if None not in (v['wind_speed_10m'], v['wind_gusts_10m'], v['wind_direction_10m']): out.setdefault(int(t[11:13]), []).append(v)
