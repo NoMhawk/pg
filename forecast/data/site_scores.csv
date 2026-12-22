@@ -5,7 +5,7 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-23,1,Bell Hill,0,41,,,0,0,0,13,28,260,wind direction
 2026-12-22pm,2026-12-23,1,Bucknole,0,55,,,0,0,0,12,31,267,wind direction
 2026-12-22pm,2026-12-23,1,Bulbarrow,0,43,,,0,0,0,12,27,259,wind direction
-2026-12-22pm,2026-12-23,1,Corton Denham,0,23,10,11,1,67,0,12,23,254,weekends only
+2026-12-22pm,2026-12-23,1,Corton Denham,0,23,10,16,6,100,0,12,25,255,weekends only
 2026-12-22pm,2026-12-23,1,Cowdown,0,24,,,0,0,0,12,26,259,site asks for a Pilot rating
 2026-12-22pm,2026-12-23,1,Crook Peak,0,69,13,16,3,67,0,9,25,246,site asks for a Pilot rating
 2026-12-22pm,2026-12-23,1,Draycott,0,50,,,0,0,0,10,28,248,site asks for a Pilot rating
@@ -13,7 +13,7 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-23,1,Eype,0,43,15,16,1,67,0,9,25,246,wind direction
 2026-12-22pm,2026-12-23,1,Farway,0,62,,,0,0,0,12,25,267,wind direction
 2026-12-22pm,2026-12-23,1,Hambledon Hill,0,36,,,0,0,0,13,27,262,site asks for a Pilot rating
-2026-12-22pm,2026-12-23,1,Kimmeridge,1,64,9,11,2,83,0,11,24,260,
+2026-12-22pm,2026-12-23,1,Kimmeridge,1,64,9,13,4,92,0,11,27,259,
 2026-12-22pm,2026-12-23,1,Long Knoll,0,36,,,0,0,0,14,32,252,wind direction
 2026-12-22pm,2026-12-23,1,Maes Knoll,0,65,,,0,0,0,16,36,254,wind direction
 2026-12-22pm,2026-12-23,1,Maiden Castle,0,35,,,0,0,0,13,28,259,wind direction
@@ -39,7 +39,7 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-24,2,Bell Hill,0,41,,,0,0,0,15,34,235,wind direction
 2026-12-22pm,2026-12-24,2,Bucknole,0,55,,,0,0,0,12,28,226,wind direction
 2026-12-22pm,2026-12-24,2,Bulbarrow,0,43,,,0,0,0,15,34,233,too gusty
-2026-12-22pm,2026-12-24,2,Corton Denham,0,23,9,11,2,83,0,10,24,220,weekends only
+2026-12-22pm,2026-12-24,2,Corton Denham,0,23,9,13,4,83,0,12,29,222,weekends only
 2026-12-22pm,2026-12-24,2,Cowdown,0,24,,,0,0,0,16,36,233,site asks for a Pilot rating
 2026-12-22pm,2026-12-24,2,Crook Peak,0,69,,,0,0,0,11,24,207,site asks for a Pilot rating
 2026-12-22pm,2026-12-24,2,Draycott,0,50,,,0,0,0,11,30,208,site asks for a Pilot rating
