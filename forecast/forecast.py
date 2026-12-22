@@ -57,6 +57,7 @@ def judge(v, site):
 
 def closed(site, day):
     if site.get('hold'): return site['note']
+    if site['rating'] in CFG['skip_ratings']: return 'site asks for a Pilot rating'
     if site.get('days') == 'weekend' and date.fromisoformat(day).weekday() < 5: return site['note']
     if site.get('closed'):
         a, b = site['closed']; md = day[5:]
@@ -84,7 +85,7 @@ def assess(site, w, day):
 def pick(rows):
     """Nearby sites for any flying. Further sites only when the XC score is high."""
     far = CFG['far_needs_xc']; ok = [r for r in rows if r['fly'] and (r['drive'] <= CFG['near_drive_min'] or r['xc'] >= far)]
-    return max(ok, key=lambda r: (r['xc'] >= far, r['xc']//20, r['confidence']+5*min(r['hours'], 5)-r['drive']/3), default=None)
+    return max(ok, key=lambda r: (r['xc'] >= far, r['xc']//20, r['confidence']+5*min(r['hours'], 5)-r['drive']/3-4*max(0, r['wind']-CFG['ideal_max_wind'])), default=None)
 
 def read(f):
     p = D/f
