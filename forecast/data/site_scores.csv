@@ -4,13 +4,13 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-23,1,Beer Head,0,56,,,0,0,0,11,25,260,wind direction
 2026-12-22pm,2026-12-23,1,Bell Hill,0,41,,,0,0,0,13,28,260,wind direction
 2026-12-22pm,2026-12-23,1,Bucknole,0,55,,,0,0,0,12,31,267,wind direction
-2026-12-22pm,2026-12-23,1,Bulbarrow,0,43,16,17,1,67,0,11,22,248,wind direction
-2026-12-22pm,2026-12-23,1,Corton Denham,0,23,15,17,2,100,0,11,21,253,weekends only
+2026-12-22pm,2026-12-23,1,Bulbarrow,0,43,,,0,0,0,12,27,259,wind direction
+2026-12-22pm,2026-12-23,1,Corton Denham,0,23,10,11,1,67,0,12,23,254,weekends only
 2026-12-22pm,2026-12-23,1,Cowdown,0,24,,,0,0,0,12,26,259,too gusty
-2026-12-22pm,2026-12-23,1,Crook Peak,1,69,13,17,4,67,0,9,25,246,
+2026-12-22pm,2026-12-23,1,Crook Peak,1,69,13,16,3,67,0,9,25,246,
 2026-12-22pm,2026-12-23,1,Draycott,0,50,,,0,0,0,10,28,248,wind direction
 2026-12-22pm,2026-12-23,1,East Hill,1,63,9,11,2,67,0,8,19,265,
-2026-12-22pm,2026-12-23,1,Eype,1,43,15,17,2,67,0,9,25,244,
+2026-12-22pm,2026-12-23,1,Eype,0,43,15,16,1,67,0,9,25,246,wind direction
 2026-12-22pm,2026-12-23,1,Farway,0,62,,,0,0,0,12,25,267,wind direction
 2026-12-22pm,2026-12-23,1,Hambledon Hill,0,36,,,0,0,0,13,27,262,wind direction
 2026-12-22pm,2026-12-23,1,Kimmeridge,1,64,9,11,2,83,0,11,24,260,
