@@ -19,7 +19,7 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-23,1,Maiden Castle,0,35,,,0,0,0,13,28,259,wind direction
 2026-12-22pm,2026-12-23,1,Marleycombe,0,68,,,0,0,0,13,31,257,wind direction
 2026-12-22pm,2026-12-23,1,Mere Rifle Range,0,45,,,0,0,0,14,32,259,wind direction
-2026-12-22pm,2026-12-23,1,Monks Down,0,51,,,0,0,0,13,31,258,wind direction
+2026-12-22pm,2026-12-23,1,Monks Down,0,51,,,0,0,0,13,31,258,"site status unknown, check with Wessex"
 2026-12-22pm,2026-12-23,1,Ninebarrow Down,0,62,,,0,0,0,12,28,258,wind direction
 2026-12-22pm,2026-12-23,1,North Hill,0,88,,,0,0,0,15,36,255,wind direction
 2026-12-22pm,2026-12-23,1,Okeford,0,37,,,0,0,0,14,28,260,wind direction
@@ -51,9 +51,9 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-24,2,Long Knoll,0,36,,,0,0,0,14,30,226,wind direction
 2026-12-22pm,2026-12-24,2,Maes Knoll,0,65,,,0,0,0,13,30,221,wind direction
 2026-12-22pm,2026-12-24,2,Maiden Castle,0,35,,,0,0,0,17,37,239,wind direction
-2026-12-22pm,2026-12-24,2,Marleycombe,0,68,,,0,0,0,13,30,235,wind direction
+2026-12-22pm,2026-12-24,2,Marleycombe,0,68,,,0,0,0,13,30,233,wind direction
 2026-12-22pm,2026-12-24,2,Mere Rifle Range,0,45,,,0,0,0,13,30,231,wind direction
-2026-12-22pm,2026-12-24,2,Monks Down,0,51,,,0,0,0,14,30,236,wind direction
+2026-12-22pm,2026-12-24,2,Monks Down,0,51,,,0,0,0,14,30,236,"site status unknown, check with Wessex"
 2026-12-22pm,2026-12-24,2,Ninebarrow Down,0,62,,,0,0,0,16,38,240,wind direction
 2026-12-22pm,2026-12-24,2,North Hill,0,88,,,0,0,0,15,36,239,wind direction
 2026-12-22pm,2026-12-24,2,Okeford,0,37,,,0,0,0,15,34,233,wind direction
@@ -61,9 +61,9 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-22pm,2026-12-24,2,Portland West,0,56,,,0,0,0,17,40,240,wind direction
 2026-12-22pm,2026-12-24,2,Ringstead,0,50,,,0,0,0,16,36,238,too windy
 2026-12-22pm,2026-12-24,2,St Aldhelms,0,67,,,0,0,0,19,39,242,too windy
-2026-12-22pm,2026-12-24,2,Swallowcliffe Down,0,57,,,0,0,0,13,30,235,wind direction
+2026-12-22pm,2026-12-24,2,Swallowcliffe Down,0,57,,,0,0,0,13,30,234,wind direction
 2026-12-22pm,2026-12-24,2,Ubley,0,51,,,0,0,0,13,35,216,wind direction
 2026-12-22pm,2026-12-24,2,Westbury White Horse,0,61,,,0,0,0,14,31,224,wind direction
 2026-12-22pm,2026-12-24,2,White Horse (Osmington),0,42,,,0,0,0,17,34,240,wind direction
 2026-12-22pm,2026-12-24,2,Whitesheet,0,55,,,0,0,0,14,31,236,wind direction
-2026-12-22pm,2026-12-24,2,Winklebury,0,60,,,0,0,0,13,30,237,wind direction
+2026-12-22pm,2026-12-24,2,Winklebury,0,60,,,0,0,0,13,30,235,wind direction
