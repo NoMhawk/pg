@@ -1,13 +1,13 @@
 name: Flying forecast
-# The schedule only starts once this file is on the main branch. Until then it runs when the branch is pushed.
+# Times are UTC, so both runs are an hour later by the clock in British Summer Time.
 on:
   schedule:
     - cron: '17 6 * * *'
     - cron: '43 18 * * *'
   workflow_dispatch:
   push:
-    branches: [flying-forecast]
-    paths-ignore: ['forecast/data/**', 'forecast/index.html']
+    branches: [main]
+    paths: ['forecast/*.py', 'forecast/settings.json', 'forecast/data/my_log.csv', 'forecast/data/sites.json', '.github/workflows/forecast.yml']
 permissions:
   contents: write
 concurrency: flying-forecast
