@@ -20,6 +20,7 @@ def get(url, **q):
             time.sleep(15*(i+1))
 
 def weather(places):
+    if len(places) > 40: return weather(places[:40])+weather(places[40:])
     r = get('https://api.open-meteo.com/v1/forecast', latitude=','.join(str(p['lat']) for p in places), longitude=','.join(str(p['lon']) for p in places),
             hourly=','.join(VARS), daily='sunrise,sunset', models=','.join(MODELS), wind_speed_unit='mph', timezone='Europe/London', past_days=1, forecast_days=3)
     return r if isinstance(r, list) else [r]
@@ -62,6 +63,9 @@ def can_launch(v):
 def closed(site, day):
     if site.get('hold'): return site['note']
     if site['rating'] in CFG['skip_ratings']: return 'site asks for a Pilot rating'
+    working = date.fromisoformat(day).weekday() < 5
+    if site.get('days') == 'midweek' and not working: return site['note']
+    if site.get('midweek_closed') and working and site['midweek_closed'][0] <= day[5:] <= site['midweek_closed'][1]: return site['note']
     if site.get('days') == 'weekend' and date.fromisoformat(day).weekday() < 5: return site['note']
     if site.get('closed'):
         a, b = site['closed']; md = day[5:]
@@ -89,10 +93,17 @@ def assess(site, w, day):
                 wind=round(st.mean(v['wind_speed_10m'] for v in vs)), gust=round(max(v['wind_gusts_10m'] for v in vs)),
                 dir=round(mean_dir([v['wind_direction_10m'] for v in vs])), reason=shut or ('' if fly else max(why, key=why.get) if why else 'too short'))
 
+def xc_needed(drive):
+    """XC score that makes a drive worthwhile. Nearby sites need none."""
+    return 0 if drive <= CFG['near_drive_min'] else CFG['far_needs_xc'] if drive <= CFG['very_far_min'] else CFG['very_far_needs_xc']
+
+def rank(r):
+    """Best first. Each extra 3 minutes beyond the near limit costs one XC point, so a long drive must be clearly better."""
+    xc = r['xc']-max(0, r['drive']-CFG['near_drive_min'])/3; lo, hi = CFG['ideal_wind']
+    return r['xc'] >= CFG['far_needs_xc'], xc//15, r['confidence']+5*min(r['hours'], 5)-r['drive']/3-4*max(0, lo-r['wind'], r['wind']-hi)
+
 def pick(rows):
-    """Nearby sites for any flying. Further sites only when the XC score is high."""
-    far = CFG['far_needs_xc']; ok = [r for r in rows if r['fly'] and (r['drive'] <= CFG['near_drive_min'] or r['xc'] >= far)]
-    return max(ok, key=lambda r: (r['xc'] >= far, r['xc']//20, r['confidence']+5*min(r['hours'], 5)-r['drive']/3-4*max(0, CFG['ideal_wind'][0]-r['wind'], r['wind']-CFG['ideal_wind'][1])), default=None)
+    return max((r for r in rows if r['fly'] and r['xc'] >= xc_needed(r['drive'])), key=rank, default=None)
 
 def read(f):
     p = D/f
@@ -116,7 +127,7 @@ def airfield_readings():
     return out
 
 def main():
-    sites = json.loads((D/'sites.json').read_text()); now = datetime.now(UK); today = now.date(); slot = 'am' if now.hour < 12 else 'pm'; issued = f'{today}{slot}'
+    sites = [s for s in json.loads((D/'sites.json').read_text()) if s['drive_min'] <= CFG['max_drive_min']]; now = datetime.now(UK); today = now.date(); slot = 'am' if now.hour < 12 else 'pm'; issued = f'{today}{slot}'
     wx = weather(sites); ax = weather(AIR); view, picks, scores, air = {}, [], [], []
     for lead in (0, 1, 2) if slot == 'am' else (1, 2):
         day = str(today+timedelta(lead)); rows = [assess(s, w, day) for s, w in zip(sites, wx)]; p = pick(rows); view[day] = (p, rows)
@@ -167,7 +178,7 @@ def grade(r, site, day):
         if r['confidence'] < 100: why.append('weather models disagree')
         if w < lo: why.append(f'light wind, {w}mph')
         if w > hi: why.append(f'strong wind, {w}mph')
-        if r['drive'] > CFG['near_drive_min'] and r['xc'] < CFG['far_needs_xc']: why.append('a long drive without good cross-country')
+        if r['xc'] < xc_needed(r['drive']): why.append('a long drive without good cross-country')
         return ('maybe', ', '.join(why)) if why else ('good', 'wind, gusts and direction all suit')
     off = off_by(d, site['wind']); spread = g-w > L['air_gust_spread']; main = r['reason']
     if off or main == 'wind direction': why.append(('wind direction', f'wind from {compass(d)}, needs {points(site)}' if off > 22 else f"wind just outside {points(site)}" if off else f'wind direction changes, needs {points(site)}'))
@@ -206,7 +217,7 @@ def page(now, view, rs, fa, oa):
     for f in fa:
         o = ob.get((f['target'], f['airfield'], f['hour']))
         if o: err.setdefault(f['lead'], []).append(abs(float(f['wind'])-float(o['wind'])))
-    for n, (day, (p, rows)) in enumerate(view.items()):
+    for day, (p, rows) in view.items():
         d = date.fromisoformat(day); marks = {r['site']: grade(r, sites[r['site']], day) for r in rows}; level, why = marks[p['site']] if p else ('no', '')
         b += f'<section class="day {level}"><h2>{d:%A} {d.day} {d:%B}</h2>'
         if p:
@@ -215,13 +226,13 @@ def page(now, view, rs, fa, oa):
         else:
             near = [r for r in rows if marks[r['site']][0] in ('maybe', 'near')]
             b += '<p class=big>Non-flying day</p><p><strong>'+('No site is worth the trip. The closest calls are below.' if near else 'Every open site is ruled out.')+'</strong></p>'
-            b += ''.join(f"<p>{pill(marks[r['site']][0])} {e(r['site'])}, {r['drive']} min: {e(marks[r['site']][1])}.</p>" for r in sorted(near, key=lambda r: (marks[r['site']][0] != 'maybe', r['drive']))[:3])
-        also = sorted((r for r in rows if r['fly'] and r is not p), key=lambda r: r['drive']) if p else []
+            b += ''.join(f"<p>{pill(marks[r['site']][0])} {e(r['site'])}, {r['drive']} min: {e(marks[r['site']][1])}.</p>" for r in sorted(near, key=lambda r: (marks[r['site']][0] != 'maybe', r['drive']))[:5])
+        also = sorted((r for r in rows if r['fly'] and r is not p), key=lambda r: (r['xc'] >= xc_needed(r['drive']), rank(r)), reverse=True)[:5] if p else []
         b += ''.join(f"<p>{pill(marks[r['site']][0])} Also {e(r['site'])}, {r['drive']} min: {e(marks[r['site']][1])}.</p>" for r in also)
-        b += f"<details{' open' if n == 0 else ''}><summary>Every site and why</summary><table><tr><th>Site<th>Wind<th>Result</tr>"
+        b += f"<details><summary>All {len(rows)} sites and why</summary><table><tr><th>Site<th>Wind<th>Result</tr>"
         for r in sorted(rows, key=lambda r: (list(LEVELS).index(marks[r['site']][0]), r['drive'])):
             m, t = marks[r['site']]; wind = f"{r['wind']}mph {compass(r['dir'])}<small>gusts {r['gust']}</small>" if r['wind'] != '' else ''
-            b += f"<tr><td>{e(r['site'])}<small>{r['drive']} min</small><td>{wind}<td>{pill(m)}<small>{e(cap(t))}</small></tr>"
+            b += f"<tr><td>{e(r['site'])}<small>{r['drive']} min, {e(sites[r['site']]['club'])}</small><td>{wind}<td>{pill(m)}<small>{e(cap(t))}</small></tr>"
         b += '</table></details></section>'
     b += '<section><h2>Was the forecast right?</h2>'+past(rs, sites)
     for k, n in (('2', 'Two days ahead'), ('1', 'One day ahead'), ('0', 'Same morning')):

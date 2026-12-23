@@ -20,6 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: test -f forecast/data/sites.json || python3 forecast/build_sites.py
+      - run: python3 forecast/drive_times.py
       - run: python3 forecast/forecast.py
       - run: |
           git config user.name "github-actions[bot]"
