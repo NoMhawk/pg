@@ -33,3 +33,37 @@ target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
 2026-12-21,White Horse (Osmington),0,42,,,0,0,0,16,34,214,too windy
 2026-12-21,Whitesheet,0,55,,,0,0,0,12,28,192,wind direction
 2026-12-21,Winklebury,0,60,,,0,0,0,11,26,191,wind direction
+2026-12-22,Ballard Down,0,68,,,0,0,0,10,21,303,wind direction
+2026-12-22,Batcombe,0,23,9,16,7,90,0,10,23,306,closed 1 Oct to 2 Feb
+2026-12-22,Beer Head,0,56,,,0,0,0,9,21,302,wind direction
+2026-12-22,Bell Hill,1,41,9,16,7,90,0,10,23,301,
+2026-12-22,Bucknole,0,55,,,0,0,0,9,22,301,wind direction
+2026-12-22,Bulbarrow,0,43,,,0,0,0,10,23,304,wind direction
+2026-12-22,Corton Denham,0,23,,,0,0,0,10,22,298,weekends only
+2026-12-22,Cowdown,0,24,,,0,0,0,11,23,306,wind direction
+2026-12-22,Crook Peak,0,69,,,0,0,0,9,21,290,wind direction
+2026-12-22,Draycott,0,50,,,0,0,0,9,23,292,wind direction
+2026-12-22,East Hill,1,63,9,16,7,90,0,9,21,304,
+2026-12-22,Eype,0,43,,,0,0,0,9,20,308,wind direction
+2026-12-22,Farway,0,62,,,0,0,0,9,21,302,wind direction
+2026-12-22,Hambledon Hill,0,36,,,0,0,0,10,23,298,wind direction
+2026-12-22,Kimmeridge,0,64,,,0,0,0,10,21,305,wind direction
+2026-12-22,Long Knoll,0,36,,,0,0,0,9,20,291,wind direction
+2026-12-22,Maes Knoll,0,65,,,0,0,0,8,19,275,wind direction
+2026-12-22,Maiden Castle,0,35,,,0,0,0,10,22,305,wind direction
+2026-12-22,Marleycombe,0,68,,,0,0,0,10,21,295,wind direction
+2026-12-22,Mere Rifle Range,0,45,,,0,0,0,10,22,295,wind direction
+2026-12-22,Monks Down,0,51,,,0,0,0,10,22,295,"site removed by the owner, kept for its forecast only"
+2026-12-22,Ninebarrow Down,0,62,,,0,0,0,9,21,303,wind direction
+2026-12-22,North Hill,0,88,,,0,0,0,13,32,303,wind direction
+2026-12-22,Okeford,0,37,,,0,0,0,10,22,295,wind direction
+2026-12-22,Portland East,0,60,,,0,0,0,11,26,310,wind direction
+2026-12-22,Portland West,1,56,13,16,3,100,0,10,21,308,
+2026-12-22,Ringstead,0,50,,,0,0,0,10,23,307,wind direction
+2026-12-22,St Aldhelms,0,67,,,0,0,0,11,23,306,wind direction
+2026-12-22,Swallowcliffe Down,1,57,9,15,6,78,0,10,21,294,
+2026-12-22,Ubley,0,51,,,0,0,0,9,24,287,wind direction
+2026-12-22,Westbury White Horse,1,61,9,15,6,89,0,9,20,285,
+2026-12-22,White Horse (Osmington),0,42,,,0,0,0,10,22,307,wind direction
+2026-12-22,Whitesheet,0,55,,,0,0,0,10,22,293,wind direction
+2026-12-22,Winklebury,1,60,9,16,7,95,0,10,22,298,
