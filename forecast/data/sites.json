@@ -1867,6 +1867,27 @@
   "drive_min": 154
  },
  {
+  "name": "Talybont",
+  "club": "SE Wales",
+  "lat": 51.86451,
+  "lon": -3.35722,
+  "position": "site guide",
+  "wind": [
+   [
+    67.5,
+    225.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": true,
+  "park": [
+   51.849156,
+   -3.370955
+  ],
+  "drive_min": 160
+ },
+ {
   "name": "Hay Bluff",
   "club": "SE Wales",
   "lat": 52.02265,
@@ -1891,25 +1912,5 @@
   ],
   "note": "weekends only in May, for lambing",
   "drive_min": 161
- },
- {
-  "name": "Talybont",
-  "club": "SE Wales",
-  "lat": 51.86451,
-  "lon": -3.35722,
-  "position": "site guide",
-  "wind": [
-   [
-    67.5,
-    225.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": true,
-  "park": [
-   51.849156,
-   -3.370955
-  ]
  }
 ]
