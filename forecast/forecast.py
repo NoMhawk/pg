@@ -147,28 +147,93 @@ def main():
     page(now, view, rs, fa, oa)
     for day, (p, rows) in view.items(): print(day, p or 'NON-FLYING', '| within limits:', [(r['site'], r['drive'], r['wind'], r['gust'], r['dir']) for r in rows if r['fly']])
 
+LEVELS = {'good': 'Good', 'maybe': 'Marginal', 'near': 'Near miss', 'no': 'No', 'shut': 'Closed'}
+
+def points(site):
+    return ' or '.join(compass(a) if compass(a) == compass(b) else f'{compass(a)} to {compass(b)}' for a, b in site['wind'])
+
+def off_by(d, segs):
+    """Degrees outside the site's wind range, 0 if inside it"""
+    return 0 if in_range(d, segs) else min(min((d-x) % 360, (x-d) % 360) for seg in segs for x in seg)
+
+def grade(r, site, day):
+    """(colour level, plain reason) for one site and day. Figures are the ones shown in the table."""
+    L = CFG['limits']; w, g, d = r['wind'], r['gust'], r['dir']; why = []
+    if closed(site, day): return 'shut', closed(site, day)
+    if w == '': return 'no', 'no forecast data'
+    if r['fly']:
+        lo, hi = CFG['ideal_wind']
+        if g > L['launch_gust']: why.append(f'gusts may reach {g}mph')
+        if r['confidence'] < 100: why.append('weather models disagree')
+        if w < lo: why.append(f'light wind, {w}mph')
+        if w > hi: why.append(f'strong wind, {w}mph')
+        if r['drive'] > CFG['near_drive_min'] and r['xc'] < CFG['far_needs_xc']: why.append('a long drive without good cross-country')
+        return ('maybe', ', '.join(why)) if why else ('good', 'wind, gusts and direction all suit')
+    off = off_by(d, site['wind']); spread = g-w > L['air_gust_spread']; main = r['reason']
+    if off or main == 'wind direction': why.append(('wind direction', f'wind from {compass(d)}, needs {points(site)}' if off > 22 else f"wind just outside {points(site)}" if off else f'wind direction changes, needs {points(site)}'))
+    if w > L['max_wind'] or main == 'too windy': why.append(('too windy', f"wind {w}mph, limit {L['max_wind']}" if w > L['max_wind'] else f"wind goes over {L['max_wind']}mph at times"))
+    if g > L['air_gust'] or spread or main == 'too gusty': why.append(('too gusty', f"gusts to {g}mph, limit {L['air_gust']}" if g > L['air_gust'] else 'gusts too far above the average wind'))
+    if main == 'too gusty to launch': why.append((main, f"too gusty to take off, limit {L['launch_gust']}mph"))
+    if w < L['min_wind'] or main == 'too light': why.append(('too light', f'wind too light, {w}mph'))
+    if main in ('rain', 'low cloud', 'too short'): why.append((main, {'too short': f"good for less than {CFG['min_hours']} hours"}.get(main, main)))
+    why.sort(key=lambda x: x[0] != main)
+    # A near miss fails on one thing only, and by a little.
+    small = len(why) == 1 and off <= 15 and w <= L['max_wind']+2 and g <= L['air_gust']+4 and main not in ('rain', 'low cloud')
+    return 'near' if small else 'no', ', '.join(x[1] for x in why)
+
+def cap(t): return t[:1].upper()+t[1:]
+def pill(level): return f'<span class="pill {level}">{LEVELS[level]}</span>'
+
+def past(rs, sites):
+    """The last ten results, newest first, with the reason for any that were wrong"""
+    e = html.escape; after = {}; b = ''
+    for r in read('site_after.csv'): after.setdefault(r['target'], {})[r['site']] = r
+    num = lambda x: float(x) if x else ''
+    for r in sorted(rs, key=lambda r: (r['target'], r['issued']), reverse=True)[:10]:
+        d = date.fromisoformat(r['target']); then = after.get(r['target'], {}); ok = int(r['right']); why = ''
+        if not ok and r['source'] == 'model' and r['pick'] in then:
+            t = then[r['pick']]; t = t | {k: round(num(t[k])) if t[k] else '' for k in ('wind', 'gust', 'dir', 'drive', 'xc', 'confidence')} | {'fly': int(t['fly'])}
+            why = grade(t, sites[r['pick']], r['target'])[1]
+        elif not ok and r['source'] == 'model': why = 'flyable after all: '+', '.join(n for n, t in then.items() if t['fly'] == '1')
+        elif not ok: why = "pilots' reports or Rich's log said otherwise"
+        said = 'Non-flying' if r['pick'] == 'NON-FLYING' else r['pick']; when = {'0': 'same morning', '1': 'one day ahead', '2': 'two days ahead'}[r['lead']]
+        b += f"<tr><td>{d:%a} {d.day} {d:%b}<small>{when}</small><td>{e(said)}<td><span class=\"pill {'good' if ok else 'no'}\">{'Right' if ok else 'Wrong'}</span><small>{e(cap(why))}</small></tr>"
+    return f'<table><tr><th>Day<th>Forecast<th>Result</tr>{b}</table>' if b else '<p>The first results will show here once a forecast day has passed.</p>'
+
 def page(now, view, rs, fa, oa):
     e = html.escape; ob = {(o['date'], o['airfield'], o['hour']): o for o in oa}; err = {}; b = ''
-    warn = {s['name']: s['warn'] for s in json.loads((D/'sites.json').read_text()) if s.get('warn')}
+    sites = {s['name']: s for s in json.loads((D/'sites.json').read_text())}
     for f in fa:
         o = ob.get((f['target'], f['airfield'], f['hour']))
         if o: err.setdefault(f['lead'], []).append(abs(float(f['wind'])-float(o['wind'])))
-    for day, (p, rows) in view.items():
-        d = date.fromisoformat(day); b += f'<section><h2>{d:%A} {d.day} {d:%B}</h2>'
-        b += (f"<p class=yes>{e(p['site'])}, {p['start']}:00 to {p['end']}:00</p><p>{p['wind']}mph from {compass(p['dir'])}, gusts to {p['gust']}mph. {p['drive']} minute drive. "
-              f"Models agreeing: {p['confidence']}%. XC score: {p['xc']} out of 100.</p>"+(f"<p><strong>{e(warn[p['site']])}</strong></p>" if p['site'] in warn else '')) if p else '<p class=no>Non-flying day</p>'
-        also = sorted((r for r in rows if r['fly'] and r is not p), key=lambda r: r['drive'])
-        if also: b += '<p>Also within limits: '+', '.join(f"{e(r['site'])} ({r['drive']} min)" for r in also)+'</p>'
-        b += '<details><summary>Every site</summary><table><tr><th>Site<th>Drive<th>Wind<th>Gusts<th>Result</tr>'
-        for r in rows: b += f"<tr><td>{e(r['site'])}<td>{r['drive']} min<td>{r['wind']} {compass(r['dir']) if r['dir'] != '' else ''}<td>{r['gust']}<td>{'Flyable' if r['fly'] else e(r['reason'].capitalize())}</tr>"
+    for n, (day, (p, rows)) in enumerate(view.items()):
+        d = date.fromisoformat(day); marks = {r['site']: grade(r, sites[r['site']], day) for r in rows}; level, why = marks[p['site']] if p else ('no', '')
+        b += f'<section class="day {level}"><h2>{d:%A} {d.day} {d:%B}</h2>'
+        if p:
+            b += (f"<p class=big>{e(p['site'])}, {p['start']}:00 to {p['end']}:00 {pill(level)}</p><p><strong>{e(cap(why))}.</strong></p><p>{p['wind']}mph from {compass(p['dir'])}, gusts to {p['gust']}mph. {p['drive']} minute drive. "
+                  f"Models agreeing: {p['confidence']}%. XC score: {p['xc']} out of 100.</p>"+(f"<p><strong>{e(sites[p['site']]['warn'])}</strong></p>" if sites[p['site']].get('warn') else ''))
+        else:
+            near = [r for r in rows if marks[r['site']][0] in ('maybe', 'near')]
+            b += '<p class=big>Non-flying day</p><p><strong>'+('No site is worth the trip. The closest calls are below.' if near else 'Every open site is ruled out.')+'</strong></p>'
+            b += ''.join(f"<p>{pill(marks[r['site']][0])} {e(r['site'])}, {r['drive']} min: {e(marks[r['site']][1])}.</p>" for r in sorted(near, key=lambda r: (marks[r['site']][0] != 'maybe', r['drive']))[:3])
+        also = sorted((r for r in rows if r['fly'] and r is not p), key=lambda r: r['drive']) if p else []
+        b += ''.join(f"<p>{pill(marks[r['site']][0])} Also {e(r['site'])}, {r['drive']} min: {e(marks[r['site']][1])}.</p>" for r in also)
+        b += f"<details{' open' if n == 0 else ''}><summary>Every site and why</summary><table><tr><th>Site<th>Wind<th>Result</tr>"
+        for r in sorted(rows, key=lambda r: (list(LEVELS).index(marks[r['site']][0]), r['drive'])):
+            m, t = marks[r['site']]; wind = f"{r['wind']}mph {compass(r['dir'])}<small>gusts {r['gust']}</small>" if r['wind'] != '' else ''
+            b += f"<tr><td>{e(r['site'])}<small>{r['drive']} min</small><td>{wind}<td>{pill(m)}<small>{e(cap(t))}</small></tr>"
         b += '</table></details></section>'
-    b += '<section><h2>How accurate is it?</h2>'
+    b += '<section><h2>Was the forecast right?</h2>'+past(rs, sites)
     for k, n in (('2', 'Two days ahead'), ('1', 'One day ahead'), ('0', 'Same morning')):
         q = [int(r['right']) for r in rs if r['lead'] == k]; b += f'<p>{n}: '+(f'{sum(q)} right out of {len(q)}' if q else 'no results yet')
         b += f'. Wind speed at airfields was out by {st.mean(err[k]):.1f}mph on average.</p>' if err.get(k) else '.</p>'
-    (ROOT/'index.html').write_text(f'''<!DOCTYPE html><html lang=en-GB><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content=noindex><title>Flying forecast from Yeovil</title>
-<style>body{{font:17px/1.5 system-ui,sans-serif;max-width:46rem;margin:auto;padding:1rem;color:#17212b;background:#f5f7f9}}section{{background:#fff;padding:1rem 1.2rem;margin:1rem 0;border-radius:8px}}h1{{font-size:1.5rem}}h2{{font-size:1.15rem;margin:0}}.yes,.no{{font-size:1.4rem;font-weight:700;margin:.4rem 0}}.yes{{color:#11713a}}.no{{color:#a33a1c}}table{{border-collapse:collapse;width:100%;font-size:.9rem}}td,th{{text-align:left;padding:.3rem;border-bottom:1px solid #dde3e8}}</style>
-<h1>Flying forecast from Yeovil</h1><p>Updated {now.day} {now:%B %Y, %H:%M}. A planning aid only. Check NOTAMs, club site status and the live wind before you fly.</p>{b}</section>
-<p>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a>. Drive times from OpenStreetMap data. Airfield readings from aviationweather.gov.</p></html>''')
+    key = ''.join(f'<li>{pill(k)} {t}</li>' for k, t in (('good', 'everything suits'), ('maybe', 'flyable, with something to watch'), ('near', 'ruled out by one thing, and only just'), ('no', 'ruled out'), ('shut', 'site not available')))
+    (ROOT/'index.html').write_text(f"""<!DOCTYPE html><html lang=en-GB><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><meta name=robots content=noindex><title>Flying forecast from Yeovil</title>
+<style>body{{font:17px/1.5 system-ui,sans-serif;max-width:46rem;margin:auto;padding:1rem;color:#17212b;background:#f5f7f9}}section{{background:#fff;padding:1rem 1.2rem;margin:1rem 0;border-radius:8px}}h1{{font-size:1.5rem}}h2{{font-size:1.15rem;margin:0}}p{{margin:.5rem 0}}
+.big{{font-size:1.4rem;font-weight:700}}.day{{border-top:8px solid}}.day.good{{border-color:#1e8e4a}}.day.maybe{{border-color:#f2c811}}.day.no{{border-color:#c62f2f}}
+.pill{{display:inline-block;padding:0 .55rem;border-radius:4px;font-size:.9rem;font-weight:700;white-space:nowrap}}.pill.good{{background:#1b7f42;color:#fff}}.pill.maybe{{background:#f7d53b;color:#17212b}}.pill.near{{background:#f59542;color:#17212b}}.pill.no{{background:#bf2b2b;color:#fff}}.pill.shut{{background:#d5dbe1;color:#17212b}}
+ul{{list-style:none;padding:0;margin:.5rem 0}}li{{margin:.3rem 0}}summary{{cursor:pointer;padding:.5rem 0;font-weight:600}}table{{border-collapse:collapse;width:100%}}td,th{{text-align:left;vertical-align:top;padding:.45rem .6rem .45rem 0;border-bottom:1px solid #dde3e8}}small{{display:block;font-size:.88rem;color:#46525e}}</style>
+<h1>Flying forecast from Yeovil</h1><p>Updated {now.day} {now:%B %Y, %H:%M}. A planning aid only. Check NOTAMs, club site status and the live wind before you fly.</p><ul>{key}</ul>{b}</section>
+<p>Weather data by <a href="https://open-meteo.com/">Open-Meteo</a>. Drive times from OpenStreetMap data. Airfield readings from aviationweather.gov.</p></html>""")
 
 if __name__ == '__main__': main()
