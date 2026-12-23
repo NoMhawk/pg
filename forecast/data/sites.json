@@ -111,6 +111,23 @@
   "drive_min": 36
  },
  {
+  "name": "Coney's Castle",
+  "club": "Condors",
+  "lat": 50.785,
+  "lon": -2.9,
+  "position": "approximate",
+  "wind": [
+   [
+    67.5,
+    90.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 36
+ },
+ {
   "name": "Okeford",
   "club": "Wessex",
   "lat": 50.888,
@@ -162,6 +179,43 @@
   "drive_min": 42
  },
  {
+  "name": "Morgan's Ridge",
+  "club": "Avon",
+  "lat": 51.11755,
+  "lon": -2.28283,
+  "position": "site guide",
+  "wind": [
+   [
+    292.5,
+    337.5
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": true,
+  "days": "midweek",
+  "note": "midweek only",
+  "warn": "Midweek only, not bank holidays, between 11am and 5:30pm.",
+  "drive_min": 42
+ },
+ {
+  "name": "Friar Waddon",
+  "club": "Wessex",
+  "lat": 50.66722,
+  "lon": -2.50917,
+  "position": "site guide",
+  "wind": [
+   [
+    160.0,
+    200.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 42
+ },
+ {
   "name": "Bulbarrow",
   "club": "Wessex",
   "lat": 50.845,
@@ -196,6 +250,45 @@
   "drive_min": 43
  },
  {
+  "name": "Coward's Bowl",
+  "club": "Avon",
+  "lat": 51.10946,
+  "lon": -2.2785,
+  "position": "site guide",
+  "wind": [
+   [
+    202.5,
+    247.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 43
+ },
+ {
+  "name": "Charmouth",
+  "club": "Condors",
+  "lat": 50.733,
+  "lon": -2.9,
+  "position": "approximate",
+  "wind": [
+   [
+    180.0,
+    225.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": false,
+  "closed": [
+   "07-15",
+   "08-31"
+  ],
+  "note": "closed in the school summer holidays",
+  "drive_min": 44
+ },
+ {
   "name": "Mere Rifle Range",
   "club": "Avon",
   "lat": 51.11097,
@@ -210,6 +303,26 @@
   "rating": "CP",
   "access": "Open",
   "xc": true,
+  "drive_min": 45
+ },
+ {
+  "name": "Spencer's Bowl",
+  "club": "Avon",
+  "lat": 51.11395,
+  "lon": -2.28424,
+  "position": "site guide",
+  "wind": [
+   [
+    202.5,
+    225.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": true,
+  "days": "midweek",
+  "note": "midweek only",
+  "warn": "Midweek only, not bank holidays, between 11am and 5:30pm.",
   "drive_min": 45
  },
  {
@@ -420,6 +533,23 @@
   "drive_min": 61
  },
  {
+  "name": "Westbury (Bratton Camp)",
+  "club": "Avon",
+  "lat": 51.26527,
+  "lon": -2.14471,
+  "position": "site guide",
+  "wind": [
+   [
+    337.5,
+    11.25
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 61
+ },
+ {
   "name": "Ninebarrow Down",
   "club": "Wessex",
   "lat": 50.63,
@@ -454,6 +584,24 @@
   "drive_min": 62
  },
  {
+  "name": "Branscombe",
+  "club": "Condors",
+  "lat": 50.687,
+  "lon": -3.13,
+  "position": "approximate",
+  "wind": [
+   [
+    157.5,
+    202.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": false,
+  "warn": "Contact Branscombe Airfield before flying.",
+  "drive_min": 62
+ },
+ {
   "name": "East Hill",
   "club": "Condors",
   "lat": 50.72438,
@@ -480,6 +628,23 @@
    [
     210.0,
     270.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 64
+ },
+ {
+  "name": "Knitson",
+  "club": "Wessex",
+  "lat": 50.63056,
+  "lon": -1.99278,
+  "position": "site guide",
+  "wind": [
+   [
+    180.0,
+    230.0
    ]
   ],
   "rating": "CP",
@@ -573,6 +738,80 @@
   "drive_min": 69
  },
  {
+  "name": "Bickleigh",
+  "club": "Condors",
+  "lat": 50.86,
+  "lon": -3.5,
+  "position": "approximate",
+  "wind": [
+   [
+    22.5,
+    67.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 77
+ },
+ {
+  "name": "Sandy Bay",
+  "club": "Condors",
+  "lat": 50.607,
+  "lon": -3.37,
+  "position": "approximate",
+  "wind": [
+   [
+    135.0,
+    157.5
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Open",
+  "xc": false,
+  "closed": [
+   "07-15",
+   "08-31"
+  ],
+  "note": "closed in school holidays",
+  "warn": "Also closed in spring school holidays. Check with Hawkridge Birds of Prey first.",
+  "drive_min": 77
+ },
+ {
+  "name": "Southbourne",
+  "club": "Wessex",
+  "lat": 50.72,
+  "lon": -1.8,
+  "position": "approximate",
+  "wind": [
+   [
+    160.0,
+    200.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 82
+ },
+ {
+  "name": "Golden Ball",
+  "club": "Thames Valley",
+  "lat": 51.368,
+  "lon": -1.84,
+  "position": "approximate",
+  "wind": [
+   [
+    112.5,
+    225.0
+   ]
+  ],
+  "rating": "Pilotplus100",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 86
+ },
+ {
   "name": "North Hill",
   "club": "Condors",
   "lat": 51.21895,
@@ -590,20 +829,778 @@
   "drive_min": 88
  },
  {
-  "name": "Abertysswg",
-  "club": "SE Wales",
-  "lat": 51.74437,
-  "lon": -3.24514,
+  "name": "Black Hill",
+  "club": "South Devon",
+  "lat": 50.5979,
+  "lon": -3.7486,
   "position": "site guide",
   "wind": [
    [
-    270.0,
+    315.0,
+    11.25
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 89
+ },
+ {
+  "name": "Combe Gibbet",
+  "club": "Thames Valley",
+  "lat": 51.3586,
+  "lon": -1.48144,
+  "position": "map list",
+  "wind": [
+   [
+    292.5,
+    22.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "closed": [
+   "09-01",
+   "02-02"
+  ],
+  "note": "closed 1 Sept to 2 Feb for shooting",
+  "drive_min": 91
+ },
+ {
+  "name": "Rybury",
+  "club": "Thames Valley",
+  "lat": 51.37261,
+  "lon": -1.87961,
+  "position": "map list",
+  "wind": [
+   [
+    202.5,
     315.0
+   ]
+  ],
+  "rating": "CPplus25",
+  "access": "Members",
+  "xc": false,
+  "warn": "Limited to 20 flying days a year.",
+  "drive_min": 94
+ },
+ {
+  "name": "Barton on Sea",
+  "club": "Wessex",
+  "lat": 50.73528,
+  "lon": -1.65944,
+  "position": "site guide",
+  "wind": [
+   [
+    135.0,
+    225.0
+   ]
+  ],
+  "rating": "CPplus25",
+  "access": "Members",
+  "xc": false,
+  "warn": "A phone call to the council and to Bournemouth air traffic control is needed first.",
+  "drive_min": 95
+ },
+ {
+  "name": "Bossington",
+  "club": "Condors",
+  "lat": 51.232,
+  "lon": -3.565,
+  "position": "approximate",
+  "wind": [
+   [
+    270.0,
+    337.5
    ]
   ],
   "rating": "CP",
   "access": "Open",
-  "xc": false
+  "xc": false,
+  "drive_min": 98
+ },
+ {
+  "name": "Porlock Hill",
+  "club": "Condors",
+  "lat": 51.215,
+  "lon": -3.64,
+  "position": "approximate",
+  "wind": [
+   [
+    0.0,
+    67.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 99
+ },
+ {
+  "name": "Corn Ridge and Sourton",
+  "club": "South Devon",
+  "lat": 50.68681,
+  "lon": -4.04936,
+  "position": "site guide",
+  "wind": [
+   [
+    292.5,
+    337.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "warn": "Dartmoor site: check the army firing times first.",
+  "drive_min": 99
+ },
+ {
+  "name": "Matterley Bowl",
+  "club": "Sky Surfers",
+  "lat": 51.04667,
+  "lon": -1.24661,
+  "position": "site guide",
+  "wind": [
+   [
+    350.0,
+    20.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": false,
+  "hold": true,
+  "note": "closed until further notice",
+  "drive_min": 99
+ },
+ {
+  "name": "Tan Hill",
+  "club": "Thames Valley",
+  "lat": 51.38035,
+  "lon": -1.87918,
+  "position": "map list",
+  "wind": [
+   [
+    90.0,
+    180.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 101
+ },
+ {
+  "name": "Countisbury",
+  "club": "Condors",
+  "lat": 51.235,
+  "lon": -3.79,
+  "position": "approximate",
+  "wind": [
+   [
+    292.5,
+    360.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Open",
+  "xc": false,
+  "warn": "The guide recommends at least 100 hours of airtime.",
+  "drive_min": 103
+ },
+ {
+  "name": "King Tor",
+  "club": "South Devon",
+  "lat": 50.61894,
+  "lon": -3.82658,
+  "position": "site guide",
+  "wind": [
+   [
+    22.5,
+    67.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "warn": "Dartmoor site: check the army firing times first.",
+  "drive_min": 104
+ },
+ {
+  "name": "Codden Hill",
+  "club": "North Devon",
+  "lat": 51.0487,
+  "lon": -4.0224,
+  "position": "site guide",
+  "wind": [
+   [
+    0.0,
+    45.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 105
+ },
+ {
+  "name": "Widgery Cross",
+  "club": "South Devon",
+  "lat": 50.653,
+  "lon": -4.06936,
+  "position": "site guide",
+  "wind": [
+   [
+    258.75,
+    281.25
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "warn": "Dartmoor site: check the army firing times first.",
+  "drive_min": 105
+ },
+ {
+  "name": "Liddington",
+  "club": "Thames Valley",
+  "lat": 51.519,
+  "lon": -1.7,
+  "position": "approximate",
+  "wind": [
+   [
+    292.5,
+    337.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 105
+ },
+ {
+  "name": "Cam Long Down",
+  "club": "Avon",
+  "lat": 51.69379,
+  "lon": -2.32981,
+  "position": "site guide",
+  "wind": [
+   [
+    281.25,
+    22.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 107
+ },
+ {
+  "name": "Holdstone Down",
+  "club": "North Devon",
+  "lat": 51.2149,
+  "lon": -3.9672,
+  "position": "site guide",
+  "wind": [
+   [
+    337.5,
+    22.5
+   ]
+  ],
+  "rating": "Pilotplus100",
+  "access": "Members",
+  "xc": false,
+  "closed": [
+   "03-01",
+   "08-31"
+  ],
+  "note": "closed March to August for nesting birds",
+  "warn": "Limited to 12 flying days a year.",
+  "drive_min": 109
+ },
+ {
+  "name": "Frocester",
+  "club": "Avon",
+  "lat": 51.70915,
+  "lon": -2.29953,
+  "position": "site guide",
+  "wind": [
+   [
+    258.75,
+    303.75
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Open",
+  "xc": true,
+  "warn": "The guide recommends at least 100 hours of airtime.",
+  "drive_min": 110
+ },
+ {
+  "name": "Trentishoe Fields",
+  "club": "North Devon",
+  "lat": 51.2172,
+  "lon": -3.9547,
+  "position": "site guide",
+  "wind": [
+   [
+    345.0,
+    5.0
+   ]
+  ],
+  "rating": "Pilotplus100",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 110
+ },
+ {
+  "name": "Selsley",
+  "club": "Avon",
+  "lat": 51.72725,
+  "lon": -2.25188,
+  "position": "site guide",
+  "wind": [
+   [
+    303.75,
+    348.75
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 112
+ },
+ {
+  "name": "Cornborough",
+  "club": "North Devon",
+  "lat": 51.0363,
+  "lon": -4.2577,
+  "position": "site guide",
+  "wind": [
+   [
+    295.0,
+    360.0
+   ]
+  ],
+  "rating": "Pilotplus50",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 112
+ },
+ {
+  "name": "Milk Hill",
+  "club": "Thames Valley",
+  "lat": 51.37944,
+  "lon": -1.85787,
+  "position": "map list",
+  "wind": [
+   [
+    180.0,
+    270.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 113
+ },
+ {
+  "name": "Whitewool",
+  "club": "Sky Surfers",
+  "lat": 50.9788,
+  "lon": -1.0755,
+  "position": "site guide",
+  "wind": [
+   [
+    20.0,
+    100.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": false,
+  "warn": "Open to full Wessex members under the agreement between the clubs.",
+  "drive_min": 113
+ },
+ {
+  "name": "Haresfield",
+  "club": "Avon",
+  "lat": 51.77904,
+  "lon": -2.25599,
+  "position": "site guide",
+  "wind": [
+   [
+    180.0,
+    225.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Open",
+  "xc": false,
+  "hold": true,
+  "note": "closed while take-off permission is sorted out",
+  "drive_min": 114
+ },
+ {
+  "name": "Milk Hill White Horse",
+  "club": "Thames Valley",
+  "lat": 51.374,
+  "lon": -1.85,
+  "position": "approximate",
+  "wind": [
+   [
+    135.0,
+    270.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 114
+ },
+ {
+  "name": "Cwmbran (Mountain Air)",
+  "club": "SE Wales",
+  "lat": 51.67537,
+  "lon": -3.05611,
+  "position": "site guide",
+  "wind": [
+   [
+    157.5,
+    180.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": true,
+  "warn": "Clay pigeon shooting behind the site on Sundays, marked by a red flag.",
+  "drive_min": 115
+ },
+ {
+  "name": "Cwmbran (Fairwater)",
+  "club": "SE Wales",
+  "lat": 51.65867,
+  "lon": -3.06626,
+  "position": "site guide",
+  "wind": [
+   [
+    112.5,
+    157.5
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 116
+ },
+ {
+  "name": "Mercury",
+  "club": "Sky Surfers",
+  "lat": 50.97411,
+  "lon": -1.03835,
+  "position": "site guide",
+  "wind": [
+   [
+    45.0,
+    100.0
+   ]
+  ],
+  "rating": "CPplus10",
+  "access": "Members",
+  "xc": false,
+  "warn": "Open to full Wessex members under the agreement between the clubs. Check with the farm each day.",
+  "drive_min": 117
+ },
+ {
+  "name": "Meon Shore",
+  "club": "Sky Surfers",
+  "lat": 50.815,
+  "lon": -1.24,
+  "position": "approximate",
+  "wind": [
+   [
+    205.0,
+    240.0
+   ]
+  ],
+  "rating": "CPplus25",
+  "access": "Members",
+  "xc": false,
+  "hold": true,
+  "note": "members of the Sky Surfing Club only",
+  "drive_min": 118
+ },
+ {
+  "name": "Uffington",
+  "club": "Thames Valley",
+  "lat": 51.578,
+  "lon": -1.567,
+  "position": "approximate",
+  "wind": [
+   [
+    292.5,
+    45.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 119
+ },
+ {
+  "name": "Butser West",
+  "club": "Sky Surfers",
+  "lat": 50.97671,
+  "lon": -0.98731,
+  "position": "site guide",
+  "wind": [
+   [
+    265.0,
+    325.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": false,
+  "warn": "Open to full Wessex members under the agreement between the clubs.",
+  "drive_min": 121
+ },
+ {
+  "name": "Butser North",
+  "club": "Sky Surfers",
+  "lat": 50.98,
+  "lon": -0.98,
+  "position": "approximate",
+  "wind": [
+   [
+    340.0,
+    55.0
+   ]
+  ],
+  "rating": "CPplus10",
+  "access": "Members",
+  "xc": false,
+  "warn": "Open to full Wessex members under the agreement between the clubs.",
+  "drive_min": 122
+ },
+ {
+  "name": "Putsborough",
+  "club": "North Devon",
+  "lat": 51.14378,
+  "lon": -4.22851,
+  "position": "site guide",
+  "wind": [
+   [
+    335.0,
+    25.0
+   ]
+  ],
+  "rating": "CPplus10",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 123
+ },
+ {
+  "name": "Garth Hill",
+  "club": "SE Wales",
+  "lat": 51.5443,
+  "lon": -3.28048,
+  "position": "site guide",
+  "wind": [
+   [
+    67.5,
+    157.5
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 124
+ },
+ {
+  "name": "Mynydd Machen",
+  "club": "SE Wales",
+  "lat": 51.60381,
+  "lon": -3.12237,
+  "position": "site guide",
+  "wind": [
+   [
+    22.5,
+    67.5
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": false,
+  "warn": "Only the north-east take-off is open.",
+  "drive_min": 125
+ },
+ {
+  "name": "Woolacombe",
+  "club": "North Devon",
+  "lat": 51.15919,
+  "lon": -4.20549,
+  "position": "site guide",
+  "wind": [
+   [
+    245.0,
+    340.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 125
+ },
+ {
+  "name": "Butser South",
+  "club": "Sky Surfers",
+  "lat": 50.97537,
+  "lon": -0.97685,
+  "position": "map list",
+  "wind": [
+   [
+    200.0,
+    225.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": false,
+  "warn": "Open to full Wessex members under the agreement between the clubs.",
+  "drive_min": 126
+ },
+ {
+  "name": "Chalton",
+  "club": "Sky Surfers",
+  "lat": 50.9299,
+  "lon": -0.954,
+  "position": "site guide",
+  "wind": [
+   [
+    20.0,
+    100.0
+   ]
+  ],
+  "rating": "CPplus10",
+  "access": "Open",
+  "xc": false,
+  "closed": [
+   "10-01",
+   "01-31"
+  ],
+  "note": "closed October to January",
+  "drive_min": 127
+ },
+ {
+  "name": "Blorenge",
+  "club": "SE Wales",
+  "lat": 51.80427,
+  "lon": -3.05277,
+  "position": "site guide",
+  "wind": [
+   [
+    292.5,
+    135.0
+   ]
+  ],
+  "rating": "CPplus15",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 128
+ },
+ {
+  "name": "Mynydd Meio",
+  "club": "SE Wales",
+  "lat": 51.58712,
+  "lon": -3.28187,
+  "position": "site guide",
+  "wind": [
+   [
+    202.5,
+    247.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 128
+ },
+ {
+  "name": "Skirrid",
+  "club": "SE Wales",
+  "lat": 51.85882,
+  "lon": -2.97289,
+  "position": "site guide",
+  "wind": [
+   [
+    11.25,
+    33.75
+   ],
+   [
+    101.25,
+    123.75
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 131
+ },
+ {
+  "name": "Ebbw Vale",
+  "club": "SE Wales",
+  "lat": 51.73338,
+  "lon": -3.19058,
+  "position": "site guide",
+  "wind": [
+   [
+    67.5,
+    112.5
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 132
+ },
+ {
+  "name": "Leckhampton",
+  "club": "Malvern",
+  "lat": 51.863,
+  "lon": -2.078,
+  "position": "approximate",
+  "wind": [
+   [
+    315.0,
+    45.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "warn": "Run by the Malvern club. Check their membership rules before you travel.",
+  "drive_min": 132
+ },
+ {
+  "name": "Harting Down",
+  "club": "Sky Surfers",
+  "lat": 50.955,
+  "lon": -0.865,
+  "position": "approximate",
+  "wind": [
+   [
+    340.0,
+    40.0
+   ]
+  ],
+  "rating": "CPplus10",
+  "access": "Members",
+  "xc": false,
+  "hold": true,
+  "note": "members of the Sky Surfing Club only",
+  "drive_min": 135
  },
  {
   "name": "Blaenavon",
@@ -624,62 +1621,71 @@
    "03-01",
    "05-15"
   ],
-  "note": "closed 1 March to 15 May for lambing"
+  "note": "closed 1 March to 15 May for lambing",
+  "drive_min": 136
  },
  {
-  "name": "Blorenge",
+  "name": "Pandy",
   "club": "SE Wales",
-  "lat": 51.80427,
-  "lon": -3.05277,
+  "lat": 51.90546,
+  "lon": -2.99267,
   "position": "site guide",
   "wind": [
    [
-    292.5,
-    135.0
+    45.0,
+    112.5
    ]
   ],
-  "rating": "CPplus15",
-  "access": "Open",
-  "xc": true
- },
- {
-  "name": "Cwmbran (Fairwater)",
-  "club": "SE Wales",
-  "lat": 51.65867,
-  "lon": -3.06626,
-  "position": "site guide",
-  "wind": [
-   [
-    112.5,
-    157.5
-   ]
-  ],
-  "rating": "Pilot",
+  "rating": "CP",
   "access": "Members",
-  "xc": false
+  "xc": true,
+  "closed": [
+   "05-01",
+   "05-21"
+  ],
+  "note": "closed 1 to 21 May",
+  "drive_min": 138
  },
  {
-  "name": "Cwmbran (Mountain Air)",
+  "name": "Sugar Loaf",
   "club": "SE Wales",
-  "lat": 51.67537,
-  "lon": -3.05611,
+  "lat": 51.84322,
+  "lon": -3.0596,
   "position": "site guide",
   "wind": [
    [
     157.5,
-    180.0
+    202.5
    ]
   ],
   "rating": "Pilot",
   "access": "Members",
   "xc": true,
-  "warn": "Clay pigeon shooting behind the site on Sundays, marked by a red flag."
+  "warn": "Not on bank holiday weekends.",
+  "drive_min": 141
  },
  {
-  "name": "Cwmparc",
+  "name": "Abertysswg",
   "club": "SE Wales",
-  "lat": 51.64537,
-  "lon": -3.54927,
+  "lat": 51.74437,
+  "lon": -3.24514,
+  "position": "site guide",
+  "wind": [
+   [
+    270.0,
+    315.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 144
+ },
+ {
+  "name": "Pontlottyn",
+  "club": "SE Wales",
+  "lat": 51.73761,
+  "lon": -3.28157,
   "position": "site guide",
   "wind": [
    [
@@ -687,25 +1693,32 @@
     67.5
    ]
   ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": false
+  "rating": "CP",
+  "access": "Open",
+  "xc": false,
+  "drive_min": 144
  },
  {
-  "name": "Ebbw Vale",
+  "name": "Bedlinog",
   "club": "SE Wales",
-  "lat": 51.73338,
-  "lon": -3.19058,
+  "lat": 51.72349,
+  "lon": -3.3037,
   "position": "site guide",
   "wind": [
    [
-    67.5,
-    112.5
+    225.0,
+    247.5
+   ],
+   [
+    22.5,
+    45.0
    ]
   ],
-  "rating": "Pilot",
-  "access": "Open",
-  "xc": true
+  "rating": "CP",
+  "access": "Members",
+  "xc": false,
+  "warn": "Shared with paramotors.",
+  "drive_min": 144
  },
  {
   "name": "Fochriw",
@@ -721,7 +1734,8 @@
   ],
   "rating": "CP",
   "access": "Members",
-  "xc": true
+  "xc": true,
+  "drive_min": 146
  },
  {
   "name": "Garway Hill",
@@ -742,23 +1756,115 @@
   "rating": "Pilot",
   "access": "Members",
   "xc": true,
-  "warn": "Check the club page first: the guide mentions a dispute over take-off permission."
+  "warn": "Check the club page first: the guide mentions a dispute over take-off permission.",
+  "drive_min": 147
  },
  {
-  "name": "Garth Hill",
+  "name": "Malvern Hills (east side)",
+  "club": "Malvern",
+  "lat": 52.0768,
+  "lon": -2.3401,
+  "position": "map list",
+  "wind": [
+   [
+    60.0,
+    120.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "warn": "Run by the Malvern club. Check their membership rules before you travel.",
+  "drive_min": 147
+ },
+ {
+  "name": "Rhigos",
   "club": "SE Wales",
-  "lat": 51.5443,
-  "lon": -3.28048,
+  "lat": 51.71741,
+  "lon": -3.55355,
   "position": "site guide",
   "wind": [
    [
-    67.5,
-    157.5
+    315.0,
+    45.0
    ]
   ],
   "rating": "Pilot",
   "access": "Open",
-  "xc": false
+  "xc": false,
+  "drive_min": 152
+ },
+ {
+  "name": "Nant-y-Moel",
+  "club": "SE Wales",
+  "lat": 51.63315,
+  "lon": -3.52571,
+  "position": "site guide",
+  "wind": [
+   [
+    202.5,
+    247.5
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 153
+ },
+ {
+  "name": "Cwmparc",
+  "club": "SE Wales",
+  "lat": 51.64537,
+  "lon": -3.54927,
+  "position": "site guide",
+  "wind": [
+   [
+    22.5,
+    67.5
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": false,
+  "drive_min": 154
+ },
+ {
+  "name": "Pen Cerrig Calch (Magic)",
+  "club": "SE Wales",
+  "lat": 51.89195,
+  "lon": -3.13938,
+  "position": "site guide",
+  "wind": [
+   [
+    157.5,
+    247.5
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": true,
+  "drive_min": 154
+ },
+ {
+  "name": "Merthyr",
+  "club": "SE Wales",
+  "lat": 51.72432,
+  "lon": -3.33571,
+  "position": "site guide",
+  "wind": [
+   [
+    247.5,
+    292.5
+   ],
+   [
+    348.75,
+    11.25
+   ]
+  ],
+  "rating": "CP",
+  "access": "Open",
+  "xc": true,
+  "drive_min": 154
  },
  {
   "name": "Hay Bluff",
@@ -783,162 +1889,8 @@
    "05-01",
    "05-31"
   ],
-  "note": "weekends only in May, for lambing"
- },
- {
-  "name": "Mynydd Machen",
-  "club": "SE Wales",
-  "lat": 51.60381,
-  "lon": -3.12237,
-  "position": "site guide",
-  "wind": [
-   [
-    22.5,
-    67.5
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": false,
-  "warn": "Only the north-east take-off is open."
- },
- {
-  "name": "Mynydd Meio",
-  "club": "SE Wales",
-  "lat": 51.58712,
-  "lon": -3.28187,
-  "position": "site guide",
-  "wind": [
-   [
-    202.5,
-    247.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": true
- },
- {
-  "name": "Nant-y-Moel",
-  "club": "SE Wales",
-  "lat": 51.63315,
-  "lon": -3.52571,
-  "position": "site guide",
-  "wind": [
-   [
-    202.5,
-    247.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true
- },
- {
-  "name": "Pandy",
-  "club": "SE Wales",
-  "lat": 51.90546,
-  "lon": -2.99267,
-  "position": "site guide",
-  "wind": [
-   [
-    45.0,
-    112.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true,
-  "closed": [
-   "05-01",
-   "05-21"
-  ],
-  "note": "closed 1 to 21 May"
- },
- {
-  "name": "Pen Cerrig Calch (Magic)",
-  "club": "SE Wales",
-  "lat": 51.89195,
-  "lon": -3.13938,
-  "position": "site guide",
-  "wind": [
-   [
-    157.5,
-    247.5
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": true
- },
- {
-  "name": "Pontlottyn",
-  "club": "SE Wales",
-  "lat": 51.73761,
-  "lon": -3.28157,
-  "position": "site guide",
-  "wind": [
-   [
-    22.5,
-    67.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": false
- },
- {
-  "name": "Rhigos",
-  "club": "SE Wales",
-  "lat": 51.71741,
-  "lon": -3.55355,
-  "position": "site guide",
-  "wind": [
-   [
-    315.0,
-    45.0
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Open",
-  "xc": false
- },
- {
-  "name": "Skirrid",
-  "club": "SE Wales",
-  "lat": 51.85882,
-  "lon": -2.97289,
-  "position": "site guide",
-  "wind": [
-   [
-    11.25,
-    33.75
-   ],
-   [
-    101.25,
-    123.75
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true
- },
- {
-  "name": "Sugar Loaf",
-  "club": "SE Wales",
-  "lat": 51.84322,
-  "lon": -3.0596,
-  "position": "site guide",
-  "wind": [
-   [
-    157.5,
-    202.5
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": true,
-  "warn": "Not on bank holiday weekends."
+  "note": "weekends only in May, for lambing",
+  "drive_min": 161
  },
  {
   "name": "Talybont",
@@ -954,887 +1906,7 @@
   ],
   "rating": "CP",
   "access": "Open",
-  "xc": true
- },
- {
-  "name": "Merthyr",
-  "club": "SE Wales",
-  "lat": 51.72432,
-  "lon": -3.33571,
-  "position": "site guide",
-  "wind": [
-   [
-    247.5,
-    292.5
-   ],
-   [
-    348.75,
-    11.25
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": true
- },
- {
-  "name": "Bedlinog",
-  "club": "SE Wales",
-  "lat": 51.72349,
-  "lon": -3.3037,
-  "position": "site guide",
-  "wind": [
-   [
-    225.0,
-    247.5
-   ],
-   [
-    22.5,
-    45.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": false,
-  "warn": "Shared with paramotors."
- },
- {
-  "name": "Selsley",
-  "club": "Avon",
-  "lat": 51.72725,
-  "lon": -2.25188,
-  "position": "site guide",
-  "wind": [
-   [
-    303.75,
-    348.75
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": true
- },
- {
-  "name": "Frocester",
-  "club": "Avon",
-  "lat": 51.70915,
-  "lon": -2.29953,
-  "position": "site guide",
-  "wind": [
-   [
-    258.75,
-    303.75
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Open",
   "xc": true,
-  "warn": "The guide recommends at least 100 hours of airtime."
- },
- {
-  "name": "Cam Long Down",
-  "club": "Avon",
-  "lat": 51.69379,
-  "lon": -2.32981,
-  "position": "site guide",
-  "wind": [
-   [
-    281.25,
-    22.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": false
- },
- {
-  "name": "Haresfield",
-  "club": "Avon",
-  "lat": 51.77904,
-  "lon": -2.25599,
-  "position": "site guide",
-  "wind": [
-   [
-    180.0,
-    225.0
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Open",
-  "xc": false,
-  "hold": true,
-  "note": "closed while take-off permission is sorted out"
- },
- {
-  "name": "Coward's Bowl",
-  "club": "Avon",
-  "lat": 51.10946,
-  "lon": -2.2785,
-  "position": "site guide",
-  "wind": [
-   [
-    202.5,
-    247.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": false
- },
- {
-  "name": "Morgan's Ridge",
-  "club": "Avon",
-  "lat": 51.11755,
-  "lon": -2.28283,
-  "position": "site guide",
-  "wind": [
-   [
-    292.5,
-    337.5
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": true,
-  "days": "midweek",
-  "note": "midweek only",
-  "warn": "Midweek only, not bank holidays, between 11am and 5:30pm."
- },
- {
-  "name": "Spencer's Bowl",
-  "club": "Avon",
-  "lat": 51.11395,
-  "lon": -2.28424,
-  "position": "site guide",
-  "wind": [
-   [
-    202.5,
-    225.0
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": true,
-  "days": "midweek",
-  "note": "midweek only",
-  "warn": "Midweek only, not bank holidays, between 11am and 5:30pm."
- },
- {
-  "name": "Westbury (Bratton Camp)",
-  "club": "Avon",
-  "lat": 51.26527,
-  "lon": -2.14471,
-  "position": "site guide",
-  "wind": [
-   [
-    337.5,
-    11.25
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": true
- },
- {
-  "name": "Bossington",
-  "club": "Condors",
-  "lat": 51.232,
-  "lon": -3.565,
-  "position": "approximate",
-  "wind": [
-   [
-    270.0,
-    337.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": false
- },
- {
-  "name": "Bickleigh",
-  "club": "Condors",
-  "lat": 50.86,
-  "lon": -3.5,
-  "position": "approximate",
-  "wind": [
-   [
-    22.5,
-    67.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": false
- },
- {
-  "name": "Branscombe",
-  "club": "Condors",
-  "lat": 50.687,
-  "lon": -3.13,
-  "position": "approximate",
-  "wind": [
-   [
-    157.5,
-    202.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": false,
-  "warn": "Contact Branscombe Airfield before flying."
- },
- {
-  "name": "Charmouth",
-  "club": "Condors",
-  "lat": 50.733,
-  "lon": -2.9,
-  "position": "approximate",
-  "wind": [
-   [
-    180.0,
-    225.0
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": false,
-  "closed": [
-   "07-15",
-   "08-31"
-  ],
-  "note": "closed in the school summer holidays"
- },
- {
-  "name": "Coney's Castle",
-  "club": "Condors",
-  "lat": 50.785,
-  "lon": -2.9,
-  "position": "approximate",
-  "wind": [
-   [
-    67.5,
-    90.0
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": false
- },
- {
-  "name": "Countisbury",
-  "club": "Condors",
-  "lat": 51.235,
-  "lon": -3.79,
-  "position": "approximate",
-  "wind": [
-   [
-    292.5,
-    360.0
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Open",
-  "xc": false,
-  "warn": "The guide recommends at least 100 hours of airtime."
- },
- {
-  "name": "Porlock Hill",
-  "club": "Condors",
-  "lat": 51.215,
-  "lon": -3.64,
-  "position": "approximate",
-  "wind": [
-   [
-    0.0,
-    67.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": false
- },
- {
-  "name": "Sandy Bay",
-  "club": "Condors",
-  "lat": 50.607,
-  "lon": -3.37,
-  "position": "approximate",
-  "wind": [
-   [
-    135.0,
-    157.5
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Open",
-  "xc": false,
-  "closed": [
-   "07-15",
-   "08-31"
-  ],
-  "note": "closed in school holidays",
-  "warn": "Also closed in spring school holidays. Check with Hawkridge Birds of Prey first."
- },
- {
-  "name": "Codden Hill",
-  "club": "North Devon",
-  "lat": 51.0487,
-  "lon": -4.0224,
-  "position": "site guide",
-  "wind": [
-   [
-    0.0,
-    45.0
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": true
- },
- {
-  "name": "Trentishoe Fields",
-  "club": "North Devon",
-  "lat": 51.2172,
-  "lon": -3.9547,
-  "position": "site guide",
-  "wind": [
-   [
-    345.0,
-    5.0
-   ]
-  ],
-  "rating": "Pilotplus100",
-  "access": "Members",
-  "xc": false
- },
- {
-  "name": "Holdstone Down",
-  "club": "North Devon",
-  "lat": 51.2149,
-  "lon": -3.9672,
-  "position": "site guide",
-  "wind": [
-   [
-    337.5,
-    22.5
-   ]
-  ],
-  "rating": "Pilotplus100",
-  "access": "Members",
-  "xc": false,
-  "closed": [
-   "03-01",
-   "08-31"
-  ],
-  "note": "closed March to August for nesting birds",
-  "warn": "Limited to 12 flying days a year."
- },
- {
-  "name": "Woolacombe",
-  "club": "North Devon",
-  "lat": 51.15919,
-  "lon": -4.20549,
-  "position": "site guide",
-  "wind": [
-   [
-    245.0,
-    340.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true
- },
- {
-  "name": "Putsborough",
-  "club": "North Devon",
-  "lat": 51.14378,
-  "lon": -4.22851,
-  "position": "site guide",
-  "wind": [
-   [
-    335.0,
-    25.0
-   ]
-  ],
-  "rating": "CPplus10",
-  "access": "Members",
-  "xc": false
- },
- {
-  "name": "Cornborough",
-  "club": "North Devon",
-  "lat": 51.0363,
-  "lon": -4.2577,
-  "position": "site guide",
-  "wind": [
-   [
-    295.0,
-    360.0
-   ]
-  ],
-  "rating": "Pilotplus50",
-  "access": "Members",
-  "xc": false
- },
- {
-  "name": "King Tor",
-  "club": "South Devon",
-  "lat": 50.61894,
-  "lon": -3.82658,
-  "position": "site guide",
-  "wind": [
-   [
-    22.5,
-    67.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true,
-  "warn": "Dartmoor site: check the army firing times first."
- },
- {
-  "name": "Corn Ridge and Sourton",
-  "club": "South Devon",
-  "lat": 50.68681,
-  "lon": -4.04936,
-  "position": "site guide",
-  "wind": [
-   [
-    292.5,
-    337.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true,
-  "warn": "Dartmoor site: check the army firing times first."
- },
- {
-  "name": "Widgery Cross",
-  "club": "South Devon",
-  "lat": 50.653,
-  "lon": -4.06936,
-  "position": "site guide",
-  "wind": [
-   [
-    258.75,
-    281.25
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true,
-  "warn": "Dartmoor site: check the army firing times first."
- },
- {
-  "name": "Black Hill",
-  "club": "South Devon",
-  "lat": 50.5979,
-  "lon": -3.7486,
-  "position": "site guide",
-  "wind": [
-   [
-    315.0,
-    11.25
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true
- },
- {
-  "name": "Milk Hill",
-  "club": "Thames Valley",
-  "lat": 51.37944,
-  "lon": -1.85787,
-  "position": "map list",
-  "wind": [
-   [
-    180.0,
-    270.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true
- },
- {
-  "name": "Milk Hill White Horse",
-  "club": "Thames Valley",
-  "lat": 51.374,
-  "lon": -1.85,
-  "position": "approximate",
-  "wind": [
-   [
-    135.0,
-    270.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true
- },
- {
-  "name": "Tan Hill",
-  "club": "Thames Valley",
-  "lat": 51.38035,
-  "lon": -1.87918,
-  "position": "map list",
-  "wind": [
-   [
-    90.0,
-    180.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true
- },
- {
-  "name": "Rybury",
-  "club": "Thames Valley",
-  "lat": 51.37261,
-  "lon": -1.87961,
-  "position": "map list",
-  "wind": [
-   [
-    202.5,
-    315.0
-   ]
-  ],
-  "rating": "CPplus25",
-  "access": "Members",
-  "xc": false,
-  "warn": "Limited to 20 flying days a year."
- },
- {
-  "name": "Golden Ball",
-  "club": "Thames Valley",
-  "lat": 51.368,
-  "lon": -1.84,
-  "position": "approximate",
-  "wind": [
-   [
-    112.5,
-    225.0
-   ]
-  ],
-  "rating": "Pilotplus100",
-  "access": "Members",
-  "xc": true
- },
- {
-  "name": "Combe Gibbet",
-  "club": "Thames Valley",
-  "lat": 51.3586,
-  "lon": -1.48144,
-  "position": "map list",
-  "wind": [
-   [
-    292.5,
-    22.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true,
-  "closed": [
-   "09-01",
-   "02-02"
-  ],
-  "note": "closed 1 Sept to 2 Feb for shooting"
- },
- {
-  "name": "Liddington",
-  "club": "Thames Valley",
-  "lat": 51.519,
-  "lon": -1.7,
-  "position": "approximate",
-  "wind": [
-   [
-    292.5,
-    337.5
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": false
- },
- {
-  "name": "Uffington",
-  "club": "Thames Valley",
-  "lat": 51.578,
-  "lon": -1.567,
-  "position": "approximate",
-  "wind": [
-   [
-    292.5,
-    45.0
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": false
- },
- {
-  "name": "Butser North",
-  "club": "Sky Surfers",
-  "lat": 50.98,
-  "lon": -0.98,
-  "position": "approximate",
-  "wind": [
-   [
-    340.0,
-    55.0
-   ]
-  ],
-  "rating": "CPplus10",
-  "access": "Members",
-  "xc": false,
-  "warn": "Open to full Wessex members under the agreement between the clubs."
- },
- {
-  "name": "Butser South",
-  "club": "Sky Surfers",
-  "lat": 50.97537,
-  "lon": -0.97685,
-  "position": "map list",
-  "wind": [
-   [
-    200.0,
-    225.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": false,
-  "warn": "Open to full Wessex members under the agreement between the clubs."
- },
- {
-  "name": "Butser West",
-  "club": "Sky Surfers",
-  "lat": 50.97671,
-  "lon": -0.98731,
-  "position": "site guide",
-  "wind": [
-   [
-    265.0,
-    325.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": false,
-  "warn": "Open to full Wessex members under the agreement between the clubs."
- },
- {
-  "name": "Chalton",
-  "club": "Sky Surfers",
-  "lat": 50.9299,
-  "lon": -0.954,
-  "position": "site guide",
-  "wind": [
-   [
-    20.0,
-    100.0
-   ]
-  ],
-  "rating": "CPplus10",
-  "access": "Open",
-  "xc": false,
-  "closed": [
-   "10-01",
-   "01-31"
-  ],
-  "note": "closed October to January"
- },
- {
-  "name": "Mercury",
-  "club": "Sky Surfers",
-  "lat": 50.97411,
-  "lon": -1.03835,
-  "position": "site guide",
-  "wind": [
-   [
-    45.0,
-    100.0
-   ]
-  ],
-  "rating": "CPplus10",
-  "access": "Members",
-  "xc": false,
-  "warn": "Open to full Wessex members under the agreement between the clubs. Check with the farm each day."
- },
- {
-  "name": "Whitewool",
-  "club": "Sky Surfers",
-  "lat": 50.9788,
-  "lon": -1.0755,
-  "position": "site guide",
-  "wind": [
-   [
-    20.0,
-    100.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": false,
-  "warn": "Open to full Wessex members under the agreement between the clubs."
- },
- {
-  "name": "Harting Down",
-  "club": "Sky Surfers",
-  "lat": 50.955,
-  "lon": -0.865,
-  "position": "approximate",
-  "wind": [
-   [
-    340.0,
-    40.0
-   ]
-  ],
-  "rating": "CPplus10",
-  "access": "Members",
-  "xc": false,
-  "hold": true,
-  "note": "members of the Sky Surfing Club only"
- },
- {
-  "name": "Meon Shore",
-  "club": "Sky Surfers",
-  "lat": 50.815,
-  "lon": -1.24,
-  "position": "approximate",
-  "wind": [
-   [
-    205.0,
-    240.0
-   ]
-  ],
-  "rating": "CPplus25",
-  "access": "Members",
-  "xc": false,
-  "hold": true,
-  "note": "members of the Sky Surfing Club only"
- },
- {
-  "name": "Matterley Bowl",
-  "club": "Sky Surfers",
-  "lat": 51.04667,
-  "lon": -1.24661,
-  "position": "site guide",
-  "wind": [
-   [
-    350.0,
-    20.0
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": false,
-  "hold": true,
-  "note": "closed until further notice"
- },
- {
-  "name": "Southbourne",
-  "club": "Wessex",
-  "lat": 50.72,
-  "lon": -1.8,
-  "position": "approximate",
-  "wind": [
-   [
-    160.0,
-    200.0
-   ]
-  ],
-  "rating": "Pilot",
-  "access": "Members",
-  "xc": false
- },
- {
-  "name": "Friar Waddon",
-  "club": "Wessex",
-  "lat": 50.66722,
-  "lon": -2.50917,
-  "position": "site guide",
-  "wind": [
-   [
-    160.0,
-    200.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": false
- },
- {
-  "name": "Knitson",
-  "club": "Wessex",
-  "lat": 50.63056,
-  "lon": -1.99278,
-  "position": "site guide",
-  "wind": [
-   [
-    180.0,
-    230.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Open",
-  "xc": false
- },
- {
-  "name": "Barton on Sea",
-  "club": "Wessex",
-  "lat": 50.73528,
-  "lon": -1.65944,
-  "position": "site guide",
-  "wind": [
-   [
-    135.0,
-    225.0
-   ]
-  ],
-  "rating": "CPplus25",
-  "access": "Members",
-  "xc": false,
-  "warn": "A phone call to the council and to Bournemouth air traffic control is needed first."
- },
- {
-  "name": "Malvern Hills (east side)",
-  "club": "Malvern",
-  "lat": 52.0768,
-  "lon": -2.3401,
-  "position": "map list",
-  "wind": [
-   [
-    60.0,
-    120.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true,
-  "warn": "Run by the Malvern club. Check their membership rules before you travel."
- },
- {
-  "name": "Leckhampton",
-  "club": "Malvern",
-  "lat": 51.863,
-  "lon": -2.078,
-  "position": "approximate",
-  "wind": [
-   [
-    315.0,
-    45.0
-   ]
-  ],
-  "rating": "CP",
-  "access": "Members",
-  "xc": true,
-  "warn": "Run by the Malvern club. Check their membership rules before you travel."
+  "drive_min": 201
  }
 ]
