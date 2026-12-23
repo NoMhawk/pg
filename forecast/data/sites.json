@@ -1907,6 +1907,9 @@
   "rating": "CP",
   "access": "Open",
   "xc": true,
-  "drive_min": 201
+  "park": [
+   51.849156,
+   -3.370955
+  ]
  }
 ]

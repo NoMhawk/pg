@@ -95,7 +95,7 @@ def assess(site, w, day):
 
 def xc_needed(drive):
     """XC score that makes a drive worthwhile. Nearby sites need none."""
-    return 0 if drive <= CFG['near_drive_min'] else CFG['far_needs_xc'] if drive <= CFG['very_far_min'] else CFG['very_far_needs_xc']
+    return 0 if drive <= CFG['near_drive_min'] else CFG['far_needs_xc'] if drive <= CFG['very_far_min'] else CFG['very_far_needs_xc'] if drive <= 120 else CFG['over_two_hours_needs_xc']
 
 def rank(r):
     """Best first. Each extra 3 minutes beyond the near limit costs one XC point, so a long drive must be clearly better."""
