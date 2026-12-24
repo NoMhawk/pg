@@ -837,7 +837,7 @@
   "wind": [
    [
     315.0,
-    11.25
+    45.0
    ]
   ],
   "rating": "CP",
@@ -938,15 +938,15 @@
   "drive_min": 99
  },
  {
-  "name": "Corn Ridge and Sourton",
+  "name": "Corn Ridge",
   "club": "South Devon",
   "lat": 50.68681,
   "lon": -4.04936,
   "position": "site guide",
   "wind": [
    [
-    292.5,
-    337.5
+    290.0,
+    70.0
    ]
   ],
   "rating": "CP",
@@ -1017,8 +1017,8 @@
   "position": "site guide",
   "wind": [
    [
-    22.5,
-    67.5
+    0.0,
+    115.0
    ]
   ],
   "rating": "CP",
@@ -1052,8 +1052,8 @@
   "position": "site guide",
   "wind": [
    [
-    258.75,
-    281.25
+    190.0,
+    310.0
    ]
   ],
   "rating": "CP",
@@ -1912,5 +1912,90 @@
   ],
   "note": "weekends only in May, for lambing",
   "drive_min": 161
+ },
+ {
+  "name": "Belstone",
+  "club": "South Devon",
+  "lat": 50.69875,
+  "lon": -3.96533,
+  "position": "site guide",
+  "wind": [
+   [
+    45.0,
+    145.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "warn": "Dartmoor site: check the army firing times first."
+ },
+ {
+  "name": "Meldon Hill",
+  "club": "South Devon",
+  "lat": 50.6609,
+  "lon": -3.8477,
+  "position": "site guide",
+  "wind": [
+   [
+    335.0,
+    25.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "warn": "Dartmoor site: check the army firing times first."
+ },
+ {
+  "name": "Cox Tor",
+  "club": "South Devon",
+  "lat": 50.5669,
+  "lon": -4.0768,
+  "position": "site guide",
+  "wind": [
+   [
+    200.0,
+    340.0
+   ]
+  ],
+  "rating": "CP",
+  "access": "Members",
+  "xc": true,
+  "warn": "Dartmoor site: check the army firing times first."
+ },
+ {
+  "name": "Chinkwell",
+  "club": "South Devon",
+  "lat": 50.589,
+  "lon": -3.7966,
+  "position": "site guide",
+  "wind": [
+   [
+    180.0,
+    270.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": true,
+  "warn": "Dartmoor site: check the army firing times first."
+ },
+ {
+  "name": "Sourton Tors",
+  "club": "South Devon",
+  "lat": 50.6911,
+  "lon": -4.0639,
+  "position": "site guide",
+  "wind": [
+   [
+    245.0,
+    340.0
+   ]
+  ],
+  "rating": "Pilot",
+  "access": "Members",
+  "xc": true,
+  "warn": "Dartmoor site: check the army firing times first."
  }
 ]
