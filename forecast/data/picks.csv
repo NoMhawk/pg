@@ -9,3 +9,5 @@ issued,target,lead,pick,drive,start,end,hours,confidence,xc,wind,gust,dir
 2026-12-24am,2026-12-24,0,Eype,43,9,11,2,100,0,13,26,226
 2026-12-24am,2026-12-25,1,NON-FLYING,,,,,,,,,
 2026-12-24am,2026-12-26,2,NON-FLYING,,,,,,,,,
+2026-12-24pm,2026-12-25,1,Bulbarrow,43,10,16,6,72,0,12,26,231
+2026-12-24pm,2026-12-26,2,NON-FLYING,,,,,,,,,
