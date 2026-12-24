@@ -2,10 +2,7 @@ name: Flying forecast
 # Times are UTC, so both runs are an hour later by the clock in British Summer Time.
 on:
   schedule:
-    - cron: '17 6 * * *'
-    - cron: '52 6 * * *'  # spare, GitHub sometimes skips a scheduled run
-    - cron: '43 18 * * *'
-    - cron: '22 19 * * *'  # spare
+    - cron: '23 */2 * * *'  # GitHub runs these up to several hours late, so ask often
   workflow_dispatch:
   push:
     branches: [main]

@@ -135,6 +135,8 @@ def main():
         for a, w in zip(AIR, ax):
             air += [tag | dict(airfield=a['id'], hour=h, wind=round(st.mean(v['wind_speed_10m'] for v in vs)), gust=round(st.mean(v['wind_gusts_10m'] for v in vs)),
                                dir=round(mean_dir([v['wind_direction_10m'] for v in vs]))) for h, vs in hours(w, day).items()]
+    # The morning forecast on record is the last one made before 9am. Later runs refresh the page, not the record.
+    if slot == 'am' and now.hour >= 9 and any(p['issued'] == issued for p in read('picks.csv')): picks, scores, air = [], [], []
     cols = 'drive start end hours confidence xc wind gust dir reason'.split()
     allp = upsert('picks.csv', picks, ('issued', 'target'), ['issued', 'target', 'lead', 'pick']+cols[:-1])
     upsert('site_scores.csv', scores, ('issued', 'target', 'site'), ['issued', 'target', 'lead', 'site', 'fly']+cols)
