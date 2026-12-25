@@ -11,3 +11,6 @@ issued,target,lead,pick,drive,start,end,hours,confidence,xc,wind,gust,dir
 2026-12-24am,2026-12-26,2,NON-FLYING,,,,,,,,,
 2026-12-24pm,2026-12-25,1,Bulbarrow,43,11,16,5,80,0,11,25,231
 2026-12-24pm,2026-12-26,2,NON-FLYING,,,,,,,,,
+2026-12-25am,2026-12-25,0,Bulbarrow,43,10,15,5,80,0,10,26,232
+2026-12-25am,2026-12-26,1,NON-FLYING,,,,,,,,,
+2026-12-25am,2026-12-27,2,Cowdown,24,9,15,6,94,0,9,20,273
