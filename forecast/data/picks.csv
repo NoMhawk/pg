@@ -16,3 +16,6 @@ issued,target,lead,pick,drive,start,end,hours,confidence,xc,wind,gust,dir
 2026-12-25am,2026-12-27,2,Cowdown,24,9,15,6,94,0,9,20,273
 2026-12-25pm,2026-12-26,1,NON-FLYING,,,,,,,,,
 2026-12-25pm,2026-12-27,2,Corton Denham,23,10,16,6,83,0,9,25,255
+2026-12-26am,2026-12-26,0,NON-FLYING,,,,,,,,,
+2026-12-26am,2026-12-27,1,Corton Denham,23,9,16,7,81,0,9,25,252
+2026-12-26am,2026-12-28,2,NON-FLYING,,,,,,,,,
