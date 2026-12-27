@@ -10,18 +10,39 @@ on:
 permissions:
   contents: write
 concurrency: flying-forecast
+# The free weather service limits requests by internet address, and GitHub's addresses are shared.
+# So if one try is refused, the next job tries again from a different machine.
 jobs:
-  run:
+  first:
     runs-on: ubuntu-latest
     timeout-minutes: 10
-    steps:
+    outputs: &outputs
+      result: ${{ steps.forecast.outcome }}
+    steps: &steps
       - uses: actions/checkout@v4
-      - run: test -f forecast/data/sites.json || python3 forecast/build_sites.py
+        with:
+          ref: main
       - run: python3 forecast/drive_times.py
-      - run: python3 forecast/forecast.py
-      - run: |
+      - id: forecast
+        continue-on-error: ${{ github.job != 'third' }}
+        run: python3 forecast/forecast.py
+      - if: steps.forecast.outcome == 'success'
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add forecast
           git diff --cached --quiet || git commit -m "Update flying forecast"
           git pull --rebase && git push
+  second:
+    needs: first
+    if: needs.first.outputs.result == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    outputs: *outputs
+    steps: *steps
+  third:
+    needs: second
+    if: needs.second.outputs.result == 'failure'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps: *steps

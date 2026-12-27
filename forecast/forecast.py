@@ -15,7 +15,7 @@ def get(url, **q):
     for i in range(3):
         try: return json.load(urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'flying-forecast'}), timeout=60))
         except Exception as e:
-            print('fetch problem:', url[:60], e)
+            print('fetch problem:', url[:60], e, e.read()[:200] if hasattr(e, 'read') else '')
             if i == 2: raise
             time.sleep(70)  # the free weather service limits requests per minute
 
