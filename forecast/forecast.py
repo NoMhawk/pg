@@ -17,7 +17,7 @@ def get(url, **q):
         except Exception as e:
             print('fetch problem:', url[:60], e)
             if i == 2: raise
-            time.sleep(15*(i+1))
+            time.sleep(70)  # the free weather service limits requests per minute
 
 def weather(places):
     if len(places) > 40: return weather(places[:40])+weather(places[40:])
