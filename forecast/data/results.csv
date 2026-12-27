@@ -10,3 +10,8 @@ target,issued,lead,pick,right,source
 2026-12-25,2026-12-24am,1,NON-FLYING,1,model
 2026-12-25,2026-12-24pm,1,Bulbarrow,0,model
 2026-12-25,2026-12-25am,0,Bulbarrow,0,model
+2026-12-26,2026-12-24am,2,NON-FLYING,1,model
+2026-12-26,2026-12-24pm,2,NON-FLYING,1,model
+2026-12-26,2026-12-25am,1,NON-FLYING,1,model
+2026-12-26,2026-12-25pm,1,NON-FLYING,1,model
+2026-12-26,2026-12-26am,0,NON-FLYING,1,model
