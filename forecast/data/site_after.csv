@@ -591,7 +591,7 @@ target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
 2026-12-27,Bedlinog,0,144,,,0,0,0,11,27,271,wind direction
 2026-12-27,Beer Head,0,56,,,0,0,0,11,27,284,wind direction
 2026-12-27,Bell Hill,1,41,12,16,4,83,0,10,23,284,
-2026-12-27,Belstone,0,106,,,0,0,0,17,40,284,wind direction
+2026-12-27,Belstone,0,106,,,0,0,0,17,40,285,wind direction
 2026-12-27,Bickleigh,0,77,,,0,0,0,12,26,289,wind direction
 2026-12-27,Black Hill,0,89,,,0,0,0,14,33,297,wind direction
 2026-12-27,Blaenavon,0,136,,,0,0,0,12,32,269,wind direction
@@ -608,7 +608,7 @@ target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
 2026-12-27,Charmouth,0,44,,,0,0,0,10,24,286,wind direction
 2026-12-27,Chinkwell,0,94,,,0,0,0,15,40,294,wind direction
 2026-12-27,Codden Hill,0,105,,,0,0,0,14,28,284,wind direction
-2026-12-27,Combe Gibbet,0,91,,,0,0,0,11,22,260,closed 1 Sept to 2 Feb for shooting
+2026-12-27,Combe Gibbet,0,91,,,0,0,0,11,22,261,closed 1 Sept to 2 Feb for shooting
 2026-12-27,Coney's Castle,0,36,,,0,0,0,10,24,282,wind direction
 2026-12-27,Corn Ridge,0,99,,,0,0,0,15,40,283,wind direction
 2026-12-27,Cornborough,0,112,,,0,0,0,16,31,279,wind direction
@@ -617,11 +617,11 @@ target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
 2026-12-27,Coward's Bowl,0,43,,,0,0,0,11,29,274,wind direction
 2026-12-27,Cowdown,0,24,,,0,0,0,10,23,279,wind direction
 2026-12-27,Cox Tor,0,120,,,0,0,0,16,38,296,too windy
-2026-12-27,Crook Peak,0,69,,,0,0,0,11,28,273,wind direction
+2026-12-27,Crook Peak,0,69,,,0,0,0,11,28,272,wind direction
 2026-12-27,Cwmbran (Fairwater),0,116,,,0,0,0,11,31,269,wind direction
 2026-12-27,Cwmbran (Mountain Air),0,115,,,0,0,0,11,34,268,wind direction
 2026-12-27,Cwmparc,0,154,,,0,0,0,12,39,276,wind direction
-2026-12-27,Draycott,0,50,,,0,0,0,11,31,273,wind direction
+2026-12-27,Draycott,0,50,,,0,0,0,12,31,273,wind direction
 2026-12-27,East Hill,0,63,,,0,0,0,11,27,289,too gusty to launch
 2026-12-27,Ebbw Vale,0,132,,,0,0,0,11,30,271,wind direction
 2026-12-27,Eype,0,43,,,0,0,0,9,22,277,wind direction
@@ -632,7 +632,7 @@ target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
 2026-12-27,Garth Hill,0,124,,,0,0,0,10,27,270,wind direction
 2026-12-27,Garway Hill,0,147,,,0,0,0,8,20,245,wind direction
 2026-12-27,Golden Ball,0,86,,,0,0,0,11,23,263,wind direction
-2026-12-27,Hambledon Hill,0,36,,,0,0,0,9,23,275,wind direction
+2026-12-27,Hambledon Hill,0,36,,,0,0,0,10,23,276,wind direction
 2026-12-27,Haresfield,0,114,,,0,0,0,8,19,245,closed while take-off permission is sorted out
 2026-12-27,Harting Down,0,135,,,0,0,0,9,20,262,members of the Sky Surfing Club only
 2026-12-27,Hay Bluff,0,161,,,0,0,0,16,54,267,wind direction
@@ -672,10 +672,10 @@ target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
 2026-12-27,Putsborough,0,123,,,0,0,0,16,31,280,wind direction
 2026-12-27,Rhigos,0,152,,,0,0,0,12,37,275,wind direction
 2026-12-27,Ringstead,0,50,,,0,0,0,9,21,276,wind direction
-2026-12-27,Rybury,1,94,12,16,4,92,0,12,24,269,
+2026-12-27,Rybury,1,94,12,16,4,92,0,12,24,270,
 2026-12-27,Sandy Bay,0,77,,,0,0,0,12,25,293,wind direction
 2026-12-27,Selsley,0,112,,,0,0,0,9,19,252,wind direction
-2026-12-27,Skirrid,0,131,,,0,0,0,10,30,262,wind direction
+2026-12-27,Skirrid,0,131,,,0,0,0,10,30,263,wind direction
 2026-12-27,Sourton Tors,0,97,,,0,0,0,15,40,283,too windy
 2026-12-27,Southbourne,0,82,,,0,0,0,8,19,274,wind direction
 2026-12-27,Spencer's Bowl,0,45,,,0,0,0,11,29,274,midweek only
