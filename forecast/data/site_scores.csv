@@ -3135,3 +3135,225 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2026-12-28am,2026-12-30,2,Widgery Cross,0,105,,,0,0,0,15,34,247,too windy
 2026-12-28am,2026-12-30,2,Winklebury,0,60,,,0,0,0,12,27,245,wind direction
 2026-12-28am,2026-12-30,2,Woolacombe,0,125,,,0,0,0,19,36,251,too windy
+2026-12-28pm,2026-12-29,1,Abertysswg,0,144,,,0,0,0,14,38,255,wind direction
+2026-12-28pm,2026-12-29,1,Ballard Down,0,68,,,0,0,0,14,34,249,wind direction
+2026-12-28pm,2026-12-29,1,Barton on Sea,0,95,,,0,0,0,14,27,248,wind direction
+2026-12-28pm,2026-12-29,1,Batcombe,0,23,,,0,0,0,14,27,246,closed 1 Oct to 2 Feb
+2026-12-28pm,2026-12-29,1,Bedlinog,0,144,,,0,0,0,15,42,253,wind direction
+2026-12-28pm,2026-12-29,1,Beer Head,0,56,,,0,0,0,14,30,243,wind direction
+2026-12-28pm,2026-12-29,1,Bell Hill,0,41,,,0,0,0,13,27,245,wind direction
+2026-12-28pm,2026-12-29,1,Belstone,0,106,,,0,0,0,18,42,253,wind direction
+2026-12-28pm,2026-12-29,1,Bickleigh,0,77,,,0,0,0,13,29,249,wind direction
+2026-12-28pm,2026-12-29,1,Black Hill,0,89,,,0,0,0,14,32,252,wind direction
+2026-12-28pm,2026-12-29,1,Blaenavon,0,136,,,0,0,0,15,41,254,wind direction
+2026-12-28pm,2026-12-29,1,Blorenge,0,128,,,0,0,0,14,42,249,wind direction
+2026-12-28pm,2026-12-29,1,Bossington,0,98,,,0,0,0,19,34,254,wind direction
+2026-12-28pm,2026-12-29,1,Branscombe,0,62,,,0,0,0,13,29,243,wind direction
+2026-12-28pm,2026-12-29,1,Bucknole,0,55,,,0,0,0,12,26,251,wind direction
+2026-12-28pm,2026-12-29,1,Bulbarrow,1,43,9,12,3,78,0,12,24,239,
+2026-12-28pm,2026-12-29,1,Butser North,0,122,,,0,0,0,13,26,243,wind direction
+2026-12-28pm,2026-12-29,1,Butser South,0,126,,,0,0,0,13,26,242,wind direction
+2026-12-28pm,2026-12-29,1,Butser West,0,121,,,0,0,0,13,26,242,wind direction
+2026-12-28pm,2026-12-29,1,Cam Long Down,0,107,,,0,0,0,13,37,233,wind direction
+2026-12-28pm,2026-12-29,1,Chalton,0,127,,,0,0,0,11,24,242,closed October to January
+2026-12-28pm,2026-12-29,1,Charmouth,0,44,,,0,0,0,13,27,244,wind direction
+2026-12-28pm,2026-12-29,1,Chinkwell,0,94,,,0,0,0,14,36,252,too windy
+2026-12-28pm,2026-12-29,1,Codden Hill,0,105,,,0,0,0,16,31,252,wind direction
+2026-12-28pm,2026-12-29,1,Combe Gibbet,0,91,,,0,0,0,13,29,235,closed 1 Sept to 2 Feb for shooting
+2026-12-28pm,2026-12-29,1,Coney's Castle,0,36,,,0,0,0,12,27,245,wind direction
+2026-12-28pm,2026-12-29,1,Corn Ridge,0,99,,,0,0,0,18,43,249,wind direction
+2026-12-28pm,2026-12-29,1,Cornborough,0,112,,,0,0,0,18,34,249,wind direction
+2026-12-28pm,2026-12-29,1,Corton Denham,0,23,9,13,4,83,0,12,25,237,weekends only
+2026-12-28pm,2026-12-29,1,Countisbury,0,103,,,0,0,0,19,50,252,wind direction
+2026-12-28pm,2026-12-29,1,Coward's Bowl,0,43,9,10,1,67,0,9,20,232,wind direction
+2026-12-28pm,2026-12-29,1,Cowdown,0,24,,,0,0,0,14,27,245,wind direction
+2026-12-28pm,2026-12-29,1,Cox Tor,0,120,,,0,0,0,16,36,255,too windy
+2026-12-28pm,2026-12-29,1,Crook Peak,0,69,9,10,1,100,0,9,19,211,rain
+2026-12-28pm,2026-12-29,1,Cwmbran (Fairwater),0,116,,,0,0,0,14,41,249,wind direction
+2026-12-28pm,2026-12-29,1,Cwmbran (Mountain Air),0,115,,,0,0,0,13,38,249,wind direction
+2026-12-28pm,2026-12-29,1,Cwmparc,0,154,,,0,0,0,17,50,257,wind direction
+2026-12-28pm,2026-12-29,1,Draycott,0,50,,,0,0,0,11,29,238,wind direction
+2026-12-28pm,2026-12-29,1,East Hill,0,63,,,0,0,0,12,26,250,wind direction
+2026-12-28pm,2026-12-29,1,Ebbw Vale,0,132,,,0,0,0,14,41,255,wind direction
+2026-12-28pm,2026-12-29,1,Eype,0,43,,,0,0,0,14,29,243,wind direction
+2026-12-28pm,2026-12-29,1,Farway,0,62,,,0,0,0,12,26,248,wind direction
+2026-12-28pm,2026-12-29,1,Fochriw,0,146,,,0,0,0,15,42,253,too gusty
+2026-12-28pm,2026-12-29,1,Friar Waddon,0,42,,,0,0,0,16,36,249,wind direction
+2026-12-28pm,2026-12-29,1,Frocester,0,110,,,0,0,0,13,37,234,wind direction
+2026-12-28pm,2026-12-29,1,Garth Hill,0,124,,,0,0,0,14,41,256,wind direction
+2026-12-28pm,2026-12-29,1,Garway Hill,1,147,9,11,2,67,0,8,19,225,
+2026-12-28pm,2026-12-29,1,Golden Ball,0,86,,,0,0,0,13,28,240,wind direction
+2026-12-28pm,2026-12-29,1,Hambledon Hill,0,36,,,0,0,0,13,27,247,wind direction
+2026-12-28pm,2026-12-29,1,Haresfield,0,114,,,0,0,0,13,30,232,closed while take-off permission is sorted out
+2026-12-28pm,2026-12-29,1,Harting Down,0,135,,,0,0,0,11,24,237,members of the Sky Surfing Club only
+2026-12-28pm,2026-12-29,1,Hay Bluff,0,161,,,0,0,0,18,54,253,wind direction
+2026-12-28pm,2026-12-29,1,Holdstone Down,0,109,,,0,0,0,18,44,249,wind direction
+2026-12-28pm,2026-12-29,1,Kimmeridge,0,64,,,0,0,0,15,36,248,too windy
+2026-12-28pm,2026-12-29,1,King Tor,0,104,,,0,0,0,14,36,251,wind direction
+2026-12-28pm,2026-12-29,1,Knitson,0,64,,,0,0,0,14,34,249,wind direction
+2026-12-28pm,2026-12-29,1,Leckhampton,0,132,,,0,0,0,15,34,238,wind direction
+2026-12-28pm,2026-12-29,1,Liddington,0,105,,,0,0,0,14,30,239,wind direction
+2026-12-28pm,2026-12-29,1,Long Knoll,0,36,,,0,0,0,13,28,241,wind direction
+2026-12-28pm,2026-12-29,1,Maes Knoll,0,65,,,0,0,0,13,34,243,wind direction
+2026-12-28pm,2026-12-29,1,Maiden Castle,0,35,,,0,0,0,16,36,249,wind direction
+2026-12-28pm,2026-12-29,1,Malvern Hills (east side),0,147,,,0,0,0,10,30,220,wind direction
+2026-12-28pm,2026-12-29,1,Marleycombe,0,68,,,0,0,0,13,27,244,wind direction
+2026-12-28pm,2026-12-29,1,Matterley Bowl,0,99,,,0,0,0,11,24,235,closed until further notice
+2026-12-28pm,2026-12-29,1,Meldon Hill,0,101,,,0,0,0,14,30,255,wind direction
+2026-12-28pm,2026-12-29,1,Meon Shore,0,118,,,0,0,0,14,26,246,members of the Sky Surfing Club only
+2026-12-28pm,2026-12-29,1,Mercury,0,117,,,0,0,0,12,25,242,wind direction
+2026-12-28pm,2026-12-29,1,Mere Rifle Range,0,45,,,0,0,0,13,30,243,wind direction
+2026-12-28pm,2026-12-29,1,Merthyr,0,154,,,0,0,0,15,42,253,too gusty
+2026-12-28pm,2026-12-29,1,Milk Hill,0,113,,,0,0,0,13,30,241,low cloud
+2026-12-28pm,2026-12-29,1,Milk Hill White Horse,0,114,,,0,0,0,13,28,241,low cloud
+2026-12-28pm,2026-12-29,1,Monks Down,0,51,,,0,0,0,13,27,247,"site removed by the owner, kept for its forecast only"
+2026-12-28pm,2026-12-29,1,Morgan's Ridge,0,42,,,0,0,0,13,30,243,wind direction
+2026-12-28pm,2026-12-29,1,Mynydd Machen,0,125,,,0,0,0,14,38,255,wind direction
+2026-12-28pm,2026-12-29,1,Mynydd Meio,0,128,,,0,0,0,15,38,255,wind direction
+2026-12-28pm,2026-12-29,1,Nant-y-Moel,0,153,,,0,0,0,16,48,257,wind direction
+2026-12-28pm,2026-12-29,1,Ninebarrow Down,0,62,,,0,0,0,15,34,249,wind direction
+2026-12-28pm,2026-12-29,1,North Hill,0,88,,,0,0,0,16,34,254,wind direction
+2026-12-28pm,2026-12-29,1,Okeford,0,37,,,0,0,0,13,27,245,wind direction
+2026-12-28pm,2026-12-29,1,Pandy,0,138,,,0,0,0,15,41,252,wind direction
+2026-12-28pm,2026-12-29,1,Pen Cerrig Calch (Magic),0,154,,,0,0,0,17,42,258,wind direction
+2026-12-28pm,2026-12-29,1,Pontlottyn,0,144,,,0,0,0,14,38,256,wind direction
+2026-12-28pm,2026-12-29,1,Porlock Hill,0,99,,,0,0,0,18,51,254,wind direction
+2026-12-28pm,2026-12-29,1,Portland East,0,60,,,0,0,0,17,38,251,wind direction
+2026-12-28pm,2026-12-29,1,Portland West,0,56,,,0,0,0,17,38,251,wind direction
+2026-12-28pm,2026-12-29,1,Putsborough,0,123,,,0,0,0,19,38,249,wind direction
+2026-12-28pm,2026-12-29,1,Rhigos,0,152,,,0,0,0,16,48,258,wind direction
+2026-12-28pm,2026-12-29,1,Ringstead,0,50,,,0,0,0,15,33,248,too windy
+2026-12-28pm,2026-12-29,1,Rybury,0,94,,,0,0,0,13,27,241,low cloud
+2026-12-28pm,2026-12-29,1,Sandy Bay,0,77,,,0,0,0,10,25,243,wind direction
+2026-12-28pm,2026-12-29,1,Selsley,0,112,,,0,0,0,13,29,236,wind direction
+2026-12-28pm,2026-12-29,1,Skirrid,0,131,,,0,0,0,12,34,240,wind direction
+2026-12-28pm,2026-12-29,1,Sourton Tors,0,97,,,0,0,0,18,43,249,too windy
+2026-12-28pm,2026-12-29,1,Southbourne,0,82,,,0,0,0,13,27,247,wind direction
+2026-12-28pm,2026-12-29,1,Spencer's Bowl,0,45,,,0,0,0,13,30,243,wind direction
+2026-12-28pm,2026-12-29,1,St Aldhelms,0,67,,,0,0,0,18,39,250,too windy
+2026-12-28pm,2026-12-29,1,Sugar Loaf,0,141,,,0,0,0,14,36,252,wind direction
+2026-12-28pm,2026-12-29,1,Swallowcliffe Down,0,57,,,0,0,0,13,27,245,wind direction
+2026-12-28pm,2026-12-29,1,Talybont,0,160,,,0,0,0,17,49,255,wind direction
+2026-12-28pm,2026-12-29,1,Tan Hill,0,101,,,0,0,0,14,30,240,wind direction
+2026-12-28pm,2026-12-29,1,Trentishoe Fields,0,110,,,0,0,0,18,44,249,wind direction
+2026-12-28pm,2026-12-29,1,Ubley,0,51,,,0,0,0,13,34,239,wind direction
+2026-12-28pm,2026-12-29,1,Uffington,0,119,,,0,0,0,15,30,238,wind direction
+2026-12-28pm,2026-12-29,1,Westbury (Bratton Camp),0,61,,,0,0,0,13,26,235,wind direction
+2026-12-28pm,2026-12-29,1,Westbury White Horse,0,61,,,0,0,0,13,29,236,wind direction
+2026-12-28pm,2026-12-29,1,White Horse (Osmington),0,42,,,0,0,0,16,33,250,wind direction
+2026-12-28pm,2026-12-29,1,Whitesheet,0,55,,,0,0,0,13,27,246,wind direction
+2026-12-28pm,2026-12-29,1,Whitewool,0,113,,,0,0,0,11,24,241,wind direction
+2026-12-28pm,2026-12-29,1,Widgery Cross,0,105,,,0,0,0,16,34,249,too windy
+2026-12-28pm,2026-12-29,1,Winklebury,0,60,,,0,0,0,13,27,246,wind direction
+2026-12-28pm,2026-12-29,1,Woolacombe,0,125,,,0,0,0,20,42,248,too windy
+2026-12-28pm,2026-12-30,2,Abertysswg,0,144,,,0,0,0,12,33,249,wind direction
+2026-12-28pm,2026-12-30,2,Ballard Down,0,68,,,0,0,0,11,26,260,wind direction
+2026-12-28pm,2026-12-30,2,Barton on Sea,0,95,,,0,0,0,13,27,258,wind direction
+2026-12-28pm,2026-12-30,2,Batcombe,0,23,,,0,0,0,12,26,250,closed 1 Oct to 2 Feb
+2026-12-28pm,2026-12-30,2,Bedlinog,0,144,,,0,0,0,12,37,248,wind direction
+2026-12-28pm,2026-12-30,2,Beer Head,0,56,,,0,0,0,14,27,253,wind direction
+2026-12-28pm,2026-12-30,2,Bell Hill,0,41,,,0,0,0,11,24,250,wind direction
+2026-12-28pm,2026-12-30,2,Belstone,0,106,,,0,0,0,16,42,251,wind direction
+2026-12-28pm,2026-12-30,2,Bickleigh,0,77,,,0,0,0,12,28,252,wind direction
+2026-12-28pm,2026-12-30,2,Black Hill,0,89,,,0,0,0,13,32,256,wind direction
+2026-12-28pm,2026-12-30,2,Blaenavon,0,136,,,0,0,0,13,36,246,wind direction
+2026-12-28pm,2026-12-30,2,Blorenge,0,128,,,0,0,0,12,35,244,wind direction
+2026-12-28pm,2026-12-30,2,Bossington,0,98,,,0,0,0,16,34,251,wind direction
+2026-12-28pm,2026-12-30,2,Branscombe,0,62,,,0,0,0,13,27,253,wind direction
+2026-12-28pm,2026-12-30,2,Bucknole,0,55,,,0,0,0,12,25,254,wind direction
+2026-12-28pm,2026-12-30,2,Bulbarrow,0,43,,,0,0,0,11,25,249,wind direction
+2026-12-28pm,2026-12-30,2,Butser North,0,122,,,0,0,0,11,22,247,wind direction
+2026-12-28pm,2026-12-30,2,Butser South,0,126,,,0,0,0,11,23,247,wind direction
+2026-12-28pm,2026-12-30,2,Butser West,0,121,,,0,0,0,11,23,247,wind direction
+2026-12-28pm,2026-12-30,2,Cam Long Down,0,107,,,0,0,0,13,32,231,wind direction
+2026-12-28pm,2026-12-30,2,Chalton,0,127,,,0,0,0,10,23,247,closed October to January
+2026-12-28pm,2026-12-30,2,Charmouth,0,44,,,0,0,0,13,28,253,wind direction
+2026-12-28pm,2026-12-30,2,Chinkwell,0,94,,,0,0,0,15,41,258,too windy
+2026-12-28pm,2026-12-30,2,Codden Hill,0,105,,,0,0,0,14,32,253,wind direction
+2026-12-28pm,2026-12-30,2,Combe Gibbet,0,91,,,0,0,0,12,28,246,closed 1 Sept to 2 Feb for shooting
+2026-12-28pm,2026-12-30,2,Coney's Castle,0,36,,,0,0,0,12,26,251,wind direction
+2026-12-28pm,2026-12-30,2,Corn Ridge,0,99,,,0,0,0,16,39,247,wind direction
+2026-12-28pm,2026-12-30,2,Cornborough,0,112,,,0,0,0,19,42,256,wind direction
+2026-12-28pm,2026-12-30,2,Corton Denham,0,23,9,16,7,86,0,11,24,245,weekends only
+2026-12-28pm,2026-12-30,2,Countisbury,0,103,,,0,0,0,17,47,251,wind direction
+2026-12-28pm,2026-12-30,2,Coward's Bowl,0,43,10,11,1,67,0,9,19,240,wind direction
+2026-12-28pm,2026-12-30,2,Cowdown,1,24,10,12,2,67,0,11,22,253,
+2026-12-28pm,2026-12-30,2,Cox Tor,0,120,,,0,0,0,15,43,258,too windy
+2026-12-28pm,2026-12-30,2,Crook Peak,0,69,,,0,0,0,11,28,244,rain
+2026-12-28pm,2026-12-30,2,Cwmbran (Fairwater),0,116,,,0,0,0,13,37,243,wind direction
+2026-12-28pm,2026-12-30,2,Cwmbran (Mountain Air),0,115,,,0,0,0,12,37,243,wind direction
+2026-12-28pm,2026-12-30,2,Cwmparc,0,154,,,0,0,0,13,39,254,wind direction
+2026-12-28pm,2026-12-30,2,Draycott,0,50,,,0,0,0,11,28,242,wind direction
+2026-12-28pm,2026-12-30,2,East Hill,0,63,,,0,0,0,12,26,252,wind direction
+2026-12-28pm,2026-12-30,2,Ebbw Vale,0,132,,,0,0,0,12,36,248,wind direction
+2026-12-28pm,2026-12-30,2,Eype,0,43,,,0,0,0,14,32,254,wind direction
+2026-12-28pm,2026-12-30,2,Farway,0,62,,,0,0,0,12,25,253,wind direction
+2026-12-28pm,2026-12-30,2,Fochriw,0,146,,,0,0,0,12,37,248,wind direction
+2026-12-28pm,2026-12-30,2,Friar Waddon,0,42,,,0,0,0,15,32,259,wind direction
+2026-12-28pm,2026-12-30,2,Frocester,0,110,,,0,0,0,13,32,231,wind direction
+2026-12-28pm,2026-12-30,2,Garth Hill,0,124,,,0,0,0,12,34,251,wind direction
+2026-12-28pm,2026-12-30,2,Garway Hill,1,147,9,16,7,81,0,10,25,227,
+2026-12-28pm,2026-12-30,2,Golden Ball,0,86,,,0,0,0,12,26,244,wind direction
+2026-12-28pm,2026-12-30,2,Hambledon Hill,0,36,,,0,0,0,12,26,247,wind direction
+2026-12-28pm,2026-12-30,2,Haresfield,0,114,,,0,0,0,12,31,230,closed while take-off permission is sorted out
+2026-12-28pm,2026-12-30,2,Harting Down,0,135,,,0,0,0,10,22,246,members of the Sky Surfing Club only
+2026-12-28pm,2026-12-30,2,Hay Bluff,0,161,,,0,0,0,15,44,244,wind direction
+2026-12-28pm,2026-12-30,2,Holdstone Down,0,109,,,0,0,0,16,44,250,wind direction
+2026-12-28pm,2026-12-30,2,Kimmeridge,1,64,9,11,2,67,0,10,26,258,
+2026-12-28pm,2026-12-30,2,King Tor,0,104,,,0,0,0,15,41,257,wind direction
+2026-12-28pm,2026-12-30,2,Knitson,0,64,,,0,0,0,11,26,259,wind direction
+2026-12-28pm,2026-12-30,2,Leckhampton,0,132,,,0,0,0,13,30,233,wind direction
+2026-12-28pm,2026-12-30,2,Liddington,0,105,,,0,0,0,12,28,239,wind direction
+2026-12-28pm,2026-12-30,2,Long Knoll,0,36,,,0,0,0,12,29,243,wind direction
+2026-12-28pm,2026-12-30,2,Maes Knoll,0,65,,,0,0,0,13,32,244,wind direction
+2026-12-28pm,2026-12-30,2,Maiden Castle,0,35,,,0,0,0,14,32,259,wind direction
+2026-12-28pm,2026-12-30,2,Malvern Hills (east side),0,147,,,0,0,0,11,26,223,wind direction
+2026-12-28pm,2026-12-30,2,Marleycombe,0,68,,,0,0,0,12,24,248,wind direction
+2026-12-28pm,2026-12-30,2,Matterley Bowl,0,99,,,0,0,0,11,23,243,closed until further notice
+2026-12-28pm,2026-12-30,2,Meldon Hill,0,101,,,0,0,0,15,32,259,wind direction
+2026-12-28pm,2026-12-30,2,Meon Shore,0,118,,,0,0,0,12,25,255,members of the Sky Surfing Club only
+2026-12-28pm,2026-12-30,2,Mercury,0,117,,,0,0,0,11,23,247,wind direction
+2026-12-28pm,2026-12-30,2,Mere Rifle Range,0,45,,,0,0,0,12,31,245,wind direction
+2026-12-28pm,2026-12-30,2,Merthyr,0,154,,,0,0,0,12,37,248,wind direction
+2026-12-28pm,2026-12-30,2,Milk Hill,1,113,11,13,2,67,0,11,22,242,
+2026-12-28pm,2026-12-30,2,Milk Hill White Horse,1,114,10,13,3,67,0,11,22,243,
+2026-12-28pm,2026-12-30,2,Monks Down,0,51,,,0,0,0,11,26,247,"site removed by the owner, kept for its forecast only"
+2026-12-28pm,2026-12-30,2,Morgan's Ridge,0,42,,,0,0,0,12,31,244,wind direction
+2026-12-28pm,2026-12-30,2,Mynydd Machen,0,125,,,0,0,0,12,34,248,wind direction
+2026-12-28pm,2026-12-30,2,Mynydd Meio,0,128,,,0,0,0,13,34,249,wind direction
+2026-12-28pm,2026-12-30,2,Nant-y-Moel,0,153,,,0,0,0,13,36,254,wind direction
+2026-12-28pm,2026-12-30,2,Ninebarrow Down,0,62,,,0,0,0,11,26,259,wind direction
+2026-12-28pm,2026-12-30,2,North Hill,0,88,,,0,0,0,14,33,252,wind direction
+2026-12-28pm,2026-12-30,2,Okeford,0,37,,,0,0,0,12,25,246,wind direction
+2026-12-28pm,2026-12-30,2,Pandy,0,138,,,0,0,0,13,36,241,wind direction
+2026-12-28pm,2026-12-30,2,Pen Cerrig Calch (Magic),0,154,,,0,0,0,14,36,250,wind direction
+2026-12-28pm,2026-12-30,2,Pontlottyn,0,144,,,0,0,0,12,33,250,wind direction
+2026-12-28pm,2026-12-30,2,Porlock Hill,0,99,,,0,0,0,16,41,252,wind direction
+2026-12-28pm,2026-12-30,2,Portland East,0,60,,,0,0,0,15,35,262,wind direction
+2026-12-28pm,2026-12-30,2,Portland West,0,56,,,0,0,0,15,35,262,wind direction
+2026-12-28pm,2026-12-30,2,Putsborough,0,123,,,0,0,0,19,41,257,wind direction
+2026-12-28pm,2026-12-30,2,Rhigos,0,152,,,0,0,0,12,36,253,wind direction
+2026-12-28pm,2026-12-30,2,Ringstead,0,50,,,0,0,0,13,29,261,wind direction
+2026-12-28pm,2026-12-30,2,Rybury,1,94,10,13,3,67,0,11,22,243,
+2026-12-28pm,2026-12-30,2,Sandy Bay,0,77,,,0,0,0,11,24,252,wind direction
+2026-12-28pm,2026-12-30,2,Selsley,0,112,,,0,0,0,12,28,234,wind direction
+2026-12-28pm,2026-12-30,2,Skirrid,0,131,,,0,0,0,11,24,237,wind direction
+2026-12-28pm,2026-12-30,2,Sourton Tors,0,97,,,0,0,0,16,39,247,wind direction
+2026-12-28pm,2026-12-30,2,Southbourne,0,82,,,0,0,0,12,25,256,wind direction
+2026-12-28pm,2026-12-30,2,Spencer's Bowl,0,45,,,0,0,0,12,31,244,wind direction
+2026-12-28pm,2026-12-30,2,St Aldhelms,0,67,,,0,0,0,15,36,260,too windy
+2026-12-28pm,2026-12-30,2,Sugar Loaf,0,141,,,0,0,0,12,30,247,wind direction
+2026-12-28pm,2026-12-30,2,Swallowcliffe Down,0,57,,,0,0,0,12,24,247,wind direction
+2026-12-28pm,2026-12-30,2,Talybont,0,160,,,0,0,0,14,38,249,wind direction
+2026-12-28pm,2026-12-30,2,Tan Hill,0,101,,,0,0,0,12,29,243,wind direction
+2026-12-28pm,2026-12-30,2,Trentishoe Fields,0,110,,,0,0,0,16,44,250,wind direction
+2026-12-28pm,2026-12-30,2,Ubley,0,51,,,0,0,0,12,31,243,wind direction
+2026-12-28pm,2026-12-30,2,Uffington,0,119,,,0,0,0,13,28,240,wind direction
+2026-12-28pm,2026-12-30,2,Westbury (Bratton Camp),0,61,,,0,0,0,12,30,239,wind direction
+2026-12-28pm,2026-12-30,2,Westbury White Horse,0,61,,,0,0,0,12,26,239,wind direction
+2026-12-28pm,2026-12-30,2,White Horse (Osmington),0,42,,,0,0,0,14,30,261,wind direction
+2026-12-28pm,2026-12-30,2,Whitesheet,0,55,,,0,0,0,12,26,247,wind direction
+2026-12-28pm,2026-12-30,2,Whitewool,0,113,,,0,0,0,11,23,246,wind direction
+2026-12-28pm,2026-12-30,2,Widgery Cross,0,105,,,0,0,0,15,36,246,too windy
+2026-12-28pm,2026-12-30,2,Winklebury,0,60,,,0,0,0,11,24,247,wind direction
+2026-12-28pm,2026-12-30,2,Woolacombe,0,125,,,0,0,0,19,46,256,too windy

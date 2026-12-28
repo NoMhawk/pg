@@ -29,3 +29,5 @@ issued,target,lead,pick,drive,start,end,hours,confidence,xc,wind,gust,dir
 2026-12-28am,2026-12-28,0,NON-FLYING,,,,,,,,,
 2026-12-28am,2026-12-29,1,NON-FLYING,,,,,,,,,
 2026-12-28am,2026-12-30,2,Coward's Bowl,43,9,14,5,93,0,12,25,244
+2026-12-28pm,2026-12-29,1,Bulbarrow,43,9,12,3,78,0,12,24,239
+2026-12-28pm,2026-12-30,2,Cowdown,24,10,12,2,67,0,11,22,253
