@@ -25,3 +25,8 @@ target,issued,lead,pick,right,source
 2026-12-28,2026-12-27am,1,NON-FLYING,0,model
 2026-12-28,2026-12-27pm,1,NON-FLYING,0,model
 2026-12-28,2026-12-28am,0,NON-FLYING,0,model
+2026-12-29,2026-12-27am,2,Eype,1,model
+2026-12-29,2026-12-27pm,2,NON-FLYING,0,model
+2026-12-29,2026-12-28am,1,NON-FLYING,0,model
+2026-12-29,2026-12-28pm,1,Bulbarrow,1,model
+2026-12-29,2026-12-29am,0,Bulbarrow,1,model
