@@ -922,7 +922,7 @@ target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
 2026-12-30,Barton on Sea,0,95,,,0,0,0,12,24,252,wind direction
 2026-12-30,Batcombe,0,23,,,0,0,0,11,26,247,closed 1 Oct to 2 Feb
 2026-12-30,Bedlinog,0,144,,,0,0,0,12,30,246,wind direction
-2026-12-30,Beer Head,0,56,,,0,0,0,13,26,251,wind direction
+2026-12-30,Beer Head,0,56,,,0,0,0,13,26,250,wind direction
 2026-12-30,Bell Hill,0,41,,,0,0,0,10,23,246,wind direction
 2026-12-30,Belstone,0,106,,,0,0,0,17,47,250,wind direction
 2026-12-30,Bickleigh,0,77,,,0,0,0,11,25,249,wind direction
@@ -940,8 +940,8 @@ target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
 2026-12-30,Chalton,0,127,,,0,0,0,9,20,245,closed October to January
 2026-12-30,Charmouth,0,44,,,0,0,0,12,28,249,wind direction
 2026-12-30,Chinkwell,0,94,,,0,0,0,14,36,250,too windy
-2026-12-30,Codden Hill,0,105,,,0,0,0,13,29,250,wind direction
-2026-12-30,Combe Gibbet,0,91,,,0,0,0,11,24,241,closed 1 Sept to 2 Feb for shooting
+2026-12-30,Codden Hill,0,105,,,0,0,0,13,29,249,wind direction
+2026-12-30,Combe Gibbet,0,91,,,0,0,0,11,24,242,closed 1 Sept to 2 Feb for shooting
 2026-12-30,Coney's Castle,0,36,,,0,0,0,11,27,248,wind direction
 2026-12-30,Corn Ridge,0,99,,,0,0,0,17,43,246,wind direction
 2026-12-30,Cornborough,0,112,,,0,0,0,17,36,251,wind direction
@@ -958,7 +958,7 @@ target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
 2026-12-30,East Hill,0,63,,,0,0,0,11,30,251,wind direction
 2026-12-30,Ebbw Vale,0,132,,,0,0,0,11,28,244,wind direction
 2026-12-30,Eype,0,43,,,0,0,0,12,27,250,wind direction
-2026-12-30,Farway,0,62,,,0,0,0,11,24,251,wind direction
+2026-12-30,Farway,0,62,,,0,0,0,11,24,250,wind direction
 2026-12-30,Fochriw,0,146,,,0,0,0,12,30,246,wind direction
 2026-12-30,Friar Waddon,0,42,,,0,0,0,13,29,255,wind direction
 2026-12-30,Frocester,0,110,,,0,0,0,12,30,229,wind direction
@@ -1024,7 +1024,7 @@ target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
 2026-12-30,Westbury White Horse,0,61,,,0,0,0,11,27,237,wind direction
 2026-12-30,White Horse (Osmington),0,42,,,0,0,0,13,26,254,wind direction
 2026-12-30,Whitesheet,0,55,,,0,0,0,11,25,243,wind direction
-2026-12-30,Whitewool,0,113,,,0,0,0,9,20,243,wind direction
+2026-12-30,Whitewool,0,113,,,0,0,0,9,20,244,wind direction
 2026-12-30,Widgery Cross,0,105,,,0,0,0,15,37,244,too windy
 2026-12-30,Winklebury,0,60,,,0,0,0,11,25,244,wind direction
 2026-12-30,Woolacombe,0,125,,,0,0,0,18,37,255,too windy
