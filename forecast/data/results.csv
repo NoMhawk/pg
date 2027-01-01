@@ -35,3 +35,8 @@ target,issued,lead,pick,right,source
 2026-12-30,2026-12-29am,1,Coward's Bowl,0,model
 2026-12-30,2026-12-29pm,1,Coward's Bowl,0,model
 2026-12-30,2026-12-30am,0,Cowdown,1,model
+2026-12-31,2026-12-29am,2,Cowdown,0,model
+2026-12-31,2026-12-29pm,2,NON-FLYING,1,model
+2026-12-31,2026-12-30am,1,NON-FLYING,1,model
+2026-12-31,2026-12-30pm,1,NON-FLYING,1,model
+2026-12-31,2026-12-31am,0,NON-FLYING,1,model
