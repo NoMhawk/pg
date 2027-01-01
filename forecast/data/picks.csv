@@ -49,5 +49,5 @@ issued,target,lead,pick,drive,start,end,hours,confidence,xc,wind,gust,dir
 2027-01-01am,2027-01-01,0,NON-FLYING,,,,,,,,,
 2027-01-01am,2027-01-02,1,Bell Hill,41,10,16,6,89,0,9,24,308
 2027-01-01am,2027-01-03,2,Corton Denham,23,12,14,2,67,0,9,20,243
-2027-01-01pm,2027-01-02,1,Bell Hill,41,10,16,6,89,0,9,24,309
+2027-01-01pm,2027-01-02,1,Bell Hill,41,10,16,6,94,0,10,25,312
 2027-01-01pm,2027-01-03,2,NON-FLYING,,,,,,,,,
