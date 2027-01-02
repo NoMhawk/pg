@@ -54,3 +54,5 @@ issued,target,lead,pick,drive,start,end,hours,confidence,xc,wind,gust,dir
 2027-01-02am,2027-01-02,0,Bell Hill,41,11,16,5,100,0,9,22,313
 2027-01-02am,2027-01-03,1,NON-FLYING,,,,,,,,,
 2027-01-02am,2027-01-04,2,Bell Hill,41,9,11,2,67,0,6,14,316
+2027-01-02pm,2027-01-03,1,Cowdown,24,14,16,2,67,0,9,22,275
+2027-01-02pm,2027-01-04,2,NON-FLYING,,,,,,,,,

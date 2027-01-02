@@ -5910,3 +5910,225 @@ issued,target,lead,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,re
 2027-01-02am,2027-01-04,2,Widgery Cross,0,105,,,0,0,0,4,14,217,too light
 2027-01-02am,2027-01-04,2,Winklebury,1,60,10,13,3,67,0,7,15,313,
 2027-01-02am,2027-01-04,2,Woolacombe,0,125,,,0,0,0,4,15,212,wind direction
+2027-01-02pm,2027-01-03,1,Abertysswg,0,144,,,0,0,0,8,21,273,wind direction
+2027-01-02pm,2027-01-03,1,Ballard Down,0,68,,,0,0,0,11,28,261,wind direction
+2027-01-02pm,2027-01-03,1,Barton on Sea,0,95,,,0,0,0,12,29,257,wind direction
+2027-01-02pm,2027-01-03,1,Batcombe,0,23,,,0,0,0,10,25,257,closed 1 Oct to 2 Feb
+2027-01-02pm,2027-01-03,1,Bedlinog,0,144,,,0,0,0,8,21,272,wind direction
+2027-01-02pm,2027-01-03,1,Beer Head,0,56,,,0,0,0,12,30,268,wind direction
+2027-01-02pm,2027-01-03,1,Bell Hill,0,41,,,0,0,0,10,26,257,wind direction
+2027-01-02pm,2027-01-03,1,Belstone,0,106,,,0,0,0,13,36,260,wind direction
+2027-01-02pm,2027-01-03,1,Bickleigh,0,77,,,0,0,0,9,23,264,wind direction
+2027-01-02pm,2027-01-03,1,Black Hill,0,89,,,0,0,0,12,28,266,wind direction
+2027-01-02pm,2027-01-03,1,Blaenavon,0,136,,,0,0,0,9,28,271,wind direction
+2027-01-02pm,2027-01-03,1,Blorenge,0,128,15,16,1,67,0,11,30,303,wind direction
+2027-01-02pm,2027-01-03,1,Bossington,0,98,,,0,0,0,14,32,274,wind direction
+2027-01-02pm,2027-01-03,1,Branscombe,0,62,,,0,0,0,11,28,269,wind direction
+2027-01-02pm,2027-01-03,1,Bucknole,0,55,,,0,0,0,9,26,264,wind direction
+2027-01-02pm,2027-01-03,1,Bulbarrow,0,43,9,10,1,67,0,8,17,227,wind direction
+2027-01-02pm,2027-01-03,1,Butser North,0,122,,,0,0,0,8,23,247,wind direction
+2027-01-02pm,2027-01-03,1,Butser South,0,126,11,12,1,67,0,7,18,236,wind direction
+2027-01-02pm,2027-01-03,1,Butser West,0,121,,,0,0,0,8,23,245,wind direction
+2027-01-02pm,2027-01-03,1,Cam Long Down,0,107,,,0,0,0,9,23,243,wind direction
+2027-01-02pm,2027-01-03,1,Chalton,0,127,,,0,0,0,7,23,246,closed October to January
+2027-01-02pm,2027-01-03,1,Charmouth,0,44,,,0,0,0,11,28,268,wind direction
+2027-01-02pm,2027-01-03,1,Chinkwell,0,94,,,0,0,0,12,28,266,wind direction
+2027-01-02pm,2027-01-03,1,Codden Hill,0,105,,,0,0,0,9,26,280,wind direction
+2027-01-02pm,2027-01-03,1,Combe Gibbet,0,91,,,0,0,0,11,24,236,closed 1 Sept to 2 Feb for shooting
+2027-01-02pm,2027-01-03,1,Coney's Castle,0,36,,,0,0,0,10,23,263,wind direction
+2027-01-02pm,2027-01-03,1,Corn Ridge,0,99,,,0,0,0,12,34,255,wind direction
+2027-01-02pm,2027-01-03,1,Cornborough,0,112,,,0,0,0,15,32,292,wind direction
+2027-01-02pm,2027-01-03,1,Corton Denham,0,23,9,10,1,67,0,8,17,217,rain
+2027-01-02pm,2027-01-03,1,Countisbury,0,103,,,0,0,0,12,34,276,wind direction
+2027-01-02pm,2027-01-03,1,Coward's Bowl,0,43,,,0,0,0,10,25,251,wind direction
+2027-01-02pm,2027-01-03,1,Cowdown,1,24,14,16,2,67,0,9,22,275,
+2027-01-02pm,2027-01-03,1,Cox Tor,0,120,,,0,0,0,10,29,265,rain
+2027-01-02pm,2027-01-03,1,Crook Peak,0,69,11,12,1,67,0,8,15,207,wind direction
+2027-01-02pm,2027-01-03,1,Cwmbran (Fairwater),0,116,,,0,0,0,7,22,271,wind direction
+2027-01-02pm,2027-01-03,1,Cwmbran (Mountain Air),0,115,,,0,0,0,8,24,267,wind direction
+2027-01-02pm,2027-01-03,1,Cwmparc,0,154,,,0,0,0,9,31,288,wind direction
+2027-01-02pm,2027-01-03,1,Draycott,0,50,,,0,0,0,8,27,242,wind direction
+2027-01-02pm,2027-01-03,1,East Hill,0,63,14,15,1,67,0,8,21,281,wind direction
+2027-01-02pm,2027-01-03,1,Ebbw Vale,0,132,,,0,0,0,8,22,279,wind direction
+2027-01-02pm,2027-01-03,1,Eype,0,43,,,0,0,0,11,29,265,wind direction
+2027-01-02pm,2027-01-03,1,Farway,0,62,,,0,0,0,10,27,265,wind direction
+2027-01-02pm,2027-01-03,1,Fochriw,0,146,15,16,1,100,0,9,21,313,wind direction
+2027-01-02pm,2027-01-03,1,Friar Waddon,0,42,,,0,0,0,12,29,265,wind direction
+2027-01-02pm,2027-01-03,1,Frocester,0,110,15,16,1,67,0,7,19,275,wind direction
+2027-01-02pm,2027-01-03,1,Garth Hill,0,124,,,0,0,0,8,22,275,wind direction
+2027-01-02pm,2027-01-03,1,Garway Hill,0,147,15,16,1,100,0,7,15,306,wind direction
+2027-01-02pm,2027-01-03,1,Golden Ball,0,86,9,10,1,67,0,7,17,215,wind direction
+2027-01-02pm,2027-01-03,1,Hambledon Hill,0,36,,,0,0,0,10,25,249,wind direction
+2027-01-02pm,2027-01-03,1,Haresfield,0,114,,,0,0,0,9,22,241,closed while take-off permission is sorted out
+2027-01-02pm,2027-01-03,1,Harting Down,0,135,,,0,0,0,9,20,237,members of the Sky Surfing Club only
+2027-01-02pm,2027-01-03,1,Hay Bluff,0,161,,,0,0,0,11,39,273,wind direction
+2027-01-02pm,2027-01-03,1,Holdstone Down,0,109,,,0,0,0,12,36,284,wind direction
+2027-01-02pm,2027-01-03,1,Kimmeridge,1,64,9,11,2,83,0,9,26,241,
+2027-01-02pm,2027-01-03,1,King Tor,0,104,,,0,0,0,12,28,264,wind direction
+2027-01-02pm,2027-01-03,1,Knitson,0,64,,,0,0,0,11,29,261,wind direction
+2027-01-02pm,2027-01-03,1,Leckhampton,0,132,,,0,0,0,11,26,245,wind direction
+2027-01-02pm,2027-01-03,1,Liddington,0,105,,,0,0,0,12,29,232,wind direction
+2027-01-02pm,2027-01-03,1,Long Knoll,0,36,,,0,0,0,11,25,246,wind direction
+2027-01-02pm,2027-01-03,1,Maes Knoll,0,65,,,0,0,0,11,27,246,wind direction
+2027-01-02pm,2027-01-03,1,Maiden Castle,0,35,,,0,0,0,12,25,264,wind direction
+2027-01-02pm,2027-01-03,1,Malvern Hills (east side),0,147,,,0,0,0,8,24,248,wind direction
+2027-01-02pm,2027-01-03,1,Marleycombe,0,68,,,0,0,0,10,24,249,wind direction
+2027-01-02pm,2027-01-03,1,Matterley Bowl,0,99,,,0,0,0,7,27,244,closed until further notice
+2027-01-02pm,2027-01-03,1,Meldon Hill,0,101,,,0,0,0,12,28,262,wind direction
+2027-01-02pm,2027-01-03,1,Meon Shore,0,118,,,0,0,0,12,27,253,members of the Sky Surfing Club only
+2027-01-02pm,2027-01-03,1,Mercury,0,117,,,0,0,0,8,24,244,wind direction
+2027-01-02pm,2027-01-03,1,Mere Rifle Range,0,45,,,0,0,0,10,25,251,wind direction
+2027-01-02pm,2027-01-03,1,Merthyr,0,154,,,0,0,0,8,21,272,wind direction
+2027-01-02pm,2027-01-03,1,Milk Hill,1,113,9,13,4,83,0,10,24,221,
+2027-01-02pm,2027-01-03,1,Milk Hill White Horse,0,114,9,10,1,100,0,8,17,216,rain
+2027-01-02pm,2027-01-03,1,Monks Down,0,51,,,0,0,0,10,26,250,"site removed by the owner, kept for its forecast only"
+2027-01-02pm,2027-01-03,1,Morgan's Ridge,0,42,,,0,0,0,10,24,250,midweek only
+2027-01-02pm,2027-01-03,1,Mynydd Machen,0,125,,,0,0,0,8,24,274,wind direction
+2027-01-02pm,2027-01-03,1,Mynydd Meio,0,128,,,0,0,0,8,22,282,wind direction
+2027-01-02pm,2027-01-03,1,Nant-y-Moel,0,153,,,0,0,0,9,25,287,wind direction
+2027-01-02pm,2027-01-03,1,Ninebarrow Down,0,62,,,0,0,0,11,28,261,wind direction
+2027-01-02pm,2027-01-03,1,North Hill,0,88,,,0,0,0,12,31,271,wind direction
+2027-01-02pm,2027-01-03,1,Okeford,0,37,,,0,0,0,10,26,249,wind direction
+2027-01-02pm,2027-01-03,1,Pandy,0,138,,,0,0,0,8,25,274,wind direction
+2027-01-02pm,2027-01-03,1,Pen Cerrig Calch (Magic),0,154,,,0,0,0,10,34,279,wind direction
+2027-01-02pm,2027-01-03,1,Pontlottyn,0,144,,,0,0,0,8,21,273,wind direction
+2027-01-02pm,2027-01-03,1,Porlock Hill,0,99,,,0,0,0,12,42,274,wind direction
+2027-01-02pm,2027-01-03,1,Portland East,0,60,,,0,0,0,13,34,265,wind direction
+2027-01-02pm,2027-01-03,1,Portland West,0,56,,,0,0,0,13,34,265,wind direction
+2027-01-02pm,2027-01-03,1,Putsborough,0,123,,,0,0,0,14,31,296,wind direction
+2027-01-02pm,2027-01-03,1,Rhigos,0,152,,,0,0,0,9,27,288,wind direction
+2027-01-02pm,2027-01-03,1,Ringstead,1,50,9,12,3,67,0,10,26,246,
+2027-01-02pm,2027-01-03,1,Rybury,0,94,9,10,1,67,0,9,19,219,rain
+2027-01-02pm,2027-01-03,1,Sandy Bay,0,77,,,0,0,0,9,24,268,wind direction
+2027-01-02pm,2027-01-03,1,Selsley,0,112,,,0,0,0,9,22,246,wind direction
+2027-01-02pm,2027-01-03,1,Skirrid,0,131,,,0,0,0,7,25,257,wind direction
+2027-01-02pm,2027-01-03,1,Sourton Tors,0,97,,,0,0,0,12,34,255,wind direction
+2027-01-02pm,2027-01-03,1,Southbourne,0,82,,,0,0,0,10,26,259,wind direction
+2027-01-02pm,2027-01-03,1,Spencer's Bowl,0,45,,,0,0,0,10,24,250,midweek only
+2027-01-02pm,2027-01-03,1,St Aldhelms,0,67,9,10,1,67,0,12,25,240,too windy
+2027-01-02pm,2027-01-03,1,Sugar Loaf,0,141,,,0,0,0,8,31,275,wind direction
+2027-01-02pm,2027-01-03,1,Swallowcliffe Down,0,57,,,0,0,0,10,25,248,wind direction
+2027-01-02pm,2027-01-03,1,Talybont,0,160,,,0,0,0,11,29,285,wind direction
+2027-01-02pm,2027-01-03,1,Tan Hill,0,101,,,0,0,0,10,24,236,wind direction
+2027-01-02pm,2027-01-03,1,Trentishoe Fields,0,110,,,0,0,0,12,36,284,wind direction
+2027-01-02pm,2027-01-03,1,Ubley,0,51,,,0,0,0,10,28,244,wind direction
+2027-01-02pm,2027-01-03,1,Uffington,0,119,,,0,0,0,13,31,235,wind direction
+2027-01-02pm,2027-01-03,1,Westbury (Bratton Camp),0,61,,,0,0,0,11,25,238,wind direction
+2027-01-02pm,2027-01-03,1,Westbury White Horse,0,61,,,0,0,0,11,25,239,wind direction
+2027-01-02pm,2027-01-03,1,White Horse (Osmington),0,42,,,0,0,0,12,30,264,wind direction
+2027-01-02pm,2027-01-03,1,Whitesheet,0,55,,,0,0,0,10,25,250,wind direction
+2027-01-02pm,2027-01-03,1,Whitewool,0,113,,,0,0,0,7,23,243,wind direction
+2027-01-02pm,2027-01-03,1,Widgery Cross,0,105,,,0,0,0,10,26,251,rain
+2027-01-02pm,2027-01-03,1,Winklebury,0,60,,,0,0,0,10,24,250,wind direction
+2027-01-02pm,2027-01-03,1,Woolacombe,0,125,,,0,0,0,14,31,298,rain
+2027-01-02pm,2027-01-04,2,Abertysswg,0,144,,,0,0,0,3,11,283,wind direction
+2027-01-02pm,2027-01-04,2,Ballard Down,0,68,,,0,0,0,4,13,296,wind direction
+2027-01-02pm,2027-01-04,2,Barton on Sea,0,95,,,0,0,0,5,14,309,wind direction
+2027-01-02pm,2027-01-04,2,Batcombe,0,23,,,0,0,0,3,10,275,closed 1 Oct to 2 Feb
+2027-01-02pm,2027-01-04,2,Bedlinog,0,144,,,0,0,0,2,11,266,wind direction
+2027-01-02pm,2027-01-04,2,Beer Head,0,56,,,0,0,0,4,17,275,wind direction
+2027-01-02pm,2027-01-04,2,Bell Hill,0,41,,,0,0,0,3,11,293,too light
+2027-01-02pm,2027-01-04,2,Belstone,0,106,,,0,0,0,5,16,235,wind direction
+2027-01-02pm,2027-01-04,2,Bickleigh,0,77,,,0,0,0,3,9,243,wind direction
+2027-01-02pm,2027-01-04,2,Black Hill,0,89,,,0,0,0,4,18,253,wind direction
+2027-01-02pm,2027-01-04,2,Blaenavon,0,136,,,0,0,0,3,12,251,wind direction
+2027-01-02pm,2027-01-04,2,Blorenge,0,128,,,0,0,0,3,16,252,wind direction
+2027-01-02pm,2027-01-04,2,Bossington,0,98,9,10,1,100,0,7,14,300,wind direction
+2027-01-02pm,2027-01-04,2,Branscombe,0,62,,,0,0,0,4,17,278,wind direction
+2027-01-02pm,2027-01-04,2,Bucknole,0,55,,,0,0,0,3,14,258,wind direction
+2027-01-02pm,2027-01-04,2,Bulbarrow,0,43,,,0,0,0,4,11,298,wind direction
+2027-01-02pm,2027-01-04,2,Butser North,0,122,,,0,0,0,7,19,304,wind direction
+2027-01-02pm,2027-01-04,2,Butser South,0,126,,,0,0,0,6,19,305,wind direction
+2027-01-02pm,2027-01-04,2,Butser West,1,121,9,14,5,87,0,7,19,309,
+2027-01-02pm,2027-01-04,2,Cam Long Down,0,107,,,0,0,0,2,7,210,wind direction
+2027-01-02pm,2027-01-04,2,Chalton,0,127,,,0,0,0,7,21,311,closed October to January
+2027-01-02pm,2027-01-04,2,Charmouth,0,44,,,0,0,0,4,15,280,wind direction
+2027-01-02pm,2027-01-04,2,Chinkwell,0,94,,,0,0,0,4,18,254,wind direction
+2027-01-02pm,2027-01-04,2,Codden Hill,0,105,,,0,0,0,4,14,160,wind direction
+2027-01-02pm,2027-01-04,2,Combe Gibbet,0,91,9,10,1,67,0,6,15,298,closed 1 Sept to 2 Feb for shooting
+2027-01-02pm,2027-01-04,2,Coney's Castle,0,36,,,0,0,0,4,11,267,wind direction
+2027-01-02pm,2027-01-04,2,Corn Ridge,0,99,,,0,0,0,5,16,218,wind direction
+2027-01-02pm,2027-01-04,2,Cornborough,0,112,,,0,0,0,5,17,180,wind direction
+2027-01-02pm,2027-01-04,2,Corton Denham,0,23,,,0,0,0,3,7,224,weekends only
+2027-01-02pm,2027-01-04,2,Countisbury,0,103,,,0,0,0,5,14,256,wind direction
+2027-01-02pm,2027-01-04,2,Coward's Bowl,0,43,,,0,0,0,4,12,286,wind direction
+2027-01-02pm,2027-01-04,2,Cowdown,0,24,,,0,0,0,4,13,278,wind direction
+2027-01-02pm,2027-01-04,2,Cox Tor,0,120,,,0,0,0,3,13,232,too light
+2027-01-02pm,2027-01-04,2,Crook Peak,0,69,,,0,0,0,3,9,211,wind direction
+2027-01-02pm,2027-01-04,2,Cwmbran (Fairwater),0,116,,,0,0,0,2,14,268,wind direction
+2027-01-02pm,2027-01-04,2,Cwmbran (Mountain Air),0,115,,,0,0,0,3,14,262,wind direction
+2027-01-02pm,2027-01-04,2,Cwmparc,0,154,,,0,0,0,2,11,229,wind direction
+2027-01-02pm,2027-01-04,2,Draycott,0,50,,,0,0,0,3,12,31,wind direction
+2027-01-02pm,2027-01-04,2,East Hill,0,63,,,0,0,0,3,10,275,wind direction
+2027-01-02pm,2027-01-04,2,Ebbw Vale,0,132,,,0,0,0,2,12,248,wind direction
+2027-01-02pm,2027-01-04,2,Eype,0,43,,,0,0,0,3,13,272,wind direction
+2027-01-02pm,2027-01-04,2,Farway,0,62,,,0,0,0,4,15,266,wind direction
+2027-01-02pm,2027-01-04,2,Fochriw,0,146,,,0,0,0,2,11,267,wind direction
+2027-01-02pm,2027-01-04,2,Friar Waddon,0,42,,,0,0,0,4,14,285,wind direction
+2027-01-02pm,2027-01-04,2,Frocester,0,110,,,0,0,0,2,7,218,wind direction
+2027-01-02pm,2027-01-04,2,Garth Hill,0,124,,,0,0,0,3,11,315,wind direction
+2027-01-02pm,2027-01-04,2,Garway Hill,0,147,,,0,0,0,3,9,211,wind direction
+2027-01-02pm,2027-01-04,2,Golden Ball,0,86,,,0,0,0,4,12,292,wind direction
+2027-01-02pm,2027-01-04,2,Hambledon Hill,0,36,,,0,0,0,3,10,278,wind direction
+2027-01-02pm,2027-01-04,2,Haresfield,0,114,,,0,0,0,2,9,216,closed while take-off permission is sorted out
+2027-01-02pm,2027-01-04,2,Harting Down,0,135,,,0,0,0,6,17,309,members of the Sky Surfing Club only
+2027-01-02pm,2027-01-04,2,Hay Bluff,0,161,,,0,0,0,3,17,237,wind direction
+2027-01-02pm,2027-01-04,2,Holdstone Down,0,109,,,0,0,0,5,15,216,wind direction
+2027-01-02pm,2027-01-04,2,Kimmeridge,0,64,,,0,0,0,4,13,302,wind direction
+2027-01-02pm,2027-01-04,2,King Tor,0,104,,,0,0,0,4,18,254,wind direction
+2027-01-02pm,2027-01-04,2,Knitson,0,64,,,0,0,0,4,13,296,wind direction
+2027-01-02pm,2027-01-04,2,Leckhampton,0,132,,,0,0,0,3,9,245,wind direction
+2027-01-02pm,2027-01-04,2,Liddington,0,105,,,0,0,0,4,10,270,wind direction
+2027-01-02pm,2027-01-04,2,Long Knoll,0,36,,,0,0,0,4,11,273,wind direction
+2027-01-02pm,2027-01-04,2,Maes Knoll,0,65,,,0,0,0,3,10,226,wind direction
+2027-01-02pm,2027-01-04,2,Maiden Castle,0,35,,,0,0,0,4,12,285,wind direction
+2027-01-02pm,2027-01-04,2,Malvern Hills (east side),0,147,,,0,0,0,3,8,231,wind direction
+2027-01-02pm,2027-01-04,2,Marleycombe,0,68,,,0,0,0,5,14,291,wind direction
+2027-01-02pm,2027-01-04,2,Matterley Bowl,0,99,,,0,0,0,4,12,304,closed until further notice
+2027-01-02pm,2027-01-04,2,Meldon Hill,0,101,,,0,0,0,4,15,246,wind direction
+2027-01-02pm,2027-01-04,2,Meon Shore,0,118,,,0,0,0,6,16,306,members of the Sky Surfing Club only
+2027-01-02pm,2027-01-04,2,Mercury,0,117,,,0,0,0,6,17,309,wind direction
+2027-01-02pm,2027-01-04,2,Mere Rifle Range,0,45,,,0,0,0,4,12,286,wind direction
+2027-01-02pm,2027-01-04,2,Merthyr,0,154,,,0,0,0,2,11,267,wind direction
+2027-01-02pm,2027-01-04,2,Milk Hill,0,113,,,0,0,0,4,11,288,wind direction
+2027-01-02pm,2027-01-04,2,Milk Hill White Horse,0,114,,,0,0,0,4,12,293,wind direction
+2027-01-02pm,2027-01-04,2,Monks Down,0,51,,,0,0,0,4,12,288,"site removed by the owner, kept for its forecast only"
+2027-01-02pm,2027-01-04,2,Morgan's Ridge,0,42,,,0,0,0,4,12,284,wind direction
+2027-01-02pm,2027-01-04,2,Mynydd Machen,0,125,,,0,0,0,3,10,293,wind direction
+2027-01-02pm,2027-01-04,2,Mynydd Meio,0,128,,,0,0,0,3,11,313,wind direction
+2027-01-02pm,2027-01-04,2,Nant-y-Moel,0,153,,,0,0,0,2,10,235,wind direction
+2027-01-02pm,2027-01-04,2,Ninebarrow Down,0,62,,,0,0,0,4,13,296,wind direction
+2027-01-02pm,2027-01-04,2,North Hill,0,88,,,0,0,0,5,13,273,wind direction
+2027-01-02pm,2027-01-04,2,Okeford,0,37,,,0,0,0,3,9,273,wind direction
+2027-01-02pm,2027-01-04,2,Pandy,0,138,,,0,0,0,4,19,247,wind direction
+2027-01-02pm,2027-01-04,2,Pen Cerrig Calch (Magic),0,154,,,0,0,0,3,16,226,too light
+2027-01-02pm,2027-01-04,2,Pontlottyn,0,144,,,0,0,0,3,11,279,wind direction
+2027-01-02pm,2027-01-04,2,Porlock Hill,0,99,,,0,0,0,5,19,261,wind direction
+2027-01-02pm,2027-01-04,2,Portland East,0,60,,,0,0,0,4,13,298,wind direction
+2027-01-02pm,2027-01-04,2,Portland West,0,56,9,10,1,67,0,6,14,306,too light
+2027-01-02pm,2027-01-04,2,Putsborough,0,123,,,0,0,0,5,17,170,wind direction
+2027-01-02pm,2027-01-04,2,Rhigos,0,152,,,0,0,0,2,10,238,wind direction
+2027-01-02pm,2027-01-04,2,Ringstead,0,50,,,0,0,0,4,12,308,wind direction
+2027-01-02pm,2027-01-04,2,Rybury,0,94,,,0,0,0,4,11,290,too light
+2027-01-02pm,2027-01-04,2,Sandy Bay,0,77,,,0,0,0,3,12,268,wind direction
+2027-01-02pm,2027-01-04,2,Selsley,0,112,,,0,0,0,2,8,230,wind direction
+2027-01-02pm,2027-01-04,2,Skirrid,0,131,,,0,0,0,3,10,245,wind direction
+2027-01-02pm,2027-01-04,2,Sourton Tors,0,97,,,0,0,0,5,16,218,wind direction
+2027-01-02pm,2027-01-04,2,Southbourne,0,82,,,0,0,0,5,13,307,wind direction
+2027-01-02pm,2027-01-04,2,Spencer's Bowl,0,45,,,0,0,0,4,12,284,wind direction
+2027-01-02pm,2027-01-04,2,St Aldhelms,0,67,,,0,0,0,5,15,305,wind direction
+2027-01-02pm,2027-01-04,2,Sugar Loaf,0,141,,,0,0,0,3,10,255,wind direction
+2027-01-02pm,2027-01-04,2,Swallowcliffe Down,0,57,,,0,0,0,4,12,284,wind direction
+2027-01-02pm,2027-01-04,2,Talybont,0,160,,,0,0,0,3,14,245,wind direction
+2027-01-02pm,2027-01-04,2,Tan Hill,0,101,,,0,0,0,4,11,282,wind direction
+2027-01-02pm,2027-01-04,2,Trentishoe Fields,0,110,,,0,0,0,5,15,216,wind direction
+2027-01-02pm,2027-01-04,2,Ubley,0,51,,,0,0,0,3,12,246,wind direction
+2027-01-02pm,2027-01-04,2,Uffington,0,119,,,0,0,0,5,15,268,wind direction
+2027-01-02pm,2027-01-04,2,Westbury (Bratton Camp),0,61,,,0,0,0,3,9,253,wind direction
+2027-01-02pm,2027-01-04,2,Westbury White Horse,0,61,,,0,0,0,4,10,260,wind direction
+2027-01-02pm,2027-01-04,2,White Horse (Osmington),0,42,,,0,0,0,4,13,297,wind direction
+2027-01-02pm,2027-01-04,2,Whitesheet,0,55,,,0,0,0,4,12,287,wind direction
+2027-01-02pm,2027-01-04,2,Whitewool,0,113,,,0,0,0,6,17,309,wind direction
+2027-01-02pm,2027-01-04,2,Widgery Cross,1,105,14,16,2,67,0,7,16,188,
+2027-01-02pm,2027-01-04,2,Winklebury,0,60,9,10,1,67,0,7,14,306,too light
+2027-01-02pm,2027-01-04,2,Woolacombe,0,125,,,0,0,0,5,17,211,wind direction
