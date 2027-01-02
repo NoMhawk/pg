@@ -1139,3 +1139,114 @@ target,site,fly,drive,start,end,hours,confidence,xc,wind,gust,dir,reason
 2026-12-31,Widgery Cross,0,105,,,0,0,0,19,42,291,too windy
 2026-12-31,Winklebury,0,60,,,0,0,0,19,38,284,too windy
 2026-12-31,Woolacombe,0,125,,,0,0,0,24,50,294,too windy
+2027-01-01,Abertysswg,0,144,,,0,0,0,15,42,345,wind direction
+2027-01-01,Ballard Down,0,68,,,0,0,0,18,44,320,wind direction
+2027-01-01,Barton on Sea,0,95,,,0,0,0,19,43,327,wind direction
+2027-01-01,Batcombe,0,23,,,0,0,0,19,50,327,closed 1 Oct to 2 Feb
+2027-01-01,Bedlinog,0,144,,,0,0,0,15,43,343,wind direction
+2027-01-01,Beer Head,0,56,,,0,0,0,22,53,328,wind direction
+2027-01-01,Bell Hill,0,41,,,0,0,0,18,45,325,wind direction
+2027-01-01,Belstone,0,106,,,0,0,0,19,60,321,wind direction
+2027-01-01,Bickleigh,0,77,,,0,0,0,17,49,325,wind direction
+2027-01-01,Black Hill,0,89,,,0,0,0,22,65,319,too windy
+2027-01-01,Blaenavon,0,136,,,0,0,0,14,41,343,wind direction
+2027-01-01,Blorenge,0,128,,,0,0,0,15,46,336,too gusty
+2027-01-01,Bossington,0,98,,,0,0,0,20,43,331,too windy
+2027-01-01,Branscombe,0,62,,,0,0,0,21,53,325,wind direction
+2027-01-01,Bucknole,0,55,,,0,0,0,19,51,325,wind direction
+2027-01-01,Bulbarrow,0,43,,,0,0,0,19,50,325,wind direction
+2027-01-01,Butser North,0,122,,,0,0,0,15,42,355,wind direction
+2027-01-01,Butser South,0,126,,,0,0,0,15,42,353,wind direction
+2027-01-01,Butser West,0,121,,,0,0,0,15,42,353,wind direction
+2027-01-01,Cam Long Down,0,107,15,16,1,100,0,9,21,310,too windy
+2027-01-01,Chalton,0,127,,,0,0,0,16,42,349,closed October to January
+2027-01-01,Charmouth,0,44,,,0,0,0,21,53,331,wind direction
+2027-01-01,Chinkwell,0,94,,,0,0,0,21,62,322,wind direction
+2027-01-01,Codden Hill,0,105,,,0,0,0,18,48,328,wind direction
+2027-01-01,Combe Gibbet,0,91,,,0,0,0,16,39,357,closed 1 Sept to 2 Feb for shooting
+2027-01-01,Coney's Castle,0,36,,,0,0,0,21,55,331,wind direction
+2027-01-01,Corn Ridge,0,99,,,0,0,0,19,57,326,too windy
+2027-01-01,Cornborough,0,112,,,0,0,0,21,52,338,too windy
+2027-01-01,Corton Denham,0,23,,,0,0,0,17,47,326,weekends only
+2027-01-01,Countisbury,0,103,,,0,0,0,18,51,331,too windy
+2027-01-01,Coward's Bowl,0,43,,,0,0,0,18,47,337,wind direction
+2027-01-01,Cowdown,0,24,,,0,0,0,20,51,328,wind direction
+2027-01-01,Cox Tor,0,120,,,0,0,0,20,59,326,too windy
+2027-01-01,Crook Peak,0,69,,,0,0,0,16,42,347,wind direction
+2027-01-01,Cwmbran (Fairwater),0,116,,,0,0,0,15,49,345,wind direction
+2027-01-01,Cwmbran (Mountain Air),0,115,,,0,0,0,15,49,343,wind direction
+2027-01-01,Cwmparc,0,154,,,0,0,0,14,51,343,wind direction
+2027-01-01,Draycott,0,50,,,0,0,0,17,51,350,wind direction
+2027-01-01,East Hill,0,63,,,0,0,0,19,52,322,wind direction
+2027-01-01,Ebbw Vale,0,132,,,0,0,0,14,41,345,wind direction
+2027-01-01,Eype,0,43,,,0,0,0,21,52,331,wind direction
+2027-01-01,Farway,0,62,,,0,0,0,19,52,323,wind direction
+2027-01-01,Fochriw,0,146,,,0,0,0,15,43,343,wind direction
+2027-01-01,Friar Waddon,0,42,,,0,0,0,21,52,324,wind direction
+2027-01-01,Frocester,0,110,,,0,0,0,14,38,348,wind direction
+2027-01-01,Garth Hill,0,124,,,0,0,0,12,41,339,wind direction
+2027-01-01,Garway Hill,0,147,,,0,0,0,13,38,338,wind direction
+2027-01-01,Golden Ball,0,86,,,0,0,0,18,40,353,wind direction
+2027-01-01,Hambledon Hill,0,36,,,0,0,0,18,45,324,wind direction
+2027-01-01,Haresfield,0,114,,,0,0,0,15,36,349,closed while take-off permission is sorted out
+2027-01-01,Harting Down,0,135,,,0,0,0,16,42,352,members of the Sky Surfing Club only
+2027-01-01,Hay Bluff,0,161,,,0,0,0,13,51,336,too gusty
+2027-01-01,Holdstone Down,0,109,,,0,0,0,18,54,334,wind direction
+2027-01-01,Kimmeridge,0,64,,,0,0,0,18,48,322,wind direction
+2027-01-01,King Tor,0,104,,,0,0,0,21,62,322,wind direction
+2027-01-01,Knitson,0,64,,,0,0,0,18,44,320,wind direction
+2027-01-01,Leckhampton,0,132,,,0,0,0,15,36,349,too windy
+2027-01-01,Liddington,0,105,,,0,0,0,17,34,355,wind direction
+2027-01-01,Long Knoll,0,36,,,0,0,0,16,41,345,wind direction
+2027-01-01,Maes Knoll,0,65,,,0,0,0,15,38,346,wind direction
+2027-01-01,Maiden Castle,0,35,,,0,0,0,21,52,323,wind direction
+2027-01-01,Malvern Hills (east side),0,147,,,0,0,0,13,31,343,wind direction
+2027-01-01,Marleycombe,0,68,,,0,0,0,18,44,336,too windy
+2027-01-01,Matterley Bowl,0,99,,,0,0,0,15,39,356,closed until further notice
+2027-01-01,Meldon Hill,0,101,,,0,0,0,20,60,317,wind direction
+2027-01-01,Meon Shore,0,118,,,0,0,0,19,39,325,members of the Sky Surfing Club only
+2027-01-01,Mercury,0,117,,,0,0,0,16,42,351,wind direction
+2027-01-01,Mere Rifle Range,0,45,,,0,0,0,18,47,337,wind direction
+2027-01-01,Merthyr,0,154,,,0,0,0,15,43,343,wind direction
+2027-01-01,Milk Hill,0,113,,,0,0,0,19,42,354,wind direction
+2027-01-01,Milk Hill White Horse,0,114,,,0,0,0,18,42,353,wind direction
+2027-01-01,Monks Down,0,51,,,0,0,0,17,43,335,"site removed by the owner, kept for its forecast only"
+2027-01-01,Morgan's Ridge,0,42,,,0,0,0,18,47,338,wind direction
+2027-01-01,Mynydd Machen,0,125,,,0,0,0,14,44,342,wind direction
+2027-01-01,Mynydd Meio,0,128,,,0,0,0,13,40,341,wind direction
+2027-01-01,Nant-y-Moel,0,153,,,0,0,0,14,45,342,wind direction
+2027-01-01,Ninebarrow Down,0,62,,,0,0,0,18,44,320,wind direction
+2027-01-01,North Hill,0,88,,,0,0,0,19,45,329,wind direction
+2027-01-01,Okeford,0,37,,,0,0,0,18,44,324,wind direction
+2027-01-01,Pandy,0,138,,,0,0,0,15,49,337,wind direction
+2027-01-01,Pen Cerrig Calch (Magic),0,154,,,0,0,0,13,42,337,wind direction
+2027-01-01,Pontlottyn,0,144,,,0,0,0,14,42,344,wind direction
+2027-01-01,Porlock Hill,0,99,,,0,0,0,18,46,328,wind direction
+2027-01-01,Portland East,0,60,,,0,0,0,21,48,321,wind direction
+2027-01-01,Portland West,0,56,,,0,0,0,21,48,321,wind direction
+2027-01-01,Putsborough,0,123,,,0,0,0,21,53,340,too windy
+2027-01-01,Rhigos,0,152,,,0,0,0,13,45,338,too windy
+2027-01-01,Ringstead,0,50,,,0,0,0,19,50,323,wind direction
+2027-01-01,Rybury,0,94,,,0,0,0,18,42,352,wind direction
+2027-01-01,Sandy Bay,0,77,,,0,0,0,20,53,319,wind direction
+2027-01-01,Selsley,0,112,15,16,1,67,0,9,20,309,wind direction
+2027-01-01,Skirrid,0,131,,,0,0,0,15,41,339,wind direction
+2027-01-01,Sourton Tors,0,97,,,0,0,0,19,57,326,too windy
+2027-01-01,Southbourne,0,82,,,0,0,0,18,46,328,wind direction
+2027-01-01,Spencer's Bowl,0,45,,,0,0,0,18,47,338,wind direction
+2027-01-01,St Aldhelms,0,67,,,0,0,0,21,46,321,wind direction
+2027-01-01,Sugar Loaf,0,141,,,0,0,0,13,40,338,wind direction
+2027-01-01,Swallowcliffe Down,0,57,,,0,0,0,17,41,337,wind direction
+2027-01-01,Talybont,0,160,,,0,0,0,15,50,343,wind direction
+2027-01-01,Tan Hill,0,101,,,0,0,0,19,40,354,wind direction
+2027-01-01,Trentishoe Fields,0,110,,,0,0,0,18,54,334,wind direction
+2027-01-01,Ubley,0,51,,,0,0,0,17,50,348,wind direction
+2027-01-01,Uffington,0,119,,,0,0,0,17,35,356,too windy
+2027-01-01,Westbury (Bratton Camp),0,61,,,0,0,0,15,37,347,wind direction
+2027-01-01,Westbury White Horse,0,61,,,0,0,0,16,39,346,too windy
+2027-01-01,White Horse (Osmington),0,42,,,0,0,0,21,48,324,wind direction
+2027-01-01,Whitesheet,0,55,,,0,0,0,17,43,336,wind direction
+2027-01-01,Whitewool,0,113,,,0,0,0,15,42,354,wind direction
+2027-01-01,Widgery Cross,0,105,,,0,0,0,19,59,327,wind direction
+2027-01-01,Winklebury,0,60,,,0,0,0,18,43,336,wind direction
+2027-01-01,Woolacombe,0,125,,,0,0,0,21,62,341,wind direction
